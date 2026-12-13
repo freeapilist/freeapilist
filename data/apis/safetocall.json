@@ -1,0 +1,27 @@
+{
+  "slug": "safetocall",
+  "name": "SafeToCall",
+  "provider": "The Seam Sage",
+  "category": "blockchain",
+  "description": "Check an EVM contract for recent upgrades, pending changes and token transfer restrictions.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 checks / day or 5 signed calls / day",
+  "terms": "A free developer key needs no account and gets 100 checks at midnight UTC, subject to a shared daily cap and 10 calls per minute. Each IP can create two keys daily. Full results cost 1 check from cache or 2.5 for fresh data. Errors cost nothing. Optional prepaid packs apply after the free checks. Separately, a signed X-SafeToCall-Free header allows 5 calls per signing address per UTC day, capped at 1,000 globally. This returns a shorter result. Never present results as an audit or guarantee of safety.",
+  "docs": "https://safetocall.xyz/docs.html",
+  "source": "https://safetocall.xyz/pricing.html",
+  "reviewed": "2026-12-13",
+  "endpoints": [
+    "POST /v1/keys/free",
+    "GET /v1/check",
+    "GET /v1/contract/{chain_id}/{address}",
+    "GET /v1/free-tier"
+  ],
+  "tags": [
+    "evm",
+    "smart contracts",
+    "tokens",
+    "contract upgrades"
+  ]
+}
