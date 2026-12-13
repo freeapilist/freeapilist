@@ -66,25 +66,6 @@ Choose a category to explore its APIs on the website, or open an example JSON fi
 - [Developer news digest](https://freeapilist.dev/collections/developer-digest/) connects Hacker News stories to GitHub repositories and PyPI releases.
 - [Personal reading list](https://freeapilist.dev/collections/reading-list/) matches Open Library editions with HathiTrust records and LibriVox audiobooks.
 
-## Use the API catalog as JSON
-
-[Download the full catalog](https://freeapilist.dev/api/v1/apis.json) or browse the [individual JSON files](data/apis). Each object describes one API. For example, this command uses `jq` to list weather APIs with no authentication requirement and print their documentation links.
-
-```sh
-curl -fsSL https://freeapilist.dev/api/v1/apis.json |
-  jq -r '.[] | select(.category == "weather" and .auth == "none") | [.name, .docs] | @tsv'
-```
-
-See the [field definitions](CONTRIBUTING.md#edit-a-listing) and the [API page template](src/pages/api/%5Bslug%5D.astro).
-
-## How we review APIs
-
-APIs qualify if they offer ongoing free access or a recurring free allowance. Time-limited trials and one-time credits don’t qualify. For each listing, we check the provider’s documentation, test public endpoints where possible and record the review date.
-
-Free plans can have rate limits, attribution requirements, commercial restrictions or overage fees. Check the provider’s current terms before using an API in production. We don’t continuously monitor uptime or response quality.
-
-[Suggest an API or submit a correction](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Review private candidates](docs/imports.md) · [Release checklist](docs/launch.md)
-
 ## Run locally
 
 Use Node 24.21 and Python 3.9 or later. The website needs no database, private data or analytics account.
@@ -95,6 +76,25 @@ npm run dev
 ```
 
 Open the URL printed by Astro. Use ⌘K or Ctrl+K to focus search. Bookmarks, comparisons, layout preferences and category shortcuts stay in your browser.
+
+## Catalog
+
+[Download the full catalog](https://freeapilist.dev/api/v1/apis.json) or browse the [individual JSON files](data/apis). Each object describes one API. For example, this command uses `jq` to list weather APIs with no authentication requirement and print their documentation links.
+
+```sh
+curl -fsSL https://freeapilist.dev/api/v1/apis.json |
+  jq -r '.[] | select(.category == "weather" and .auth == "none") | [.name, .docs] | @tsv'
+```
+
+See the [field definitions](CONTRIBUTING.md#edit-a-listing) and the [API page template](src/pages/api/%5Bslug%5D.astro).
+
+### How we review APIs
+
+APIs qualify if they offer ongoing free access or a recurring free allowance. Time-limited trials and one-time credits don’t qualify. For each listing, we check the provider’s documentation, test public endpoints where possible and record the review date.
+
+Free plans can have rate limits, attribution requirements, commercial restrictions or overage fees. Check the provider’s current terms before using an API in production. We don’t continuously monitor uptime or response quality.
+
+[Suggest an API or submit a correction](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Review private candidates](docs/imports.md) · [Release checklist](docs/launch.md)
 
 ## Build and verify
 
