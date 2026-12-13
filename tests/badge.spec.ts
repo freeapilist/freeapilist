@@ -66,6 +66,20 @@ test("a clipboard denial selects the complete snippet for manual copying", async
   await expect(badge.getByRole("status")).toContainText("HTML selected")
 })
 
+test("a direct mobile badge link lands below the sticky header", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto("/api/open-meteo/#badge")
+  await page.evaluate(() => document.fonts.ready)
+  const summary = page.locator("#badge summary")
+  await expect(summary).toBeInViewport({ ratio: 1 })
+  const headerBottom = await page
+    .locator("#header")
+    .evaluate((el) => el.getBoundingClientRect().bottom)
+  expect(await summary.evaluate((el) => el.getBoundingClientRect().top)).toBeGreaterThanOrEqual(
+    headerBottom,
+  )
+})
+
 test.describe("badge without JavaScript", () => {
   test.use({ javaScriptEnabled: false, viewport: { width: 320, height: 720 } })
 
