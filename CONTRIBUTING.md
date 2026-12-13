@@ -62,6 +62,8 @@ On macOS or Windows, use `npx playwright install chromium` for the browser insta
 
 ## What happens to your pull request
 
+Both `security` and `verify` must pass before a PR can merge. Resolve review conversations and keep the branch current with `main`.
+
 Describe what changed, link your sources and summarize the checks you ran. First-time contributors may need a maintainer to start the workflow. Open the **Directory checks** run summary to see the changed fields, evidence, warnings and failures. Push a correction to the same branch to run the checks again. Never submit keys, referral links, payment information or private URLs.
 
 | Change | Automated checks |
