@@ -6,33 +6,31 @@ import project from "../src/lib/project.json" with { type: "json" }
 
 export const route = /^\/(?:categories|(?:api|category)\/[a-z0-9]+(?:-[a-z0-9]+)*)\/$/
 
-// Keep rendered copy and link destinations, ignoring Astro scope IDs and asset hashes.
-function content(html) {
-  const text = html
-    .replace(/<[^>]+>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim()
-  const links = [...html.matchAll(/<a\b[^>]*\shref="([^"]+)"/g)].map((m) => m[1])
-  return JSON.stringify([text, links])
+// Read text and link destinations from generated Astro markup. The result goes
+// directly into a digest and never needs to be reconstructed as HTML.
+function content(html, cards) {
+  const text = []
+  const links = []
+  const tokens =
+    /<(script|style|svg|template)\b[^>]*>[\s\S]*?<\/\1>|<(section|div|details)\b[^>]*\sid="(?:category-promo|badge)"[^>]*>[\s\S]*?<\/\2>|<article\b[^>]*>([\s\S]*?)<\/article>|<a\b[^>]*\shref="([^"]+)"[^>]*>|<[^>]+>|[^<]+/g
+  for (const [token, ignored, promotion, card, href] of html.matchAll(tokens)) {
+    if (ignored || promotion) continue
+    if (card !== undefined) {
+      // Category cards are primary content. Related cards on details are not.
+      if (cards) cards.push(content(card))
+    } else if (href) links.push(href)
+    else if (!token.startsWith("<")) text.push(token)
+  }
+  return JSON.stringify([text.join(" ").replace(/\s+/g, " ").trim(), links])
 }
 
 function primaryContent(page, path) {
+  // Skip the global layout, which embeds the entire catalog.
   const main = page.match(/<main\b[^>]*>([\s\S]+?)<\/main>/)?.[1]
   assert.ok(main, "Missing main content at " + path)
-  // The global layout embeds the entire catalog. Inside main, promotions, badge code
-  // and related listings can also change independently of the page being indexed.
   const cards = []
-  const body = main
-    .replace(/<(script|style|svg|template)\b[^>]*>[\s\S]*?<\/\1>/g, "")
-    .replace(
-      /<(section|div|details)\b[^>]*\sid="(?:category-promo|badge)"[^>]*>[\s\S]*?<\/\1>/g,
-      "",
-    )
-    .replace(/<article\b[^>]*>[\s\S]*?<\/article>/g, (card) => {
-      if (path.startsWith("/category/")) cards.push(content(card))
-      return ""
-    })
-  return [content(body), cards.sort()]
+  const body = content(main, path.startsWith("/category/") ? cards : undefined)
+  return [body, cards.sort()]
 }
 
 export function pageFingerprints(root) {
