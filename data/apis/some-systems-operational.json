@@ -10,7 +10,7 @@
   "terms": "Free public access with no key or signup required, limited to about 90 requests per minute per IP address.",
   "docs": "https://somesystemsoperational.com/api",
   "source": "https://somesystemsoperational.com/api",
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-17",
   "endpoints": [
     "GET /api/v2/summary.json"
   ],
