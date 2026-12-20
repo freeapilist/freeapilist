@@ -1,10 +1,12 @@
 # FreeAPIList — 1,500+ Free APIs and Public APIs
 
-**[Browse free APIs at freeapilist.dev](https://freeapilist.dev/)** · [All categories](https://freeapilist.dev/categories/) · [Project ideas](https://freeapilist.dev/collections/) · [JSON catalog](https://freeapilist.dev/api/v1/apis.json)
+**[Browse free APIs at freeapilist.dev](https://freeapilist.dev/)** · [All categories](https://freeapilist.dev/categories/) · [Project ideas](https://freeapilist.dev/collections/) · [JSON catalog](https://freeapilist.dev/api/v1/apis.json) · [Submit an API](https://freeapilist.dev/submit/) · [Discussions](https://github.com/freeapilist/freeapilist/discussions)
 
-FreeAPIList is an open-source directory of reviewed APIs across 37 categories. Search by provider, keyword or endpoint. Compare up to four APIs side by side to check rate limits, authentication requirements and commercial use restrictions. Each listing links to the provider’s documentation and includes example endpoints.
+FreeAPIList is an open-source directory of reviewed APIs across 41 categories. Search by provider, keyword or endpoint. Compare up to four APIs side by side to check rate limits, authentication requirements and commercial use restrictions. Each listing links to the provider’s documentation and includes example endpoints.
 
 Looking for a weather API? [Search for `GET /v1/forecast`](https://freeapilist.dev/?q=GET%20%2Fv1%2Fforecast) and set **Min. calls** to 10,000 per day. The filter matches the provider’s published time window, so a per-minute limit won’t count as a daily allowance.
+
+> **Star & contribute:** If FreeAPIList saves you time finding or comparing public APIs, **star this repository** to help more developers discover it. Fork the repository and add a single JSON file in [`data/apis/`](data/apis) ([contribution guide](CONTRIBUTING.md)) to list or update an API in under a minute, [suggest an API via an issue](https://github.com/freeapilist/freeapilist/issues/new?template=new-api.yml), or share what you built in [GitHub Discussions](https://github.com/freeapilist/freeapilist/discussions).
 
 ## Try a public API without an API key
 
@@ -37,6 +39,7 @@ Choose a category to explore its APIs on the website, or open an example JSON fi
 | [Security](https://freeapilist.dev/category/security/) | Check a URL for scam indicators | [Bewary](data/apis/bewary.json) |
 | [Art & Design](https://freeapilist.dev/category/art-design/) | Find open-access artwork | [The Met Collection API](data/apis/met-museum.json) |
 | [Authentication](https://freeapilist.dev/category/authentication/) | Discover OpenID Connect settings | [Auth0](data/apis/auth0.json) |
+| [Birth Charts & Transits](https://freeapilist.dev/category/birth-charts/) | Calculate a natal chart from birth details | [FreeAstroAPI](data/apis/freeastroapi.json) |
 | [Blockchain](https://freeapilist.dev/category/blockchain/) | List supported networks and block explorers | [Etherscan](data/apis/etherscan.json) |
 | [Business](https://freeapilist.dev/category/business/) | Look up Belgian company registrations | [Belfirm](data/apis/belfirm.json) |
 | [Calendar](https://freeapilist.dev/category/calendar/) | Find holidays by Indian state | [India Calendar API](data/apis/india-calendar.json) |
@@ -53,12 +56,15 @@ Choose a category to explore its APIs on the website, or open an example JSON fi
 | [Games & Comics](https://freeapilist.dev/category/games/) | Search for amiibo figures by character | [AmiiboAPI](data/apis/amiiboapi.json) |
 | [Government](https://freeapilist.dev/category/government/) | Find tables in Sweden’s statistical database | [Statistics Sweden PxWebApi](data/apis/scb-pxweb.json) |
 | [Health](https://freeapilist.dev/category/health/) | Find medication label revisions | [DailyMed](data/apis/dailymed.json) |
+| [Horoscopes](https://freeapilist.dev/category/horoscopes/) | Show today’s horoscope for a zodiac sign | [FreeHoroscopeAPI](data/apis/freehoroscopeapi.json) |
 | [Jobs](https://freeapilist.dev/category/jobs/) | Look up US federal pay plans | [USAJOBS](data/apis/usajobs.json) |
 | [Music](https://freeapilist.dev/category/music/) | Get an album’s track list | [Discogs API](data/apis/discogs.json) |
 | [News](https://freeapilist.dev/category/news/) | Search headlines by language and country | [GNews API](data/apis/gnews.json) |
 | [Shopping](https://freeapilist.dev/category/shopping/) | Look up electronic component specifications | [DigiKey Product Information](data/apis/digikey-product-information.json) |
 | [Social](https://freeapilist.dev/category/social/) | Find descriptions of custom feeds | [Bluesky Public API](data/apis/bluesky.json) |
 | [Sports](https://freeapilist.dev/category/sports/) | Explore Formula One circuits and race results | [Jolpica F1](data/apis/jolpica-f1.json) |
+| [Tarot & Divination](https://freeapilist.dev/category/divination/) | Draw three random tarot cards | [Tarot-API.com](data/apis/tarot-api-lindseyb.json) |
+| [Vedic Astrology](https://freeapilist.dev/category/vedic-astrology/) | Get today’s panchang for a city | [KundliDost API](data/apis/kundlidost.json) |
 
 ## Build a project with public APIs
 
@@ -79,7 +85,7 @@ Open the URL printed by Astro. Use ⌘K or Ctrl+K to focus search. Bookmarks, co
 
 ## List your API
 
-[Suggest a free API on GitHub](https://github.com/freeapilist/freeapilist/issues/new?template=new-api.yml) or open a pull request. Maintainers who prefer email can [request a personal invitation](https://freeapilist.dev/submit/#invitation) when requests are open. Both GitHub options work without an invitation. Keep email addresses and private credentials out of issues and pull requests.
+[Create a JSON listing in `data/apis/`](https://github.com/freeapilist/freeapilist/new/main/data/apis), [suggest a free API on GitHub](https://github.com/freeapilist/freeapilist/issues/new?template=new-api.yml), [start from freeapilist.dev/submit](https://freeapilist.dev/submit/), or join [GitHub Discussions](https://github.com/freeapilist/freeapilist/discussions) to ask questions and share projects. Maintainers who prefer email can [request a personal invitation](https://freeapilist.dev/submit/#invitation) when requests are open. GitHub issues and pull requests work without an invitation. Keep email addresses and private credentials out of issues, discussions and pull requests.
 
 ## Catalog
 
