@@ -1,0 +1,29 @@
+{
+  "slug": "coinbeacon",
+  "name": "CoinBeacon API",
+  "provider": "CoinBeacon",
+  "category": "cryptocurrency",
+  "summary": "Crypto funding, liquidations, OI & OHLCV data.",
+  "description": "Read funding rates, liquidations, open interest, OHLCV candles, market cap, a 135-metric screener and scored chart setups across major crypto exchanges.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Daily renewing API credits",
+  "terms": "Free API key (X-API-Key header, HTTPS server-side calls only) is created after a free sign-up with no card and includes a daily renewing allowance of weighted API credits. Free plan is for non-commercial use; commercial use requires a paid plan starting at US$10 per month.",
+  "docs": "https://coinbeacon.io/docs/api",
+  "source": "https://coinbeacon.io/terms/api",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /public/funding/all",
+    "GET /public/liquidations/overview",
+    "GET /public/ohlcv/{exchange}/{symbol}/{timeframe}"
+  ],
+  "tags": [
+    "crypto",
+    "funding rates",
+    "liquidations",
+    "open interest",
+    "ohlcv",
+    "screener"
+  ]
+}
