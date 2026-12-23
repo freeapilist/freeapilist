@@ -1,0 +1,30 @@
+{
+  "slug": "can-i-enter",
+  "name": "Can I enter?",
+  "provider": "CanIEnter",
+  "category": "transport",
+  "description": "Look up visa verdicts, allowed stay lengths, and cited destination entry rules across 199 passports.",
+  "summary": "Visa and entry rules with official citations",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5,
+    "period": "day"
+  },
+  "terms": "Anonymous free access to GET /free/check allows 5 requests per day per IP with no signup, key, or card. Anonymous RFC 7591 agent registration raises /free/check to 20 per day. Dataset is CC BY-NC 4.0 (attribution required, noncommercial only); commercial use and /v1/* endpoints require per-request x402 payment.",
+  "docs": "https://canienter.com/developers",
+  "source": "https://canienter.com/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /free/check",
+    "GET /transparency",
+    "GET /healthz",
+    "GET /stats.json"
+  ],
+  "tags": [
+    "visa",
+    "passports",
+    "entry rules",
+    "travel"
+  ]
+}

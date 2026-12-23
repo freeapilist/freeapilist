@@ -1,0 +1,30 @@
+{
+  "slug": "product-page-extractor",
+  "name": "Product Page Extractor",
+  "provider": "Mohamed Bahaa",
+  "category": "shopping",
+  "description": "Extract structured product names, prices, currencies, stock status, identifiers and offers from e-commerce URLs or raw HTML.",
+  "summary": "Extract product prices and stock from store pages.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free RapidAPI BASIC plan provides a hard limit of 100 requests per month at $0 with no overage billing and no credit card required; a RapidAPI account and API key are needed, and RapidAPI's hub bandwidth platform fee applies only above 10 GB per month. A keyless Cloudflare Workers demo endpoint also allows 10 calls per IP per UTC day without batch support. RapidAPI terms apply and the hosted service is proprietary; confirm commercial production terms with the provider.",
+  "docs": "https://rapidapi.com/MohamedBahaa/api/product-page-extractor",
+  "source": "https://rapidapi.com/MohamedBahaa/api/product-page-extractor/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/extract",
+    "POST /v1/extract",
+    "POST /v1/batch",
+    "POST /mcp"
+  ],
+  "tags": [
+    "product data",
+    "price tracking",
+    "ecommerce",
+    "json-ld"
+  ]
+}

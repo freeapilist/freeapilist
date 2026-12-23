@@ -1,0 +1,29 @@
+{
+  "slug": "aviationapi",
+  "name": "AviationAPI",
+  "provider": "AviationAPI",
+  "category": "transport",
+  "description": "Retrieve FAA terminal procedure charts, chart supplements, and available AIRAC cycle metadata for US airports.",
+  "summary": "FAA airport charts and supplements without a key",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free open-source service",
+  "terms": "No API key, account, or paid plan is required; the hosted service is donation-supported and no explicit rate limit or commercial API SLA is published. Source code is AGPL-3.0 and geared toward flight simulation use.",
+  "docs": "https://api-v2.aviationapi.com/v2/docs",
+  "source": "https://github.com/iccowan/AviationAPIv2",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v2/charts",
+    "GET /v2/charts/many",
+    "GET /v2/charts/chart-supplement",
+    "GET /v2/charts/chart-supplement/many",
+    "GET /v2/charts/available"
+  ],
+  "tags": [
+    "aviation",
+    "faa charts",
+    "airports",
+    "flight simulation"
+  ]
+}

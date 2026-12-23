@@ -1,0 +1,31 @@
+{
+  "slug": "pinterest",
+  "name": "Pinterest API",
+  "provider": "Pinterest",
+  "category": "social",
+  "description": "Manage Pinterest boards, publish Pins, read analytics, and query trending topics through Pinterest’s v5 REST API.",
+  "summary": "Boards, Pins, analytics & trends REST API v5",
+  "auth": "oauth",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "No API access fees apply to Trial or Standard access. Approved Trial apps receive 1,000 requests/day per app (300/day for write categories) with sandboxed Pin/Board creation and no documented expiration. Free Standard access (requiring an OAuth video demo review, available to both multi-user and single-user apps) enables public publishing at up to 100 requests/second per user per app (e.g., 1,000/min org_read, 100/min org_write, 60/min trends_read). Intended for commercial and business integrations; reselling data, long-term storage of non-analytics API data, third-party ad targeting, and AI/ML training without written consent are prohibited.",
+  "docs": "https://developers.pinterest.com/docs/key-concepts/access-tiers/",
+  "source": "https://developers.pinterest.com/docs/reference/rate-limits/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v5/user_account",
+    "GET /v5/boards",
+    "GET /v5/pins",
+    "GET /v5/trends/topics/featured"
+  ],
+  "tags": [
+    "pinterest",
+    "pins",
+    "boards",
+    "social media",
+    "visual discovery"
+  ]
+}

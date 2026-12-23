@@ -1,0 +1,30 @@
+{
+  "slug": "google-blogger",
+  "name": "Blogger API",
+  "provider": "Google",
+  "category": "social",
+  "description": "Read public Blogger blogs, posts, pages and comments or manage authorized blog content.",
+  "summary": "Read and manage Blogger blogs, posts and pages.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Project quotas in Google Cloud Console",
+  "terms": "Blogger API v3 is free to use with no paid tiers or billing setup required. Public blog, post, page and comment reads use a Google Cloud project API key; private blogs and write operations require OAuth 2.0. Per-project quotas are enforced in Google Cloud Console under the Google APIs Terms of Service.",
+  "docs": "https://developers.google.com/blogger/docs/3.0/using",
+  "source": "https://developers.google.com/blogger/docs/3.0/getting_started",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /blogger/v3/blogs/{blogId}",
+    "GET /blogger/v3/blogs/byurl",
+    "GET /blogger/v3/blogs/{blogId}/posts",
+    "GET /blogger/v3/blogs/{blogId}/posts/search",
+    "GET /blogger/v3/blogs/{blogId}/pages"
+  ],
+  "tags": [
+    "blogging",
+    "blogs",
+    "posts",
+    "cms",
+    "google"
+  ]
+}

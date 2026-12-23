@@ -1,0 +1,30 @@
+{
+  "slug": "cartscout",
+  "name": "CartScout",
+  "provider": "CartScout",
+  "category": "shopping",
+  "description": "Extract structured product prices, stock status, variants, deal ratings, and recorded price history from e-commerce product URLs.",
+  "summary": "Extract structured product prices and stock data",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "month"
+  },
+  "terms": "The free BASIC plan on RapidAPI includes 300 requests per month as a hard limit ($0 overage) and 15 requests per minute across endpoints; multi-store comparison, webhooks, and longer price history require paid tiers. A RapidAPI account and RapidAPI credential are required, and RapidAPI marketplace billing and platform bandwidth terms (over 10 GB) apply.",
+  "docs": "https://rapidapi.com/veselinveselinov06/api/cartscout-api",
+  "source": "https://rapidapi.com/veselinveselinov06/api/cartscout-api/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/v1/products/extract",
+    "GET /api/v1/products/history",
+    "GET /api/v1/products/insights",
+    "GET /api/v1/account/usage"
+  ],
+  "tags": [
+    "ecommerce",
+    "price tracking",
+    "product extraction",
+    "shopping data"
+  ]
+}

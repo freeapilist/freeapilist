@@ -1,0 +1,38 @@
+{
+  "slug": "lta-datamall-singapore",
+  "name": "LTA DataMall",
+  "provider": "Land Transport Authority, Singapore",
+  "category": "transport",
+  "description": "Retrieve real-time bus arrivals, routes, carpark availability, traffic speeds, train alerts, taxi stands, and EV charging points across Singapore.",
+  "summary": "Real-time Singapore bus, traffic, and carpark API.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10000000,
+    "period": "day"
+  },
+  "terms": "Free AccountKey registration with no fees or card required; base URL https://datamall2.mytransport.sg (pass AccountKey header). Up to 10 million calls per day; exceeding the threshold may lead to suspension or termination (no overage billing). Commercial and non-commercial use permitted under the Singapore Open Data Licence v1.0 (perpetual, worldwide, royalty-free) with conspicuous source attribution and licence link.",
+  "docs": "https://datamall.lta.gov.sg/content/datamall/en/dynamic-data.html",
+  "source": "https://datamall.lta.gov.sg/content/datamall/en/api-terms-of-service.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /ltaodataservice/v3/BusArrival",
+    "GET /ltaodataservice/BusRoutes",
+    "GET /ltaodataservice/BusServices",
+    "GET /ltaodataservice/BusStops",
+    "GET /ltaodataservice/CarParkAvailabilityv2",
+    "GET /ltaodataservice/EstTravelTimes",
+    "GET /ltaodataservice/v4/TrafficSpeedBands",
+    "GET /ltaodataservice/Taxi-Availability",
+    "GET /ltaodataservice/TrainServiceAlerts",
+    "GET /ltaodataservice/EVChargingPoints",
+    "GET /ltaodataservice/TrafficIncidents",
+    "GET /ltaodataservice/Traffic-Imagesv2"
+  ],
+  "tags": [
+    "singapore",
+    "transit",
+    "traffic",
+    "open data"
+  ]
+}

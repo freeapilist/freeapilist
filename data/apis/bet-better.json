@@ -1,0 +1,30 @@
+{
+  "slug": "bet-better",
+  "name": "Bet Better Open Model API",
+  "provider": "Bet Better",
+  "category": "sports",
+  "description": "Fetch win probabilities, fair odds, projected scores, and fantasy projections across 13+ sports with no API key.",
+  "summary": "Keyless sports win probabilities & score models",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No hard limit (15-min cache)",
+  "terms": "Keyless read-only JSON/CSV feeds, CORS enabled, no account or card required, no hard rate limit (picks and predicted scores cached 15 min; fantasy projections cached 1 hr). Licensed CC BY 4.0 — commercial use and redistribution allowed with attribution to Bet Better (https://betbetter.world). Carries model probabilities and fair odds only (no bookmaker names or market prices). Free picks rows are live; member-only picks appear as locked rows unless filtered with free=1. Research only; 18+.",
+  "docs": "https://betbetter.world/api/",
+  "source": "https://betbetter.world/api/openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /{league}/picks",
+    "GET /{league}/best-bets",
+    "GET /{league}/prop-bets",
+    "GET /predicted-scores/{sport}",
+    "GET /fantasy/{sport}"
+  ],
+  "tags": [
+    "sports",
+    "predictions",
+    "probabilities",
+    "fantasy",
+    "cc-by-4.0"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "pulsedive",
+  "name": "Pulsedive",
+  "provider": "Pulsedive",
+  "category": "security",
+  "description": "Look up threat intelligence, risk scores, linked threats, and curated feeds for domains, IP addresses, and URLs.",
+  "summary": "Look up IOC risk scores, threats, and feeds",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "Free registered accounts (no card required) include 1 request per second, 50 per day, and 500 per month, plus 10 Analyze scans per day (100/month) and up to 50 Explore results; unauthenticated visitor requests are capped at 10 per day and 100 per month. Excess requests return HTTP 429. Restricted to non-commercial use; commercial environments require a paid API plan and copying, selling, or redistributing content is prohibited.",
+  "docs": "https://docs.pulsedive.com/api/overview",
+  "source": "https://pulsedive.com/about/api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/indicator.php",
+    "GET /api/explore.php",
+    "GET /api/threat.php",
+    "GET /api/feed.php",
+    "POST /api/analyze.php"
+  ],
+  "tags": [
+    "threat intelligence",
+    "ioc",
+    "ip reputation",
+    "domain reputation",
+    "security feeds"
+  ]
+}

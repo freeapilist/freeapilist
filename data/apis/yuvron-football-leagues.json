@@ -1,0 +1,35 @@
+{
+  "slug": "yuvron-football-leagues",
+  "name": "Football Leagues",
+  "provider": "Yuvron",
+  "category": "sports",
+  "description": "Fetch live scores, standings, fixtures, lineups, player ratings, and xG stats for 16 football competitions.",
+  "summary": "Live scores, standings, lineups, and xG stats.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "Free RapidAPI Basic plan includes 500 requests/month (hard limit), 1,000 requests/hour, and 10,240 MB/month bandwidth (+$0.001/MB overage). Publisher FAQ claims no card is required, while RapidAPI docs note freemium APIs with paid tiers require a credit card on file. Commercial use is explicitly allowed on the free plan; crests, flags, and player photos remain property of their owners.",
+  "docs": "https://football-api.yuvron.online/reference",
+  "source": "https://rapidapi.com/yuvr99-WHTEITBQbOc/api/football-leagues1/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /competitions",
+    "GET /matches/live",
+    "GET /players/{id}",
+    "GET /search",
+    "GET /{competition}/standings",
+    "GET /{competition}/matches",
+    "GET /{competition}/matches/{id}",
+    "GET /{competition}/stats/expected-goals"
+  ],
+  "tags": [
+    "football",
+    "soccer",
+    "live scores",
+    "standings",
+    "xg"
+  ]
+}

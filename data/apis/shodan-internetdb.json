@@ -1,0 +1,26 @@
+{
+  "slug": "shodan-internetdb",
+  "name": "Shodan InternetDB",
+  "provider": "Shodan",
+  "category": "security",
+  "description": "Look up open ports, hostnames, CPEs, tags, and known CVEs for an IPv4 address without an API key.",
+  "summary": "Keyless IP open-port, CPE, and CVE lookups",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free keyless access (non-commercial)",
+  "terms": "Public access requires no account, API key, or payment card, with weekly database updates and no raw service banners. Free access is for non-commercial use; commercial API usage requires a paid Shodan Corporate or Enterprise license.",
+  "docs": "https://internetdb.shodan.io/docs",
+  "source": "https://blog.shodan.io/5-free-things-for-everybody/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /{ip}"
+  ],
+  "tags": [
+    "ip enrichment",
+    "open ports",
+    "cve",
+    "vulnerabilities",
+    "shodan"
+  ]
+}

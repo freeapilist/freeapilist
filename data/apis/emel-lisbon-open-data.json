@@ -1,0 +1,28 @@
+{
+  "slug": "emel-lisbon-open-data",
+  "name": "EMEL Lisbon Mobility Open Data",
+  "provider": "EMEL",
+  "category": "transport",
+  "description": "Query Lisbon urban mobility datasets covering GIRA bike stations, cycling lanes, parking zones, EV chargers, lifts, and road tunnels.",
+  "summary": "Lisbon bike-share, parking, and EV data",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Keyless public CKAN API; no stated limit",
+  "terms": "No API key, registration, or payment required for read-only CKAN queries on dados.emel.pt. Eight of nine datasets (including GIRA stations OpenAPI spec) are published under CC BY-SA 4.0, permitting commercial reuse with attribution and share-alike; the LEVE EV charging dataset omits a license field in CKAN metadata, so verify per dataset before commercial use. No numeric rate limit is published.",
+  "docs": "https://dados.emel.pt/about",
+  "source": "https://dados.emel.pt/dataset/57181518-0708-4fb5-a7d1-69875dee8478/resource/b67ca5b2-cbc9-45cf-87f1-011f6d3ee037/download/girastations.openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/3/action/package_search",
+    "GET /api/3/action/package_show",
+    "GET /api/3/action/datastore_search"
+  ],
+  "tags": [
+    "lisbon",
+    "portugal",
+    "bike-share",
+    "parking",
+    "open data"
+  ]
+}

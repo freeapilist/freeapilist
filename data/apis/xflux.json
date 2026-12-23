@@ -1,0 +1,33 @@
+{
+  "slug": "xflux",
+  "name": "XFlux",
+  "provider": "XFlux, Inc.",
+  "category": "social",
+  "description": "Read public X profiles, timelines, tweets, search results, and account monitor hits with a recurring free tier.",
+  "summary": "Read public X profiles, timelines, and search",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Permanent Free plan: 1,000 API calls/month, resets monthly, no card required, hard stop with HTTP 429 QUOTA_EXCEEDED. Rate limit 3 req/min; search sub-caps of 30 searches/day, 1 search/min, max 20 results/page, 3,000 tweet results/month, and platform daily spend kill switch (HTTP 503). Includes 1 account monitor (300s min interval; test webhook pings only, live webhook delivery requires Starter+). Note: an optional 30-day Starter trial requires a card and converts to $19/mo unless canceled. No resale/sublicensing without written permission; must comply with X/Twitter terms. Not affiliated with X Corp.",
+  "docs": "https://www.xfluxapi.com/docs/api",
+  "source": "https://www.xfluxapi.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/users/{username}",
+    "GET /api/v1/users/{username}/tweets",
+    "GET /api/v1/tweets/{id}",
+    "GET /api/v1/search",
+    "GET /api/v1/monitors",
+    "GET /api/v1/monitors/{id}/hits"
+  ],
+  "tags": [
+    "social media",
+    "twitter",
+    "x",
+    "search",
+    "monitoring"
+  ]
+}

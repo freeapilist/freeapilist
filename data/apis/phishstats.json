@@ -1,0 +1,28 @@
+{
+  "slug": "phishstats",
+  "name": "PhishStats",
+  "provider": "PhishStats",
+  "category": "security",
+  "description": "Search verified phishing URLs, domains, IP addresses, ASNs, and machine-learning threat scores.",
+  "summary": "Query phishing URLs, IPs, and threat scores",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "Anonymous access allows 50 requests per day per IP (~20/min burst) with no card required; registering a free account and sending the API key in the X-API-Key header raises this to 150 requests per day (~120/min burst). Quotas reset at UTC midnight and enforce hard HTTP 429 limits. Provided for security research and threat intelligence; reselling or redistributing raw data feeds requires written permission, and listed URLs may point to live phishing sites.",
+  "docs": "https://phishstats.info/api-docs",
+  "source": "https://phishstats.info/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/phishing"
+  ],
+  "tags": [
+    "phishing",
+    "threat intelligence",
+    "url reputation",
+    "ioc",
+    "security feed"
+  ]
+}

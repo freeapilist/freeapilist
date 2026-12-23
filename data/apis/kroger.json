@@ -1,0 +1,32 @@
+{
+  "slug": "kroger",
+  "name": "Kroger",
+  "provider": "The Kroger Co.",
+  "category": "shopping",
+  "description": "Search Kroger grocery products, store locations, chains, and departments, or add items to an authenticated customer's cart.",
+  "summary": "Grocery products, store locations, and cart APIs",
+  "auth": "oauth",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "1,600–10,000 calls per day by API",
+  "terms": "Free self-service Public APIs using OAuth 2.0 (client credentials for Products and Locations; customer authorization code for Cart and Identity). Limits reset 24 hours after the first call: 10,000/day for Products, 1,600/day per endpoint for Locations (/locations, /chains, /departments), and 5,000/day each for Cart and Identity, returning HTTP 429 when exceeded (exceeding limits requires Kroger approval and may incur charges). Acceptable Use prohibits comparing prices across retailers, modifying product or store values, scraping to build a database, and storing customer data; primary Kroger logos are limited to non-monetized Add-to-Cart integrations.",
+  "docs": "https://developer.kroger.com/documentation/public/getting-started/quick-start",
+  "source": "https://developer.kroger.com/support/faq",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/products",
+    "GET /v1/locations",
+    "GET /v1/chains",
+    "GET /v1/departments",
+    "PUT /v1/cart/add",
+    "GET /v1/identity/profile"
+  ],
+  "tags": [
+    "grocery",
+    "retail",
+    "products",
+    "stores",
+    "food",
+    "shopping cart"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "oti-labs-domain-intelligence",
+  "name": "Domain Intelligence API",
+  "provider": "OTI Labs",
+  "category": "security",
+  "description": "Retrieve public WHOIS/RDAP, DNS records, live TLS certificates, active subdomains, and SPF, DMARC, and DKIM posture for a domain in one REST call.",
+  "summary": "WHOIS, DNS, SSL, subdomains, and email security.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Free direct OTI Labs keys require only an email (one per email, no credit card) and include 1,000 successful requests per calendar month (renewing on the 1st UTC) at up to 120 requests per minute across all endpoints. Failed requests do not count, and exhausted keys return HTTP 402 rather than auto-billing overages. Public domain lookups for security, monitoring, and business workflows are permitted; reselling the API or bulk data copies as a competing service is prohibited.",
+  "docs": "https://oti-labs.com/domain-intelligence-api",
+  "source": "https://oti-labs.com/free-api-key",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /lookup/{domain}",
+    "GET /domain/{domain}/whois",
+    "GET /domain/{domain}/dns",
+    "GET /domain/{domain}/ssl",
+    "GET /domain/{domain}/subdomains",
+    "GET /domain/{domain}/email-security"
+  ],
+  "tags": [
+    "domain intelligence",
+    "whois",
+    "dns",
+    "ssl certificates",
+    "email security"
+  ]
+}
