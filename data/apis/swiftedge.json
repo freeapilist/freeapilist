@@ -3,25 +3,28 @@
   "name": "Swiftedge",
   "provider": "Swiftedge",
   "category": "cryptocurrency",
-  "description": "View supported markets and summaries of prices, funding and open interest.",
+  "description": "Live order flow data covering order book, candles, large trades, liquidation map, funding, and key levels across markets, plus an MCP server for AI agents.",
+  "summary": "Live order book, candles, liquidations and MCP.",
   "auth": "none",
   "commercial": "unknown",
   "quota": {
     "limit": 100,
     "period": "day"
   },
-  "terms": "Keyless access is limited per IP. A free API key raises the allowance to 1,000 calls per day. Responses are cached for 15 seconds.",
+  "terms": "Free keyless access allows 100 calls per day and 10 calls per minute per IP with no API key or card required, covering order book, candles, large trades, liquidation map, funding, key levels, and the MCP server (uk.swiftedge/orderflow). Free numbers may be shown in your app, website, or bot with a visible link to swiftedge.uk next to them.",
   "docs": "https://swiftedge.uk/developers",
   "source": "https://swiftedge.uk/developers",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-23",
   "endpoints": [
     "GET /api/v1/markets",
-    "GET /api/v1/markets-overview"
+    "GET /api/v1/markets-overview",
+    "GET /api/v1/snapshot"
   ],
   "tags": [
     "order flow",
     "prices",
     "market data",
-    "open interest"
+    "open interest",
+    "mcp"
   ]
 }
