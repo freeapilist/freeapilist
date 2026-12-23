@@ -3,22 +3,26 @@
   "name": "SLDX",
   "provider": "SLDX",
   "category": "finance",
-  "description": "Read Brazilian equity prices and company fundamentals from B3 markets.",
+  "description": "Brazilian financial market data: B3 stocks (prices, fundamentals, history, dividends, options chain with Greeks), CVM filings and financial statements, investment funds, currencies and crypto, commodities, and economic indicators (Selic, IPCA, IGP-M, CDI). Also available as an MCP server for AI agents.",
   "auth": "key",
   "commercial": "unknown",
   "quota": null,
   "allowance": "300 credits / rolling 30 days",
-  "terms": "The free plan covers Brazilian shares, indices and currency data, and cryptocurrency modules. It includes 300 credits per rolling 30 days without a payment card. Different requests can have different credit costs.",
+  "terms": "The free plan includes 300 credits per rolling 30 days with no credit card required; per-endpoint credit costs are listed in the x-credit-cost field of the OpenAPI spec (/openapi), and authenticated responses return X-SLDXAPI-RemainingCredits and X-SLDXAPI-RequestCost headers (HTTP 429 on limit). A no-signup demo (no token or Bearer demo) covers /stock-price and /stock-fundamentals for PETR4, VALE3, ITUB4, and MXRF11 plus /indicators/selic and /indicators/ipca at 30 calls per hour per IP. Also available as an MCP server.",
   "docs": "https://api.sldx.com.br/docs/",
   "source": "https://api.sldx.com.br/llms.txt",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-23",
   "endpoints": [
     "GET /stock-price/{symbol}",
-    "GET /stock-fundamentals/{symbol}"
+    "GET /stock-fundamentals/{symbol}",
+    "GET /indicators/selic",
+    "GET /indicators/ipca"
   ],
   "tags": [
     "brazil",
     "b3",
-    "equities"
+    "equities",
+    "economic indicators",
+    "mcp"
   ]
 }
