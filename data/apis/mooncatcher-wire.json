@@ -1,0 +1,50 @@
+{
+  "slug": "mooncatcher-wire",
+  "name": "Mooncatcher Wire",
+  "provider": "Mooncatcher Wire",
+  "category": "cryptocurrency",
+  "description": "Read live crypto news ranked by market impact, search stories, and fetch a daily AI digest.",
+  "summary": "Crypto news ranked by market impact.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The remote MCP server and RSS feed are free and need no account or API key. The MCP endpoint is read-only and uses Streamable HTTP.",
+  "docs": "https://www.mooncatcherwire.com/agents/",
+  "source": "https://www.mooncatcherwire.com/agents/",
+  "reviewed": "2026-12-23",
+  "endpoints": [
+    "POST /mcp",
+    "GET /feed.xml"
+  ],
+  "tags": [
+    "crypto news",
+    "mcp",
+    "rss",
+    "market impact"
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
