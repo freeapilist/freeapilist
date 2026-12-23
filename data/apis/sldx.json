@@ -4,6 +4,7 @@
   "provider": "SLDX",
   "category": "finance",
   "description": "Brazilian financial market data: B3 stocks (prices, fundamentals, history, dividends, options chain with Greeks), CVM filings and financial statements, investment funds, currencies and crypto, commodities, and economic indicators (Selic, IPCA, IGP-M, CDI). Also available as an MCP server for AI agents.",
+  "summary": "Brazilian B3 stocks, funds, CVM filings and macro.",
   "auth": "key",
   "commercial": "unknown",
   "quota": null,
