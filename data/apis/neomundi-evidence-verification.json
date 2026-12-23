@@ -1,0 +1,26 @@
+{
+  "slug": "neomundi-evidence-verification",
+  "name": "NeoMundi Evidence Verification",
+  "provider": "NeoMundi",
+  "category": "ai",
+  "description": "Look up signed NeoMundi AI measurement records by request ID to verify Ed25519 signatures, SHA-256 payload digests and public JWKS keys.",
+  "summary": "Verify signed AI measurement records and keys.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public verification and JWKS endpoints work without an account, API key or billing setup. Rate limits and commercial reuse terms are not specified on the documentation page. Only existing NeoMundi-issued measurement records can be verified; creating new measurements requires a separate authenticated NeoMundi account.",
+  "docs": "https://neomundi.io/verified-ai-evidence/",
+  "source": "https://neomundi.io/verified-ai-evidence/",
+  "reviewed": "2026-12-23",
+  "endpoints": [
+    "GET /v1/rgc/verify/{request_id}",
+    "GET /v1/rgc/jwks"
+  ],
+  "tags": [
+    "ai audit",
+    "cryptographic verification",
+    "ed25519",
+    "jwks",
+    "provenance"
+  ]
+}
