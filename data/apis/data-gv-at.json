@@ -1,0 +1,31 @@
+{
+  "slug": "data-gv-at",
+  "name": "Data.gv.at Catalog",
+  "provider": "Government of Austria",
+  "category": "government",
+  "description": "Search Austria's national open government data catalog for datasets, catalogues, vocabularies and CKAN-compatible metadata records.",
+  "summary": "Austrian national open data search and catalog API",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Keyless catalog search",
+  "terms": "Public read endpoints on Hub-Search and Hub-Repo require no API key or registration and have no published fee or card requirement. Write and indexing routes require an API key. Check each dataset distribution's license metadata (commonly CC BY 4.0 under Cooperation OGD Austria) before reuse.",
+  "docs": "https://www.data.gv.at/api/hub/search/",
+  "source": "https://www.data.gv.at/api/hub/search/openapi.yaml",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/hub/search/search",
+    "GET /api/hub/search/datasets/{id}",
+    "GET /api/hub/search/catalogues",
+    "GET /api/hub/search/ckan/package_search",
+    "GET /api/hub/search/ckan/package_show",
+    "GET /api/hub/repo/catalogues"
+  ],
+  "tags": [
+    "Austria",
+    "open data",
+    "DCAT-AP",
+    "Piveau",
+    "CKAN"
+  ]
+}

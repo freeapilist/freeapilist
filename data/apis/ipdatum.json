@@ -1,0 +1,30 @@
+{
+  "slug": "ipdatum",
+  "name": "IPDatum",
+  "provider": "IPDatum",
+  "category": "geolocation",
+  "description": "Look up IPv4 and IPv6 geolocation, calibrated accuracy radii, ASN metadata and VPN, Tor or proxy flags.",
+  "summary": "IP geolocation, ASN, batch and privacy flags",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 250,
+    "period": "day"
+  },
+  "terms": "Keyless access allows 250 requests per day with no signup or credit card. A free dashboard account raises the quota to 2,000 requests per day (up to 5,000 per day with a residential Community Probe), including 100-IP batch calls counted per IP. Paid Pro plans explicitly list commercial SaaS and production rights; confirm commercial scope in the terms and do not scrape, reconstruct or resell the dataset.",
+  "docs": "https://www.ipdatum.com/docs",
+  "source": "https://www.ipdatum.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/ip",
+    "GET /v1/ip/{address}",
+    "POST /v1/ip/batch",
+    "GET /v1/asn/{asn_or_ip}"
+  ],
+  "tags": [
+    "ip geolocation",
+    "asn",
+    "vpn detection",
+    "batch lookup"
+  ]
+}

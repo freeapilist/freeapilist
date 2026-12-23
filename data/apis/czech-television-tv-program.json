@@ -1,0 +1,28 @@
+{
+  "slug": "czech-television-tv-program",
+  "name": "Czech Television TV Program",
+  "provider": "Česká televize",
+  "category": "entertainment",
+  "description": "Fetch daily broadcast schedules for Česká televize channels (ČT1, ČT2, ČT24, ČT sport, ČT :D, ČT art, and ČT3) in XML or JSON format with optional regional variants.",
+  "summary": "Czech TV daily schedules in XML or JSON",
+  "auth": "account",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1,
+    "period": "minute"
+  },
+  "terms": "Self-service registration asks only for a login name, email, destination URL, and email activation (no payment or card fields; no explicit fee or free-tier label is printed). Capped at 1 request per minute. Non-personal use is limited to displaying ČT's TV program without modifying data or stripping links to ČT; redistributing raw data or credentials is prohibited. Provided without warranty and may be revoked at any time. From Jan 1, 2027, past broadcast days will no longer be served (through 2026, history starts Jan 1, 2026).",
+  "docs": "https://www.ceskatelevize.cz/xml/tv-program/informace/",
+  "source": "https://www.ceskatelevize.cz/xml/tv-program/registrace/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /services-old/programme/xml/schedule.php"
+  ],
+  "tags": [
+    "tv schedules",
+    "epg",
+    "xml",
+    "json",
+    "czechia"
+  ]
+}

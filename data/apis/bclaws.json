@@ -1,0 +1,29 @@
+{
+  "slug": "bclaws",
+  "name": "BC Laws",
+  "provider": "King's Printer of British Columbia",
+  "category": "government",
+  "description": "Browse, search, and retrieve British Columbia provincial statutes, regulations, and legislative XML documents.",
+  "summary": "BC statutes, regulations, and XML search",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public XML API",
+  "terms": "Free keyless REST XML access with no published request cap; full-text search caps result windows at 100 hits, fragments under 10, and fragment length under 200 characters. Commercial and non-commercial reuse are permitted under the King's Printer Licence – British Columbia with due diligence on accuracy and the mandatory attribution and non-official version notice.",
+  "docs": "https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html",
+  "source": "https://www.bclaws.gov.bc.ca/standards/Licence.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /civix/content/{aspect}",
+    "GET /civix/content/{aspect}/{index}",
+    "GET /civix/document/id/{aspect}/{index}/{document}/xml",
+    "GET /civix/search/{aspect}/fullsearch"
+  ],
+  "tags": [
+    "canada",
+    "british columbia",
+    "legislation",
+    "statutes",
+    "xml"
+  ]
+}

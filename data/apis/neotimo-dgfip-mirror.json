@@ -1,0 +1,28 @@
+{
+  "slug": "neotimo-dgfip-mirror",
+  "name": "Neotimo DGFiP Mirror",
+  "provider": "Neotimo",
+  "category": "government",
+  "description": "Check whether a French business SIREN or SIRET is registered to receive electronic invoices and retrieve its active DGFiP addressing levels.",
+  "summary": "French DGFiP e-invoicing directory mirror by SIRET",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "Free without registration, API key, or credit card at 10 requests per minute per IP; excess requests return HTTP 429 with a Retry-After header. Mirror data syncs daily from the official French DGFiP directory and responses are cached server-side for 24 hours. Commercial software and website integration is supported, while systematic scraping is prohibited under Neotimo's terms; separate invoicing endpoints require an account.",
+  "docs": "https://neotimo.com/api/docs/",
+  "source": "https://neotimo.com/annuaire-dgfip",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/neotimo/annuaire/routing/{id}"
+  ],
+  "tags": [
+    "france",
+    "dgfip",
+    "siret",
+    "siren",
+    "e-invoicing"
+  ]
+}

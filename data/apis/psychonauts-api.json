@@ -1,0 +1,26 @@
+{
+  "slug": "psychonauts-api",
+  "name": "Psychonauts API",
+  "provider": "Tamim Hamoudi",
+  "category": "games",
+  "description": "Retrieve Psychonauts video game characters and PSI-powers with optional name, gender and limit filters.",
+  "summary": "Psychonauts characters and PSI-powers JSON API",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Open public fan API, no key required",
+  "terms": "Free keyless public access with no registration, paid tiers, or published numeric rate limit. Source code is MIT-licensed, but the maintainer states the site is an unofficial fan service for educational purposes only and all Psychonauts characters and IP belong to Double Fine Productions.",
+  "docs": "https://psychonauts-api.vercel.app/",
+  "source": "https://github.com/thamudi/psychonauts-api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/characters",
+    "GET /api/powers"
+  ],
+  "tags": [
+    "psychonauts",
+    "video games",
+    "characters",
+    "game data"
+  ]
+}

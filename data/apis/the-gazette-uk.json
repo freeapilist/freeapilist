@@ -1,0 +1,32 @@
+{
+  "slug": "the-gazette-uk",
+  "name": "The Gazette Open Data",
+  "provider": "The Gazette",
+  "category": "government",
+  "description": "Search UK official public record notices, linked data records, and archival SPARQL datasets across the London, Edinburgh, and Belfast Gazettes.",
+  "summary": "UK official gazette notices, linked data & SPARQL",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 5,
+    "period": "10 seconds"
+  },
+  "terms": "Free read-only open data without registration or an API key under the Open Government Licence v3.0 with citation to The Gazette; OGL v3.0 does not cover re-use of personal data. Fair use limits automated clients to 5 requests per 10 seconds, requires a unique User-Agent with contact details, respects robots.txt and 429 Retry-After headers, and limits crawling to 9pm-7am UK. OAuth and paid Data Services apply only to notice placement or bulk subscription feeds.",
+  "docs": "https://github.com/TheGazette/DevDocs",
+  "source": "https://www.thegazette.co.uk/data",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /all-notices/notice/data.json",
+    "GET /all-notices/notice/data.feed",
+    "GET /notice/{notice-id}/data.jsonld",
+    "GET /sparql",
+    "GET /longitudinal-dataset/sparql"
+  ],
+  "tags": [
+    "united kingdom",
+    "official gazette",
+    "linked data",
+    "sparql",
+    "public records"
+  ]
+}

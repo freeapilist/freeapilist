@@ -1,0 +1,32 @@
+{
+  "slug": "pink-agentic-ai-payments-sandbox",
+  "name": "Pink Agentic AI Payments Sandbox",
+  "provider": "PinkWallet",
+  "category": "finance",
+  "description": "Test AI agent payment policy checks, budgets, and human approval workflows in a simulated sandbox.",
+  "summary": "Test AI agent payment policies in a free sandbox.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free public sandbox",
+  "terms": "Free public sandbox with test credentials only and no real money movement; no signup or credit card is required. Workspaces persist until 30 days of inactivity, and no fixed request cap is published. Production use requires a separate $99/month pilot tenant.",
+  "docs": "https://pinkwallet.com/agentic/developers/connect-via-rest/",
+  "source": "https://agentic-sandbox.pinkwallet.com/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/sandbox/workspaces",
+    "GET /v1/budget",
+    "GET /v1/payees",
+    "GET /v1/rules",
+    "POST /v1/payments/check",
+    "POST /v1/payments",
+    "GET /v1/payments/{id}"
+  ],
+  "tags": [
+    "ai agents",
+    "payment policies",
+    "spending controls",
+    "sandbox",
+    "mcp"
+  ]
+}

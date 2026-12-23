@@ -1,0 +1,28 @@
+{
+  "slug": "positionstack",
+  "name": "Positionstack",
+  "provider": "APILayer",
+  "category": "geolocation",
+  "description": "Convert global addresses and place names into coordinates and perform reverse geocoding.",
+  "summary": "Global forward and reverse geocoding",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The Free plan includes 100 requests per month for personal, non-commercial use with forward geocoding, reverse geocoding and HTTPS encryption. Overages apply only to paid plans (the Free plan has no overage rate in APILayer's catalog and overage pricing table). Commercial use, XML/GeoJSON output, embeddable maps, multiple languages, batch requests and support require a paid plan.",
+  "docs": "https://docs.apilayer.com/positionstack/docs/quickstart-guide",
+  "source": "https://positionstack.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/forward",
+    "GET /v1/reverse"
+  ],
+  "tags": [
+    "geocoding",
+    "reverse geocoding",
+    "addresses",
+    "coordinates"
+  ]
+}
