@@ -1,0 +1,31 @@
+{
+  "slug": "akil-kuran",
+  "name": "Akıl Kuran API",
+  "provider": "Akıl Kuran",
+  "category": "books",
+  "description": "Look up Qur'an verses with Turkish translations, word-by-word analysis, Arabic roots, concepts and related verses.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Free API key from an Akıl Kuran account. Each key allows 60 requests per minute (20 for search) and 10,000 per day. Commercial use is allowed with visible credit to Akıl Kuran and the translator; translators keep their own rights. Call it from a server, as browser CORS is not enabled.",
+  "docs": "https://akilkuran.com/docs/api",
+  "source": "https://github.com/alitura1/akilkuran-api",
+  "reviewed": "2026-12-23",
+  "endpoints": [
+    "GET /surahs/{id}/verses/{n}",
+    "GET /surahs/{id}/verses/{n}/words",
+    "GET /roots/{latin}",
+    "GET /search"
+  ],
+  "tags": [
+    "quran",
+    "turkish",
+    "translations",
+    "arabic roots",
+    "mcp"
+  ],
+  "summary": "Qur'an text, Turkish translations and roots."
+}
