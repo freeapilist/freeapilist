@@ -110,6 +110,8 @@ node packages/freeapilist/cli.mjs categories
 
 To expose `search_free_apis`, `get_free_api`, `list_api_categories` and `build_listing_submission_url` to Claude Code, Cursor, Windsurf or Antigravity, point an MCP `stdio` entry at `node /path/to/freeapilist/packages/freeapilist/cli.mjs mcp` (or `npx -y freeapilist mcp` once published to npm).
 
+The server is also listed on [Glama](https://glama.ai/mcp/servers/freeapilist/freeapilist).
+
 ### How we review APIs
 
 APIs qualify if they offer ongoing free access or a recurring free allowance. Time-limited trials and one-time credits don’t qualify. For each listing, we check the provider’s documentation, test public endpoints where possible and record the review date.
