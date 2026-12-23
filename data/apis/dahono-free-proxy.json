@@ -1,0 +1,27 @@
+{
+  "slug": "dahono-free-proxy",
+  "name": "Dahono Free Proxy",
+  "provider": "Dahono Router",
+  "category": "development",
+  "description": "Query a live-tested feed of public HTTP, HTTPS, SOCKS4, and SOCKS5 proxies filtered by country, protocol, anonymity, latency, and uptime.",
+  "summary": "Live-tested public proxy list API",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Free public keyless API limited to 30 requests per minute per IP (up to 100 proxies per page in JSON or plain-text format), refreshed every 60 seconds from an open community feed not operated by Dahono. Companion GitHub mirror is MIT-licensed; public proxies are intended for testing and learning, not sensitive traffic.",
+  "docs": "https://router.dahono.com/proxy/free",
+  "source": "https://router.dahono.com/proxy/free",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/proxy/free"
+  ],
+  "tags": [
+    "proxy list",
+    "networking",
+    "socks5",
+    "http proxy"
+  ]
+}

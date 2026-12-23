@@ -1,0 +1,30 @@
+{
+  "slug": "enrichednow",
+  "name": "EnrichedNow Scraper API",
+  "provider": "EnrichedNow",
+  "category": "development",
+  "description": "Run structured web scrapers across public pages and retrieve normalized JSON records and screenshots.",
+  "summary": "Structured web scraping and data extraction API.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "1,000 units / month",
+  "terms": "Every account includes 1,000 free units per calendar month (UTC) with no credit card required and up to 2 concurrent runs. Failed, unsupported, or cancelled runs cost 0 units, and requests return HTTP 402 with no automatic overages once free units are spent. Intended for business use (one free account per person or company); Datasets endpoints require separate early access.",
+  "docs": "https://docs.enrichednow.com/api-reference/",
+  "source": "https://enrichednow.com/scrapers/pricing/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/scrapers",
+    "GET /v1/scrapers/{id}",
+    "POST /v1/scrapers/{id}/runs",
+    "GET /v1/runs/{id}",
+    "GET /v1/runs/{id}/records",
+    "GET /v1/usage"
+  ],
+  "tags": [
+    "web scraping",
+    "data extraction",
+    "structured data",
+    "webhooks"
+  ]
+}

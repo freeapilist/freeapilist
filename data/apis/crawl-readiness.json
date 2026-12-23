@@ -1,0 +1,38 @@
+{
+  "slug": "crawl-readiness",
+  "name": "Crawl Readiness",
+  "provider": "Tundrastone",
+  "category": "development",
+  "description": "Audit websites against 60 AI crawlers, validate robots.txt and JSON-LD schema, check content parity, and verify AI access permissions with signed receipts.",
+  "summary": "AI crawler readiness and permission audit API",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "Free plan ($0/month, no credit card required) includes 50 readiness checks per month and 1 API key sent in the x-api-key header, covering audit, permission, and file generator endpoints. Core audit endpoints and up to 25 permission checks per day per network also work anonymously without a key.",
+  "docs": "https://www.crawlreadiness.com/mcp",
+  "source": "https://www.crawlreadiness.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/check",
+    "GET /api/permission",
+    "POST /api/permission",
+    "GET /api/permission-key",
+    "GET /api/validate-schema",
+    "GET /api/validate-robots",
+    "POST /api/validate-robots",
+    "GET /api/check-parity",
+    "GET /api/generate-llms",
+    "GET /api/generate-robots",
+    "GET /api/generate-schema"
+  ],
+  "tags": [
+    "ai crawlers",
+    "robots.txt",
+    "json-ld",
+    "seo",
+    "web audit"
+  ]
+}

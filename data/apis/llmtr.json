@@ -1,0 +1,29 @@
+{
+  "slug": "llmtr",
+  "name": "LLMTR AI Gateway",
+  "provider": "Knowhy",
+  "category": "ai",
+  "description": "Call OpenAI-compatible chat models and inspect live catalog metadata across global and Turkey-hosted providers with a single API key.",
+  "summary": "OpenAI-compatible gateway with daily free models",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Daily free quota on select models",
+  "terms": "Free account and Bearer API key access ongoing daily-quota free models such as nvidia/nemotron-3-ultra-550b-a55b, nvidia/nemotron-3.5-super-vl-free, qwen/qwen3.8-27b-free, openai/gpt-oss-safeguard-20b, and thinkingmachines/inkling-2-mini-free ($0/1M tokens; quotas renew daily and return HTTP 429 rather than auto-billing or routing to paid models). GET /v1/models needs no auth. Exact numeric daily caps are not fixed; unfunded accounts face tighter burst limits (429 unpaid_account_limit), certain promo/preview free models are time-limited or require a one-time $5 minimum top-up or one-time feedback, and prompts sent to some free rows may be retained by upstream providers for training.",
+  "docs": "https://llmtr.com/docs/en/quickstart/",
+  "source": "https://llmtr.com/docs/en/gateway/nemotron-3-5-super-vl/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/models",
+    "POST /v1/chat/completions",
+    "POST /v1/responses",
+    "POST /v1/feedback"
+  ],
+  "tags": [
+    "llm",
+    "ai-gateway",
+    "openai-compatible",
+    "chat-completions",
+    "multimodal"
+  ]
+}

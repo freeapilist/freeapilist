@@ -1,0 +1,34 @@
+{
+  "slug": "email-spam-tester",
+  "name": "Email Spam Tester",
+  "provider": "Serhii Tanichev",
+  "category": "email",
+  "description": "Audit email deliverability with 42 spam and authentication checks and run instant DNS lookups for SPF, DKIM, DMARC, MX, BIMI, and blocklists.",
+  "summary": "Test spam score, SPF, DKIM, DMARC and blocklists",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5 tests / 300 DNS checks per day",
+  "terms": "No signup, API key, or credit card required. The first 100,000 spam test reports are free with no per-person cap, after which Terms guarantee 5 tests per IP per day permanently free. Free DNS and header tools allow 30 requests/minute and 300/day per IP; full domain infrastructure checks allow 6/minute and 50/day per IP (or 30/minute and 500/day with an optional free self-issued key), returning HTTP 429 with Retry-After above limits. Test only messages and domains you are entitled to check.",
+  "docs": "https://email-spam-tester.com/api-docs/",
+  "source": "https://email-spam-tester.com/terms/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/health",
+    "POST /api/v1/inbox",
+    "GET /api/v1/tests/{slug}/status",
+    "GET /api/v1/tests/{slug}",
+    "GET /api/v1/tools/spf",
+    "GET /api/v1/tools/dmarc",
+    "GET /api/v1/tools/dkim",
+    "GET /api/v1/tools/blocklist",
+    "GET /api/v1/infra/check"
+  ],
+  "tags": [
+    "email deliverability",
+    "spam score",
+    "spf",
+    "dkim",
+    "dmarc"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "technical-analysis-api",
+  "name": "Technical Analysis API",
+  "provider": "Technical Analysis API",
+  "category": "cryptocurrency",
+  "description": "Fetch cryptocurrency technical indicators, Reddit and Twitter sentiment scores, and supported coin metadata.",
+  "summary": "Crypto technical indicators and social sentiment",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "terms": "The permanent $0/month Free plan includes 10 API calls per day for testing or hobby projects with email registration and no credit card required; paid plans use separate Stripe checkout links, so free keys are not auto-billed. Authenticate by passing the issued key in the apiKey query parameter on the documented Swagger routes (homepage previews show older path aliases). Commercial licensing terms are not published. Outputs are analytical indicators only and not trading or investment advice.",
+  "docs": "https://technical-analysis-api.com/documentation",
+  "source": "https://technical-analysis-api.com/sign-up",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/detail/overview",
+    "GET /api/v1/detail/{coin_symbol}",
+    "GET /api/v1/strategy/{strategy}/{coin_symbol}",
+    "GET /api/v1/sentiment/{coin_symbol}",
+    "GET /api/v1/analysis/{coin_symbol}"
+  ],
+  "tags": [
+    "technical analysis",
+    "crypto indicators",
+    "social sentiment",
+    "cryptocurrency"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "pictograph",
+  "name": "Pictograph",
+  "provider": "Pictograph",
+  "category": "ai",
+  "description": "Manage computer vision datasets, search uploaded images by visual similarity or auto-tags, export annotations, and configure edge deployments.",
+  "summary": "Manage vision datasets, search images and export",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 2000,
+    "period": "hour"
+  },
+  "terms": "Free plan requires no credit card and allows 2,000 API requests per sliding hour per key, up to 10,000 images, and 5 GB storage. Dataset management, uploads, automatic indexing and tagging, visual similarity and tag search, annotations, exports in 12 formats, and edge or local deployment management are always free. Managed GPU training, batch auto-annotation, and cloud GPU endpoints draw from a one-time $25 starter credit and pause when depleted unless you add a card or upgrade. Authenticate via the X-API-Key header. Reselling the service or creating multiple free accounts to bypass limits is prohibited.",
+  "docs": "https://pictograph.io/docs/api-reference",
+  "source": "https://pictograph.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/developer/datasets/",
+    "POST /api/v1/developer/images/upload",
+    "GET /api/v1/developer/search/similar",
+    "GET /api/v1/developer/search/by-tags",
+    "GET /api/v1/developer/annotations/{dataset}/{image_path}",
+    "POST /api/v1/developer/exports/"
+  ],
+  "tags": [
+    "computer vision",
+    "image datasets",
+    "image tagging",
+    "visual search",
+    "annotations"
+  ]
+}
