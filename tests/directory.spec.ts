@@ -37,6 +37,35 @@ test("@smoke search links combine endpoint and provider terms with exact quota p
   await expect(cards(page)).toHaveCount(12)
 })
 
+test("words such as free and API keep every result, and a typed name comes first", async ({
+  page,
+}) => {
+  await page.goto("/?q=weather")
+  const search = page.getByRole("searchbox")
+  const title = page.locator("#result-title")
+  await expect(title).toHaveText(/^\d{2,} APIs$/)
+  const total = await title.innerText()
+
+  await page.goto("/?q=free+weather+api")
+  await expect(search).toHaveValue("free weather api")
+  await expect(title).toHaveText(total)
+
+  await search.fill("free api")
+  await expect(title).toHaveText((await page.locator('[data-count="all"]').innerText()) + " APIs")
+  await expect(cards(page)).toHaveCount(12)
+  await expect(page.getByRole("heading", { name: "No matches" })).toBeHidden()
+
+  await search.fill("open meteo api")
+  await expect(cards(page).first()).toHaveAttribute("data-api", "open-meteo")
+  await page.getByRole("combobox", { name: "Sort APIs" }).selectOption("az")
+  const ascending = await cards(page).getByRole("heading").allTextContents()
+  expect(ascending).toEqual([...ascending].sort(new Intl.Collator("en").compare))
+
+  await page.goto("/categories/")
+  await search.fill("free weather api")
+  await expect(page.locator("[data-category]:visible a")).toHaveText(["Weather"])
+})
+
 test("authentication controls stay synchronized and filters intersect", async ({ page }) => {
   await page.goto("/")
   await page.keyboard.press("Control+k")
