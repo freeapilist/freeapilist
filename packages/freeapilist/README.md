@@ -1,4 +1,6 @@
 # `freeapilist` — CLI & MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-freeapilist-freeapilist-d82a1185/badge.svg)](https://www.tensorblock.co/mcp/servers/github-freeapilist-freeapilist-d82a1185)
+
 
 Search, filter, and inspect **1,600+ reviewed free and public APIs** from [FreeAPIList](https://freeapilist.dev/) right from your terminal or inside AI coding assistants (**Claude Code**, **Cursor**, **Windsurf**, **VS Code**, **Antigravity**) over the Model Context Protocol (`stdio`).
 
