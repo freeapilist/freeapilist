@@ -1,0 +1,25 @@
+{
+  "slug": "runsby-autonomy-levels",
+  "name": "RunsBy Autonomy Levels",
+  "provider": "RunsBy.ai",
+  "category": "open-data",
+  "description": "Read daily-rebuilt autonomy grades (A0 to A5) for AI-run businesses with evidence links and expiry dates.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Daily public JSON feed",
+  "terms": "Free read-only GET endpoints with no API key, no sign-up, and no paid tier, rebuilt daily. Licensed under CC BY 4.0 with visible credit to RunsBy.ai.",
+  "docs": "https://www.runsby.ai/standard/#api",
+  "source": "https://www.runsby.ai/data/levels/index.json",
+  "reviewed": "2026-12-23",
+  "endpoints": [
+    "GET /data/levels/index.json",
+    "GET /data/levels/{slug}.json"
+  ],
+  "tags": [
+    "ai autonomy",
+    "benchmarks",
+    "open data",
+    "cc-by-4.0"
+  ]
+}
