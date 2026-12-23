@@ -1,0 +1,37 @@
+{
+  "slug": "verified-handles",
+  "name": "Verified Handles",
+  "provider": "JEMEDIA",
+  "category": "open-data",
+  "description": "Look up official social media handles, websites, and revision history for notable public figures and organizations.",
+  "summary": "Verify official social handles of public figures.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Anonymous JSON reads allow 120 requests per minute per IP (batch lookups count one read per key) with CORS enabled; optional API keys are only needed to contribute edits. Entry text is CC0 1.0 Public Domain (commercial use allowed), except Wikipedia descriptions under CC BY-SA 4.0 and separately licensed images. Covers notable public figures and organizations only; private individuals and email addresses are excluded.",
+  "docs": "https://verifiedhandles.org/developers",
+  "source": "https://verifiedhandles.org/policies/tos",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/entities/{vhid}",
+    "GET /api/v1/entities",
+    "GET /api/v1/entities/{vhid}/handles",
+    "GET /api/v1/entities/{vhid}/history",
+    "GET /api/v1/search",
+    "GET /api/v1/suggest",
+    "GET /api/v1/trending",
+    "GET /api/v1/handles",
+    "GET /api/v1/lookup",
+    "GET /api/v1/platforms"
+  ],
+  "tags": [
+    "social handles",
+    "verification",
+    "public figures",
+    "organizations",
+    "cc0"
+  ]
+}

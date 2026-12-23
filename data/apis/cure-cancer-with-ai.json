@@ -1,0 +1,42 @@
+{
+  "slug": "cure-cancer-with-ai",
+  "name": "Cure Cancer With AI",
+  "provider": "Cure Cancer With AI",
+  "category": "health",
+  "description": "Search oncology research papers, clinical trials, FDA cancer drug approvals, compound profiles, and IBM MAMMAL biomedical model predictions.",
+  "summary": "Oncology research, clinical trials, and FDA drugs.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "hour"
+  },
+  "terms": "Free tier allows 100 requests per hour per key on a rolling window, returning HTTP 429 with Retry-After when exceeded and requiring no credit card or paid overages. Requires a free account key sent via Authorization Bearer or x-api-key header. Terms of Use restrict materials to personal, non-commercial, educational, and informational use only (not medical advice).",
+  "docs": "https://www.curecancerwithai.com/developers",
+  "source": "https://www.curecancerwithai.com/openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/research",
+    "GET /api/v1/research/{idOrPubmedId}",
+    "GET /api/v1/news",
+    "GET /api/v1/blog",
+    "GET /api/v1/blog/{slug}",
+    "GET /api/v1/fda-approvals",
+    "GET /api/v1/clinical-trials",
+    "GET /api/v1/clinical-trials/{nctId}",
+    "GET /api/v1/search",
+    "POST /api/v1/mammal/ppi",
+    "POST /api/v1/mammal/dti",
+    "POST /api/v1/mammal/clintox",
+    "POST /api/v1/pharma/search",
+    "GET /api/v1/pharma/characteristics"
+  ],
+  "tags": [
+    "oncology",
+    "cancer",
+    "clinical trials",
+    "pubmed",
+    "fda",
+    "biomedical"
+  ]
+}

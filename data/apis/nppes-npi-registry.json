@@ -1,0 +1,26 @@
+{
+  "slug": "nppes-npi-registry",
+  "name": "NPPES NPI Registry",
+  "provider": "Centers for Medicare & Medicaid Services",
+  "category": "health",
+  "description": "Search US healthcare providers and organizations by NPI number, name, specialty taxonomy, or practice location.",
+  "summary": "Look up US healthcare provider NPI records",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public API (max 1,200 / search)",
+  "terms": "Free keyless read-only US federal API requiring the version=2.1 query parameter. Serves FOIA-disclosable provider data updated daily, capped at 200 results per request and 1,200 records per search (skip up to 1,000); CMS provides bulk Data Dissemination files for full downloads. NPI issuance does not verify licensure or credentialing.",
+  "docs": "https://npiregistry.cms.hhs.gov/api-page",
+  "source": "https://www.cms.gov/medicare/regulations-guidance/administrative-simplification/data-dissemination",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/"
+  ],
+  "tags": [
+    "npi",
+    "healthcare providers",
+    "cms",
+    "united states",
+    "directory"
+  ]
+}

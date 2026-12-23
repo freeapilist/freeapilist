@@ -1,0 +1,28 @@
+{
+  "slug": "live-cisa-kev",
+  "name": "Live CISA Cybersecurity Vulnerabilities (KEV)",
+  "provider": "Crisp Point Studio",
+  "category": "security",
+  "description": "Fetch actively exploited vulnerabilities from the US CISA KEV catalog as JSON with optional vendor filtering.",
+  "summary": "Query US CISA KEV vulnerabilities as JSON",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free BASIC plan on RapidAPI allows 100 requests per month as a hard limit with $0 overage fees across all endpoints. Requires a RapidAPI account and key; RapidAPI marketplace terms note a payment method may be required for account verification. No separate commercial terms are stated on the listing.",
+  "docs": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-cisa-cybersecurity-vulnerabilities-kev",
+  "source": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-cisa-cybersecurity-vulnerabilities-kev/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/vulnerabilities"
+  ],
+  "tags": [
+    "cisa",
+    "kev",
+    "vulnerabilities",
+    "cve",
+    "threat intelligence"
+  ]
+}

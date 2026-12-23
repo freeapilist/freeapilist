@@ -1,0 +1,33 @@
+{
+  "slug": "errata-air-alerts",
+  "name": "Errata Air Alerts",
+  "provider": "errata",
+  "category": "open-data",
+  "description": "Read live and historical region-level UAV and missile alert statuses across Russian regions as JSON, CSV, or Server-Sent Events.",
+  "summary": "Region-level air alert statuses and history",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "~2 req/sec (poll 1/min or SSE)",
+  "terms": "Free keyless GET JSON, CSV, and SSE API with open CORS under CC BY 4.0, free for any use with a link to errata.page. Rate limited to about 2 requests per second per client (bursts to 120 on /v1/ paths; up to 4 open SSE streams); data updates at most once per minute and clients should send a descriptive User-Agent. Region-level only and not an official warning system (no SLA).",
+  "docs": "https://api.errata.page/docs/",
+  "source": "https://api.errata.page/v1/openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/active",
+    "GET /v1/regions",
+    "GET /v1/region/{code}",
+    "GET /v1/changes",
+    "GET /v1/history",
+    "GET /v1/stats",
+    "GET /v1/stream",
+    "GET /v1/status"
+  ],
+  "tags": [
+    "alerts",
+    "open-data",
+    "sse",
+    "russia",
+    "cc-by-4.0"
+  ]
+}

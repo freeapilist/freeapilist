@@ -1,0 +1,31 @@
+{
+  "slug": "penlydoc",
+  "name": "PenlyDoc",
+  "provider": "PenlyDoc",
+  "category": "productivity",
+  "description": "Send PDF or DOCX documents for electronic signature, embed signing pages and retrieve sealed signed files.",
+  "summary": "Send documents for e-signature and verify PDFs",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free early access (fair use)",
+  "terms": "Free during early access (0 EUR) with no payment card required. New organizations can send up to 20 documents per day for the first 14 days as an anti-phishing guardrail, with no fixed daily cap (fair use) afterward. Uploads support up to 25 MB per file (60 MB per request), 300 pages, 25 recipients and 500 fields per envelope, with unlimited users, templates, webhooks and API keys. Business use is allowed, excluding reselling or building a competing service. Terms run indefinitely and require at least 30 days' notice plus explicit agreement before any future paid fees apply.",
+  "docs": "https://penlydoc.com/docs",
+  "source": "https://penlydoc.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/me",
+    "POST /v1/envelopes",
+    "GET /v1/envelopes/{id}",
+    "POST /v1/templates/{id}/envelopes",
+    "GET /v1/envelopes/{id}/documents/signed",
+    "POST /api/verify"
+  ],
+  "tags": [
+    "e-signature",
+    "electronic signatures",
+    "pdf signing",
+    "webhooks",
+    "templates"
+  ]
+}

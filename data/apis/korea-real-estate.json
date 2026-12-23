@@ -1,0 +1,34 @@
+{
+  "slug": "korea-real-estate",
+  "name": "Korea Real Estate Transactions",
+  "provider": "Korea Property Data (NaturalID)",
+  "category": "open-data",
+  "description": "Query official South Korean real estate sale and lease transaction records normalized from MOLIT into English, Korean, or Chinese JSON.",
+  "summary": "South Korea real estate sales and lease records",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Basic tier is $0/month with 100 requests/day, covering Seoul's 25 districts for the last 3 months (up to 50 rows/request across sales, leases, complexes, regions, and coverage; /v1/stats/monthly requires Business). Works directly without an API key or with a free RapidAPI key; quotas are enforced automatically and no card is required for keyless use (keyless evaluation access may be changed or withdrawn). Underlying MOLIT data is under KOGL Type 1, allowing commercial use in your own apps and analyses with attribution ('Source: MOLIT (Republic of Korea), via data.go.kr'); bulk competing resale and party re-identification are prohibited.",
+  "docs": "https://api.koreapropertydata.com/docs",
+  "source": "https://api.koreapropertydata.com/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/regions",
+    "GET /v1/sales",
+    "GET /v1/rentals",
+    "GET /v1/complexes",
+    "GET /v1/complexes/{complex_seq}/sales",
+    "GET /v1/meta/coverage"
+  ],
+  "tags": [
+    "south-korea",
+    "real-estate",
+    "housing",
+    "molit",
+    "open-data",
+    "mcp"
+  ]
+}

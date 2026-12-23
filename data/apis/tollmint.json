@@ -1,0 +1,35 @@
+{
+  "slug": "tollmint",
+  "name": "Tollmint",
+  "provider": "Tollmint",
+  "category": "government",
+  "description": "Query curated legal compliance rules, regulatory enforcement actions, cognitive biases, and UX heuristics without an API key.",
+  "summary": "Free legal compliance and UX psychology corpora",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "11 free $0/call corpus endpoints",
+  "terms": "Eleven reference corpus endpoints covering legal obligations (AI disclosure, marketing claims, subscriptions, messaging, accessibility, scraping) and behavioural-science or deceptive-design enforcement datasets are priced at $0.000000 per call with no account, key, or payment required. Rate limits apply without a published numeric cap. Eleven separate analysis and utility endpoints charge per call via x402 or prepaid credits; corpus records carry a proprietary license.",
+  "docs": "https://tollmint.com/",
+  "source": "https://api.tollmint.com/v1/agent/catalog",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/agent/catalog",
+    "POST /v1/legal/ai-disclosure",
+    "POST /v1/legal/claims",
+    "POST /v1/legal/subscriptions",
+    "POST /v1/legal/messaging",
+    "POST /v1/legal/accessibility",
+    "POST /v1/legal/scraping",
+    "POST /v1/psych/enforcement",
+    "POST /v1/psych/heuristics",
+    "POST /v1/psych/effects"
+  ],
+  "tags": [
+    "legal compliance",
+    "ai regulation",
+    "regulatory enforcement",
+    "dark patterns",
+    "ux heuristics"
+  ]
+}

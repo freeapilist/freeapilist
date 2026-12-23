@@ -1,0 +1,31 @@
+{
+  "slug": "mandateguard",
+  "name": "MandateGuard",
+  "provider": "GetIngeniousAI",
+  "category": "security",
+  "description": "Enforce spending caps, vendor allowlists, and human approval workflows for AI agents with signed hash-chained decision receipts.",
+  "summary": "AI agent spending policies & hash-chained receipts",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1 agent, 1 policy (no card required)",
+  "terms": "Free tier ($0/month, no credit card, no auto-renewal) covers 1 agent and 1 policy with the full spend-authorization flow, signed hash-chained receipts, approval inbox, and approval webhooks. Create a workspace to receive a Bearer workspace key for management, receipt, and chain reads, and use the issued agent key for spend authorization. Multi-agent policies, evidence export, vendor trust, MCP tools, and intent registry require Pro ($29/mo).",
+  "docs": "https://mandateguard.getingeniousai.com/openapi.json",
+  "source": "https://mandateguard.getingeniousai.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/workspaces",
+    "POST /api/agents",
+    "POST /api/policies",
+    "POST /authorize",
+    "GET /api/approvals",
+    "GET /api/receipts",
+    "GET /api/verify-chain"
+  ],
+  "tags": [
+    "ai agents",
+    "spending policy",
+    "audit receipts",
+    "approvals"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "callook",
+  "name": "Callook.info",
+  "provider": "Josh Dick",
+  "category": "open-data",
+  "description": "Look up US amateur radio callsigns from daily FCC database snapshots with geocoded coordinates and grid squares.",
+  "summary": "US FCC amateur radio callsign and grid lookups.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public access (no fixed limit)",
+  "terms": "Public keyless GET API with CORS enabled and no advertisements; the reference explicitly permits free use however you wish with no published fixed rate limit. Data is limited to US FCC amateur radio callsign snapshots (including public FCC licensee names, addresses, and geocoded Maidenhead grid squares) and briefly pauses daily around 11:00 AM ET for updates.",
+  "docs": "https://callook.info/api_reference.php",
+  "source": "https://callook.info/api_reference.php",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /{callsign}/json",
+    "GET /{callsign}/xml",
+    "GET /{callsign}/text"
+  ],
+  "tags": [
+    "amateur radio",
+    "ham radio",
+    "fcc",
+    "callsign lookup",
+    "open data"
+  ]
+}

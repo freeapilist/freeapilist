@@ -1,0 +1,31 @@
+{
+  "slug": "ats-jobs-api",
+  "name": "ATS Jobs API",
+  "provider": "Fikri Marhan",
+  "category": "jobs",
+  "description": "Fetch live open job listings from Greenhouse, Lever, Ashby, and SmartRecruiters company boards in a single normalized schema.",
+  "summary": "Live company jobs from Greenhouse, Lever and Ashby.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free RapidAPI BASIC plan provides 100 requests per month across all endpoints as a hard limit with $0 overage fees, blocking additional calls until the monthly reset. Subscribing to a freemium RapidAPI listing requires a RapidAPI account and key and may require a payment card on file. No standalone commercial license is published; review RapidAPI terms before commercial use.",
+  "docs": "https://rapidapi.com/fikrimarhan/api/ats-jobs-api4",
+  "source": "https://rapidapi.com/fikrimarhan/api/ats-jobs-api4/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/jobs",
+    "GET /v1/jobs/{ats}/{company}/{jobId}",
+    "GET /v1/detect",
+    "GET /v1/health"
+  ],
+  "tags": [
+    "ats",
+    "greenhouse",
+    "lever",
+    "ashby",
+    "smartrecruiters"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "kkbox",
+  "name": "KKBOX Open API",
+  "provider": "KKBOX",
+  "category": "music",
+  "description": "Search Asian music catalogs, regional charts, artists, albums, tracks, and curated playlists across KKBOX territories.",
+  "summary": "Search KKBOX tracks, artists, albums, and charts.",
+  "auth": "oauth",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free OAuth access; discretionary rate limits",
+  "terms": "Free OAuth 2.0 client credentials via self-serve app registration on developer.kkbox.com with no card or paid plan. Private personal non-commercial use only without written approval; link back to KKBOX, do not locally cache content, and note audio files and lyrics are excluded. Call limits are discretionary.",
+  "docs": "https://docs-en.kkbox.codes/",
+  "source": "https://developer.kkbox.com/tos.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1.1/search",
+    "GET /v1.1/tracks/{track_id}",
+    "GET /v1.1/albums/{album_id}",
+    "GET /v1.1/artists/{artist_id}",
+    "GET /v1.1/charts",
+    "GET /v1.1/featured-playlists"
+  ],
+  "tags": [
+    "music catalog",
+    "asian music",
+    "charts",
+    "playlists"
+  ]
+}

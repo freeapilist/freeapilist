@@ -1,0 +1,31 @@
+{
+  "slug": "defencelevel-index",
+  "name": "DefenceLevel Index API",
+  "provider": "DefenceLevel",
+  "category": "security",
+  "description": "Read the daily cyber-threat DEFCON level, historical vulnerability trends, Atom feeds, and status badges from the public DefenceLevel Index.",
+  "summary": "Public cyber-threat DEFCON level and CVE trend API",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free with CC BY 4.0 attribution",
+  "terms": "Free public read-only API with no account, API key, or card required and CORS enabled. Index data is licensed under CC BY 4.0 for non-commercial and commercial reuse with attribution and a link to DefenceLevel Index (defencelevel.com). Responses are cached for a few minutes (recommended polling at most every 5 minutes); excessive or abusive automated traffic may be limited or blocked. Subscriber email briefings are separate paid features.",
+  "docs": "https://defencelevel.com/index/api",
+  "source": "https://defencelevel.com/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/status",
+    "GET /api/trend",
+    "GET /api/badge.svg",
+    "GET /api/og",
+    "GET /index/feed.xml",
+    "GET /cve/feed.xml"
+  ],
+  "tags": [
+    "threat intelligence",
+    "cve",
+    "vulnerabilities",
+    "cybersecurity",
+    "defcon"
+  ]
+}

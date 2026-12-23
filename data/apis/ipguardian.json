@@ -1,0 +1,29 @@
+{
+  "slug": "ipguardian",
+  "name": "IPGuardian",
+  "provider": "IPGuardian",
+  "category": "security",
+  "description": "Check IPv4 and IPv6 addresses against 140+ daily-updated public threat-intelligence blocklists and query dataset statistics without registration.",
+  "summary": "Keyless IP blocklist checks across 140+ feeds",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "terms": "No API key or signup required. Current docs and OpenAPI specify 100 requests per minute per client IP with up to 100 addresses per POST (the Terms of Service page also cites a 1,000 requests/day limit). Submitted IPs are processed in real time and not stored; lawful use only; check terms for commercial use.",
+  "docs": "https://ipguardian.net/docs",
+  "source": "https://ipguardian.net/openapi.yaml",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/check",
+    "GET /api/stats",
+    "GET /api/whoami"
+  ],
+  "tags": [
+    "ip blocklist",
+    "threat intelligence",
+    "ip reputation",
+    "security"
+  ]
+}

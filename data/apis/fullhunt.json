@@ -1,0 +1,33 @@
+{
+  "slug": "fullhunt",
+  "name": "FullHunt",
+  "provider": "FullHunt",
+  "category": "security",
+  "description": "Query indexed domain attack surfaces, subdomains, host port and TLS metadata, organization profiles, and CVE vulnerability intelligence.",
+  "summary": "Attack surface, host, and CVE intelligence.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "month"
+  },
+  "terms": "The permanent Free API plan provides 10 credits per month (1 credit per successful request, resetting monthly) with self-serve registration and no credit card step. Exhausted credits return HTTP 403 rather than auto-billing overages, and failed requests are not charged. Per-route rate limits apply (up to 200 requests/hour for domain routes, 10/minute for host lookups, and 60/minute for search and vulnerability routes). Strictly limited to internal evaluation and authorized defensive use; commercial use and redistribution require paid Scale or OEM plans.",
+  "docs": "https://docs.fullhunt.io/",
+  "source": "https://fullhunt.io/pricing/console/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/domain/{domain}/details",
+    "GET /api/v1/domain/{domain}/subdomains",
+    "GET /api/v1/host/{host}",
+    "GET /api/v1/organizations-db/search",
+    "GET /api/v1/vulnerability-intelligence/vulnerability-search",
+    "GET /api/v1/auth/status",
+    "GET /api/v1/public/my-ip"
+  ],
+  "tags": [
+    "attack surface",
+    "domain intelligence",
+    "vulnerability intelligence",
+    "cve"
+  ]
+}
