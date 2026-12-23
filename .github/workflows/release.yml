@@ -54,7 +54,7 @@ jobs:
         run: node scripts/check-release.mjs
       - name: Record the recovery procedure
         if: failure()
-        run: echo 'Check Railway deployments and the last healthy revision. Follow the release rollback procedure in docs/launch.md.' >> "$GITHUB_STEP_SUMMARY"
+        run: echo 'Check Railway deployments and the last healthy revision. Follow the maintainer release checklist to roll back.' >> "$GITHUB_STEP_SUMMARY"
       - name: Find the last acknowledged IndexNow inventory
         id: restore
         if: >-

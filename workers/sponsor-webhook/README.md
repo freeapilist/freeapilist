@@ -1,6 +1,6 @@
 # FreeAPIList subscription Worker
 
-The static site uses the Worker for checkout and buyer receipts. Its build reads a sanitized inventory snapshot. The private R2 bucket holds a conditional inventory record and a retry queue. [Review and publication](../../docs/sponsor-automation.md) describes the GitHub App, repository protection and Railway deployment.
+The static site uses the Worker for checkout and buyer receipts. Its build reads a sanitized inventory snapshot. The private R2 bucket holds a conditional inventory record and a retry queue.
 
 ## Configure the sandbox
 
@@ -51,4 +51,4 @@ Alert on Worker exceptions, repeated dispatch or refund failures, partial or unm
 
 ## Live activation and pause
 
-Follow the [release gates](../../docs/homepage-sponsorships-prd.md#5-release-gates), including merchant eligibility, $1 fees and sandbox refund verification. Provision separate live resources and secrets with `--env live`. Set the live origin, repository and live plan IDs. Verify the live bundle with `wrangler deploy --dry-run --env live`. Enable checkout only once the live workflow and site point to the matching Worker. To pause new orders, set that environment's `CHECKOUT_ENABLED` to `"false"`, redeploy the Worker and rebuild the site. Reconciliation and existing paid periods continue.
+Confirm merchant eligibility, $1 fees and sandbox refunds first. Provision separate live resources and secrets with `--env live`. Set the live origin, repository and live plan IDs. Verify the live bundle with `wrangler deploy --dry-run --env live`. Enable checkout only once the live workflow and site point to the matching Worker. To pause new orders, set that environment's `CHECKOUT_ENABLED` to `"false"`, redeploy the Worker and rebuild the site. Reconciliation and existing paid periods continue.
