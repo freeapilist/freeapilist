@@ -6,7 +6,7 @@ Zero third-party dependencies. Powered by the read-only static catalog at [`http
 
 ## Terminal CLI
 
-Run directly with `npx` (once published to npm) or from a local checkout:
+Run it with `npx` or from a local checkout:
 
 ```sh
 # Search keyless weather APIs with at least 10,000 requests/day
@@ -60,11 +60,11 @@ Or using a local repository clone:
 
 | Tool | Description |
 | --- | --- |
-| `search_free_apis` | Filter APIs by `query`, `category`, `no_key`, `commercial`, `min_limit`, `period`, and `limit` |
+| `search_free_apis` | Filter APIs by `query`, `category`, `no_key`, `auth`, `commercial`, `min_limit`, `period`, and `limit` |
 | `get_free_api` | Inspect full terms, quota, auth mode, endpoints, and official docs for a `slug` |
 | `list_api_categories` | Summarize all 41 categories with total, keyless, and commercial counts |
-| `build_listing_submission_url` | Generate pre-filled `/submit/#builder` and GitHub PR links to contribute a new API |
+| `build_listing_submission_url` | Return the links to the listing builder, a GitHub page with the file name filled in, and the suggestion form |
 
 ## License
 
-[MIT](../../LICENSE) — Star or contribute at [github.com/freeapilist/freeapilist](https://github.com/freeapilist/freeapilist).
+[MIT](LICENSE) — Star or contribute at [github.com/freeapilist/freeapilist](https://github.com/freeapilist/freeapilist).

@@ -1,11 +1,14 @@
 import assert from "node:assert/strict"
 import { spawn } from "node:child_process"
-import { mkdtempSync, readFileSync, readdirSync, rmSync } from "node:fs"
+import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { join } from "node:path"
 import { test } from "node:test"
 import { runCli } from "../packages/freeapilist/cli.mjs"
 import {
+  AUTH_VALUES,
+  COMMERCIAL_VALUES,
+  PERIODS,
   loadCatalog,
   parseSearch,
   searchCatalog,
@@ -13,6 +16,7 @@ import {
 } from "../packages/freeapilist/lib.mjs"
 import { handleMcpRequest } from "../packages/freeapilist/mcp.mjs"
 import { parseSearch as parseWebsiteSearch } from "../src/lib/directory.ts"
+import { authLabels, periods, useLabels } from "../src/lib/schema.ts"
 
 const sampleCatalog = [
   {
@@ -187,6 +191,114 @@ test("loadCatalog caches responses and falls back to cached data during offline 
   }
 })
 
+test("every catalog address has its own cache, and --no-cache never answers from it", async () => {
+  const cacheDir = mkdtempSync(join(tmpdir(), "freeapilist-test-"))
+  const asked: string[] = []
+  const load = (catalogUrl: string, change = {}) =>
+    loadCatalog({
+      cacheDir,
+      catalogUrl,
+      fetcher: async (url: string) => {
+        asked.push(url)
+        if (url.endsWith("/offline.json")) throw new Error("offline")
+        const rows = url.endsWith("/small.json") ? sampleCatalog.slice(0, 1) : sampleCatalog
+        return new Response(JSON.stringify(rows), { status: 200 })
+      },
+      ...change,
+    })
+  try {
+    assert.equal((await load("https://one.test/apis.json")).length, 3)
+    assert.equal((await load("https://two.test/small.json")).length, 1)
+    assert.equal((await load("https://one.test/apis.json")).length, 3)
+    assert.deepEqual(asked, ["https://one.test/apis.json", "https://two.test/small.json"])
+
+    await assert.rejects(load("https://one.test/offline.json"), /offline/)
+    const broken = async () => {
+      throw new Error("offline")
+    }
+    const url = "https://one.test/apis.json"
+    assert.equal((await load(url, { ttlMs: 0, fetcher: broken })).length, 3)
+    await assert.rejects(load(url, { noCache: true, fetcher: broken }), /offline/)
+  } finally {
+    rmSync(cacheDir, { recursive: true, force: true })
+  }
+})
+
+test("a filter value that does not exist is an error, not an empty result", async () => {
+  assert.deepEqual([...AUTH_VALUES].sort(), Object.keys(authLabels).sort())
+  assert.deepEqual([...COMMERCIAL_VALUES].sort(), Object.keys(useLabels).sort())
+  assert.deepEqual(PERIODS, periods)
+
+  const err: string[] = []
+  const deps = {
+    stdout: () => {},
+    stderr: (line: string) => err.push(line),
+    catalogOptions: { catalog: sampleCatalog },
+  }
+  for (const [flag, value, valid] of [
+    ["category", "crypto", "finance, weather"],
+    ["auth", "bearer", "none, header, key, oauth, account"],
+    ["commercial", "yes", "allowed, restricted, unknown"],
+    ["period", "daily", "second, 3 seconds"],
+  ]) {
+    assert.equal(await runCli(["search", "forecast", `--${flag}`, value], deps), 1, flag)
+    const line = err.pop()!
+    assert.ok(line.includes(`"${value}"`) && line.includes(valid), line)
+  }
+  assert.equal(await runCli(["search", "--category", " Weather ", "--auth", "oauth"], deps), 0)
+
+  const call = async (args: object) => {
+    const answer = await handleMcpRequest(
+      {
+        jsonrpc: "2.0",
+        id: 1,
+        method: "tools/call",
+        params: { name: "search_free_apis", arguments: args },
+      },
+      deps.catalogOptions,
+    )
+    assert.ok(answer?.result && "content" in answer.result)
+    return answer.result as { isError?: boolean; content: { text: string }[] }
+  }
+  for (const [args, message] of [
+    [{ query: "bitcoin", category: "crypto" }, /"crypto".*finance, weather/],
+    [{ query: "bitcoin", auth: "bearer" }, /"bearer".*none, header, key/],
+    [{ query: "bitcoin", categories: "finance" }, /"categories".*query, category, no_key/],
+  ] as const) {
+    const wrong = await call(args)
+    assert.equal(wrong.isError, true)
+    assert.match(wrong.content[0].text, message)
+  }
+  assert.equal((await call({ query: "forecast", category: "weather" })).isError, undefined)
+
+  // Some assistants send "false" as text.
+  const total = async (args: object) => JSON.parse((await call(args)).content[0].text).totalMatches
+  assert.equal(await total({ query: "weather" }), 2)
+  assert.equal(await total({ query: "weather", no_key: "false" }), 2)
+  assert.equal(await total({ query: "weather", no_key: true }), 1)
+  assert.equal(await total({ query: "weather", auth: "none" }), 1)
+})
+
+test("the cache is in the folder of the user, not in the shared temporary folder", async () => {
+  const home = mkdtempSync(join(tmpdir(), "freeapilist-test-"))
+  const before = process.env.XDG_CACHE_HOME
+  process.env.XDG_CACHE_HOME = home
+  try {
+    await loadCatalog({
+      catalogUrl: "https://home.test/apis.json",
+      fetcher: async () => new Response(JSON.stringify(sampleCatalog), { status: 200 }),
+    })
+    const [folder] = readdirSync(home)
+    assert.equal(folder, "freeapilist")
+    assert.match(readdirSync(join(home, folder)).join(), /^apis-[0-9a-f]{12}\.json$/)
+    if (process.platform !== "win32") assert.equal(statSync(join(home, folder)).mode & 0o777, 0o700)
+  } finally {
+    if (before === undefined) delete process.env.XDG_CACHE_HOME
+    else process.env.XDG_CACHE_HOME = before
+    rmSync(home, { recursive: true, force: true })
+  }
+})
+
 test("CLI supports search, show, categories and submit commands", async () => {
   const out: string[] = []
   const err: string[] = []
@@ -227,6 +339,18 @@ test("MCP handler and stdio server speak JSON-RPC 2.0", async () => {
   )
   assert.ok(init?.result && "serverInfo" in init.result)
   assert.equal(init.result.serverInfo?.name, "freeapilist")
+  for (const [asked, answered] of [
+    ["2024-11-05", "2024-11-05"],
+    ["2025-03-26", "2025-03-26"],
+    ["2025-11-25", "2025-11-25"],
+    ["2099-01-01", "2025-11-25"],
+  ]) {
+    const { result } = (await handleMcpRequest(
+      { jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: asked } },
+      opts,
+    )) as { result: { protocolVersion: string } }
+    assert.equal(result.protocolVersion, answered)
+  }
 
   const notification = await handleMcpRequest(
     { jsonrpc: "2.0", method: "notifications/initialized" },
@@ -274,8 +398,17 @@ test("MCP handler and stdio server speak JSON-RPC 2.0", async () => {
       }) + "\n",
     )
   })
-  child.kill()
   const rpc = JSON.parse(responseLine)
   assert.equal(rpc.id, 99)
   assert.match(rpc.result.content[0].text, /demo-api\.json/)
+
+  const together = new Promise<string>((resolve) => child.stdout.once("data", resolve))
+  const ping = (id: number) => ({ jsonrpc: "2.0", id, method: "ping" })
+  const note = { jsonrpc: "2.0", method: "notifications/initialized" }
+  child.stdin.write(JSON.stringify([ping(1), note, ping(2)]) + "\n")
+  assert.deepEqual(
+    JSON.parse(await together).map(({ id }: { id: number }) => id),
+    [1, 2],
+  )
+  child.kill()
 })

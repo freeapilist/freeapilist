@@ -6,7 +6,7 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "freeapilist": "./cli.mjs"
+    "freeapilist": "cli.mjs"
   },
   "exports": {
     ".": "./lib.mjs",

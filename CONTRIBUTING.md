@@ -58,7 +58,7 @@ npx playwright install --with-deps chromium
 npm run test:e2e
 ```
 
-The sponsorship tests use a local service with synthetic orders. They require no PayPal credentials. Two simulated outages produce expected warnings.
+The sponsorship tests use a local service with synthetic orders. They require no PayPal credentials. Three of the four test builds produce an expected warning.
 
 On macOS or Windows, use `npx playwright install chromium` for the browser install step. Run `npm run dev` to preview the directory and check that the listing appears in search, opens from its category and links to the right documentation.
 

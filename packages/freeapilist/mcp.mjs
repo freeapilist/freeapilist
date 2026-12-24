@@ -1,5 +1,8 @@
 import {
+  AUTH_VALUES,
+  COMMERCIAL_VALUES,
   PACKAGE_VERSION,
+  PERIODS,
   REPO_URL,
   SITE_ORIGIN,
   buildSubmissionLinks,
@@ -11,7 +14,8 @@ import {
   summarizeCategories,
 } from "./lib.mjs"
 
-const SUPPORTED_PROTOCOLS = ["2025-03-26", "2024-11-05"]
+// The newest one first. It is the answer to a version that this server does not know.
+const SUPPORTED_PROTOCOLS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]
 
 export const MCP_TOOLS = [
   {
@@ -28,16 +32,22 @@ export const MCP_TOOLS = [
         },
         category: {
           type: "string",
-          description: "Optional category slug (e.g. 'weather', 'ai', 'finance', 'geolocation').",
+          description:
+            "Optional category slug (e.g. 'weather', 'ai', 'finance'). list_api_categories returns all of them.",
         },
         no_key: {
           type: "boolean",
           description:
             "Set true to include only APIs that require no API key (auth 'none' or 'header').",
         },
+        auth: {
+          type: "string",
+          enum: AUTH_VALUES,
+          description: "Filter by the simplest free access. 'none' includes 'header', like no_key.",
+        },
         commercial: {
           type: "string",
-          enum: ["allowed", "restricted", "unknown"],
+          enum: COMMERCIAL_VALUES,
           description: "Filter by commercial use policy.",
         },
         min_limit: {
@@ -47,8 +57,8 @@ export const MCP_TOOLS = [
         },
         period: {
           type: "string",
-          description:
-            "Quota time window matching min_limit (default 'day'; e.g. 'minute', 'hour', 'day', 'month').",
+          enum: PERIODS,
+          description: "Quota time window matching min_limit (default 'day').",
         },
         limit: {
           type: "integer",
@@ -134,7 +144,7 @@ export async function handleMcpRequest(message, catalogOptions = {}) {
     const requested = params?.protocolVersion
     const protocolVersion = SUPPORTED_PROTOCOLS.includes(requested)
       ? requested
-      : SUPPORTED_PROTOCOLS[1]
+      : SUPPORTED_PROTOCOLS[0]
     return {
       jsonrpc: "2.0",
       id,
@@ -170,6 +180,12 @@ export async function handleMcpRequest(message, catalogOptions = {}) {
     const toolName = params?.name
     const args = params?.arguments || {}
     try {
+      // A misspelled filter must not look like a search without this filter.
+      const known = MCP_TOOLS.find(({ name }) => name === toolName)?.inputSchema.properties
+      const unknown = known && Object.keys(args).find((name) => !Object.hasOwn(known, name))
+      if (unknown !== undefined)
+        throw new Error(`Unknown argument "${unknown}". Use: ${Object.keys(known).join(", ")}.`)
+
       if (toolName === "build_listing_submission_url") {
         return {
           jsonrpc: "2.0",
@@ -219,7 +235,8 @@ export async function handleMcpRequest(message, catalogOptions = {}) {
         const { total, items } = searchCatalog(catalog, {
           query: args.query,
           category: args.category,
-          noKey: args.no_key,
+          noKey: String(args.no_key) === "true",
+          auth: args.auth,
           commercial: args.commercial,
           min: args.min_limit,
           period: args.period || "day",
@@ -297,6 +314,12 @@ export function startMcpStdioServer(catalogOptions = {}, io = {}) {
         id: null,
         error: { code: -32700, message: "Parse error" },
       })
+      return
+    }
+    // Clients with protocol 2025-03-26 may send several messages in one array.
+    if (Array.isArray(parsed) && parsed.length) {
+      const answers = await Promise.all(parsed.map((m) => handleMcpRequest(m, catalogOptions)))
+      if (answers.some(Boolean)) writeMessage(answers.filter(Boolean))
       return
     }
     const response = await handleMcpRequest(parsed, catalogOptions)

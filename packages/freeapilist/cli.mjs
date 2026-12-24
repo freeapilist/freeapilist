@@ -163,16 +163,23 @@ export async function runCli(argv, deps = {}) {
 
   const isSearch = command === "search"
   const query = isSearch ? positionals.slice(1).join(" ") : positionals.join(" ")
-  const { total, items } = searchCatalog(catalog, {
-    query,
-    category: values.category,
-    noKey: values["no-key"],
-    auth: values.auth,
-    commercial: values.commercial,
-    min: values.min ? Number(values.min) : 0,
-    period: values.period || "day",
-    limit: values.limit ? Number(values.limit) : 10,
-  })
+  let found
+  try {
+    found = searchCatalog(catalog, {
+      query,
+      category: values.category,
+      noKey: values["no-key"],
+      auth: values.auth,
+      commercial: values.commercial,
+      min: values.min ? Number(values.min) : 0,
+      period: values.period || "day",
+      limit: values.limit ? Number(values.limit) : 10,
+    })
+  } catch (error) {
+    stderr(error.message)
+    return 1
+  }
+  const { total, items } = found
 
   if (values.json) {
     stdout(JSON.stringify({ total, items }, null, 2))

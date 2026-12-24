@@ -17,7 +17,7 @@ The static site uses the Worker for checkout and buyer receipts. Its build reads
 | `PAYPAL_PLAN_CATEGORY`, `PAYPAL_PLAN_FEATURED`, `PAYPAL_PLAN_SIDEBAR`                 | Three distinct PayPal plan IDs                                                             |
 | `SNAPSHOT_TOKEN`                                                                      | Independent high-entropy bearer token shared with the static build and the review workflow |
 | `ADMIN_TOKEN`                                                                         | Separate high-entropy bearer token for trusted review decisions and manual reconciliation  |
-| `GITHUB_TOKEN`                                                                        | Repository-scoped dispatch credential described in the automation guide                    |
+| `GITHUB_TOKEN`                                                                        | Fine-grained token for this repository only, with Contents write, to start the workflow    |
 
 The site and trusted workflow use `SPONSOR_WORKER_URL` for this Worker's origin. Set `SITE_ORIGIN` to the matching site in both the build and the workflow. The private snapshot includes `siteOrigin` and `paypalEnvironment`. The canonical site accepts live billing only. Staging requires sandbox billing. Deploy the Worker before updating the consumers. A mismatch disables checkout and paid placements in the build and fails the publication audit. Keep billing credentials, private ledger records and buyer references out of site builds, repository files and workflow logs.
 
