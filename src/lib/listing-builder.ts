@@ -135,6 +135,21 @@ function validPlain(value: string, max = 1500): boolean {
   return value.length >= 1 && value.length <= max && isPublicText(value)
 }
 
+// The safety check also stops harmless sentences such as "API key: free", so say what to change.
+function explain(value: string, message: string): string {
+  return value && !isPublicText(value)
+    ? 'This looks like a key, a password or a referral link. Write "with a free key" instead of "key:" or "token:".'
+    : message
+}
+
+// A copied text can bring line breaks and invisible direction marks.
+function oneLine(value = ""): string {
+  return value
+    .replace(/[\u200b\u200e\u200f\u202a-\u202e\u2060\u2066-\u2069\ufeff]/g, "")
+    .replace(/\s+/g, " ")
+    .trim()
+}
+
 export function buildGitHubNewFileUrl(repoUrl: string, filename: string, json: string): string {
   const base = repoUrl.replace(/\/+$/, "")
   const url = new URL(base + "/new/main")
@@ -156,19 +171,23 @@ export function buildListingDraft(
   const reviewed = options.reviewed || new Date().toISOString().slice(0, 10)
   const errors: ListingFieldError[] = []
 
-  const name = input.name.trim()
+  const name = oneLine(input.name)
   const rawSlug = (input.slug ?? "").trim()
   const slug = rawSlug || slugifyListingName(name)
-  const provider = (input.provider ?? "").trim() || name
+  const provider = oneLine(input.provider) || name
   const category = input.category.trim()
-  const description = input.description.trim()
-  const summary = (input.summary ?? "").trim()
+  const description = oneLine(input.description)
+  const summary = oneLine(input.summary)
   const auth = input.auth.trim() as BuilderAuth
   const commercial = input.commercial.trim() as BuilderCommercial
-  const quotaLimitRaw = (input.quotaLimit ?? "").trim()
+  const typedLimit = oneLine(input.quotaLimit)
+  // "10,000" and "10 000" are the same whole number as "10000".
+  const quotaLimitRaw = /^\d{1,3}(?:[, ]\d{3})+$/.test(typedLimit)
+    ? typedLimit.replace(/[, ]/g, "")
+    : typedLimit
   const quotaPeriodRaw = (input.quotaPeriod ?? "day").trim() as BuilderPeriod
-  const allowance = (input.allowance ?? "").trim()
-  const terms = input.terms.trim()
+  const allowance = oneLine(input.allowance)
+  const terms = oneLine(input.terms)
   const docs = input.docs.trim()
   const source = (input.source ?? "").trim() || docs
   const endpoints = parseEndpointsInput(input.endpoints)
@@ -177,21 +196,22 @@ export function buildListingDraft(
   if (!validPlain(name, 1500)) {
     errors.push({
       field: "name",
-      message: "Enter the product name without credentials or referral codes.",
+      message: explain(name, "Enter the product name."),
     })
   }
 
-  if (!slug || !slugPattern.test(slug) || !isPublicText(slug)) {
+  // Blank optional fields repeat an earlier field, so a mistake there is reported only once.
+  if ((name || slug) && (!slugPattern.test(slug) || !isPublicText(slug))) {
     errors.push({
       field: "slug",
       message: "Use lowercase letters, numbers and single hyphens (for example, open-meteo).",
     })
   }
 
-  if (!validPlain(provider, 1500)) {
+  if (input.provider?.trim() && !validPlain(provider, 1500)) {
     errors.push({
       field: "provider",
-      message: "Enter the provider name without credentials or referral codes.",
+      message: explain(provider, "Enter the provider name."),
     })
   }
 
@@ -208,15 +228,17 @@ export function buildListingDraft(
   if (!validPlain(description, 1500)) {
     errors.push({
       field: "description",
-      message:
-        "Write one original sentence explaining what developers can do with the API (no keys or referral links).",
+      message: explain(
+        description,
+        "Write one original sentence explaining what developers can do with the API.",
+      ),
     })
   }
 
   if (summary && !validPlain(summary, 52)) {
     errors.push({
       field: "summary",
-      message: "Keep the optional card summary within 52 characters and free of credentials.",
+      message: explain(summary, "Keep the optional card summary within 52 characters."),
     })
   }
 
@@ -240,7 +262,7 @@ export function buildListingDraft(
     if (!/^[1-9]\d*$/.test(quotaLimitRaw) || !Number.isSafeInteger(parsedLimit)) {
       errors.push({
         field: "quotaLimit",
-        message: "Enter a whole positive request count, or leave blank if no single limit applies.",
+        message: "Enter a whole number such as 10000, or leave blank if no single limit applies.",
       })
     } else if (!(builderPeriods as readonly string[]).includes(quotaPeriodRaw)) {
       errors.push({
@@ -255,15 +277,17 @@ export function buildListingDraft(
   if (allowance && !validPlain(allowance, 46)) {
     errors.push({
       field: "allowance",
-      message: "Keep the optional free allowance label within 46 characters.",
+      message: explain(allowance, "Keep the optional free allowance label within 46 characters."),
     })
   }
 
   if (!validPlain(terms, 1500)) {
     errors.push({
       field: "terms",
-      message:
-        "Summarize the free tier scope, rate limits, attribution or billing rules without private data.",
+      message: explain(
+        terms,
+        "Summarize the free tier scope, rate limits, attribution or billing rules.",
+      ),
     })
   }
 
@@ -275,7 +299,7 @@ export function buildListingDraft(
     })
   }
 
-  if (!source || !isEvidenceUrl(source)) {
+  if (input.source?.trim() && !isEvidenceUrl(source)) {
     errors.push({
       field: "source",
       message:
@@ -294,7 +318,10 @@ export function buildListingDraft(
   if (tags.length < 2 || !tags.every((tag) => validPlain(tag, 1500))) {
     errors.push({
       field: "tags",
-      message: "Include at least two comma-separated search tags (for example, forecast, weather).",
+      message: explain(
+        tags.find((tag) => !isPublicText(tag)) ?? "",
+        "Include at least two comma-separated search tags (for example, forecast, weather).",
+      ),
     })
   }
 
@@ -302,7 +329,7 @@ export function buildListingDraft(
     slug: slug || "your-api",
     name,
     provider,
-    category: category || "development",
+    category,
     description,
     ...(summary ? { summary } : {}),
     auth: (builderAuthValues as readonly string[]).includes(auth) ? auth : "none",

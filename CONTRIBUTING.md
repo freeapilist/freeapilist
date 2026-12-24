@@ -8,7 +8,7 @@ Include services with ongoing public access or a recurring free allowance. Exclu
 
 Pull requests prepared with an AI tool are welcome when they cover one API, name the tool and name the person who is responsible and answers review questions. A maintainer reviews every one. AI agents should follow [AGENTS.md](AGENTS.md).
 
-Search [the catalog](data/apis) by product and provider before adding a file. Keep related endpoints, plans and versions together in one listing. If free access ends, report the change with the provider’s announcement or pricing page.
+Search [the directory](https://freeapilist.dev/) by product and provider before adding a file. Keep related endpoints, plans and versions together in one listing. If free access ends, report the change with the provider’s announcement or pricing page.
 
 ## Edit a listing
 
@@ -21,7 +21,7 @@ Use [github-rest.json](data/apis/github-rest.json) as a working example. The [sc
 | `category`, `tags` | One existing category ID and at least two useful search terms. |
 | `description` | One original sentence explaining what a developer can do with the API. |
 | `summary` | Optional shorter card description of up to 52 characters. |
-| `auth` | The simplest supported free access method. Use `none`, `key`, `oauth`, `header` for a required identifying header, or `account`. |
+| `auth` | The simplest supported free access method. Use `none`, `key` for a key or token to copy (also a key with a secret), `oauth`, `header` for a required identifying header, or `account` for a registration or login without such a key. |
 | `commercial` | Use `allowed` when the provider permits commercial use, `restricted` for explicit limits and `unknown` when the terms are unclear. |
 | `quota` | A documented request count such as `{"limit": 60, "period": "hour"}`, or `null` when a single count would mislead. |
 | `allowance` | Optional short label for nonstandard limits or confirmed uncapped access. Explain it in the terms. |
@@ -30,7 +30,7 @@ Use [github-rest.json](data/apis/github-rest.json) as a working example. The [sc
 | `reviewed` | The date you personally checked the evidence, in `YYYY-MM-DD` format. Keep the existing date for copy edits. |
 | `endpoints` | At least one documented method and path such as `GET /repos/{owner}/{repo}`. Omit the host, query parameters, fragments and credentials. |
 
-Use the provider’s original time window for `quota`. Choose a window from `periods` in the schema. For example, use `{"limit":20,"period":"10 seconds"}` for 20 requests every 10 seconds. Leave `quota` as `null` when a single request count would be misleading. Record character, token and compute allowances in `terms` as well.
+Use the provider’s original time window for `quota`. If several request limits apply, use the daily or monthly one instead of the short burst limit. If there is both a daily and a monthly one, use the one that a steady user reaches first. Put the others in `terms`. Choose a window from `periods` in the schema. For example, use `{"limit":20,"period":"10 seconds"}` for 20 requests every 10 seconds. Leave `quota` as `null` when a single request count would be misleading. Record character, token and compute allowances in `terms` as well.
 
 ## Link behavior
 
@@ -74,4 +74,4 @@ Describe what changed, link your sources and summarize the checks you ran. First
 
 Every push to `main` receives the full suite. Firefox and WebKit also run weekly. To reproduce those checks after a preview build, install both engines with `npx playwright install firefox webkit` and run `CROSS_BROWSER=true npm run test:e2e -- --project=firefox --project=webkit --timeout=120000`.
 
-Documentation availability is advisory. A provider outage alone never removes a listing. A maintainer reviews price changes, evidence, domain changes, duplicate warnings and removals. Link the provider's retirement notice for each removal. More than five removals or more than 1% of the catalog requires a separate, deletion-only maintainer PR. Keep sponsorship changes separate from community submissions.
+Documentation availability is advisory. A provider outage alone never removes a listing. A maintainer reviews price changes, evidence, domain changes, duplicate warnings and removals. For each removal, link the provider's retirement notice, or the page that shows that free access has ended. More than five removals or more than 1% of the catalog requires a separate, deletion-only maintainer PR. Keep sponsorship changes separate from community submissions.

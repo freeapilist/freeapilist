@@ -108,7 +108,7 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
           type="text"
           inputmode="numeric"
           name="quotaLimit"
-          maxlength="12"
+          maxlength="24"
           placeholder="10000"
           autocomplete="off"
         />
@@ -257,6 +257,7 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
     buildListingDraft,
     slugifyListingName,
     type ListingDraftInput,
+    type ListingFieldError,
   } from "../lib/listing-builder"
 
   const details = document.querySelector<HTMLDetailsElement>("#builder")!
@@ -306,6 +307,28 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
     }
   }
 
+  // The reason stands under its field, because the summary can be a full screen away on a phone.
+  function markFields(errors: ListingFieldError[]) {
+    for (const note of form.querySelectorAll(".field-error")) note.remove()
+    for (const el of form.querySelectorAll("[aria-invalid]")) el.removeAttribute("aria-invalid")
+    for (const { field, message } of errors) {
+      const control = form.elements.namedItem(field)
+      if (!(control instanceof HTMLElement)) continue
+      const note = document.createElement("span")
+      note.className = "field-error"
+      note.textContent = message
+      control.setAttribute("aria-invalid", "true")
+      control.after(note)
+    }
+  }
+
+  function goToField(field: string) {
+    const control = form.elements.namedItem(field)
+    if (!(control instanceof HTMLElement)) return
+    control.focus({ preventScroll: true })
+    control.closest("label")!.scrollIntoView({ block: "center" })
+  }
+
   function sync() {
     const result = buildListingDraft(readInput(), {
       categories: allowedCategories,
@@ -315,9 +338,7 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
     filenameLabel.textContent = result.filename
     previewField.value = result.ok ? result.json : result.previewJson
 
-    for (const el of form.querySelectorAll<HTMLElement>("[name]")) {
-      el.removeAttribute("aria-invalid")
-    }
+    markFields(showErrors ? result.errors : [])
 
     if (result.ok) {
       prLink.href = result.githubUrl
@@ -329,19 +350,18 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
     } else {
       prLink.href = repoUrl + "/new/main/data/apis"
       if (showErrors) {
-        for (const err of result.errors) {
-          const field = form.elements.namedItem(err.field)
-          if (field instanceof HTMLElement) field.setAttribute("aria-invalid", "true")
-        }
         const heading = document.createElement("strong")
         heading.textContent = `Fix ${result.errors.length} ${result.errors.length === 1 ? "field" : "fields"} before opening GitHub:`
         const list = document.createElement("ul")
         for (const err of result.errors) {
+          const label = form.querySelector(`[name="${err.field}"]`)!.closest("label")!
           const item = document.createElement("li")
-          item.textContent = err.message
+          item.textContent = label.firstChild!.textContent!.trim() + ": " + err.message
           list.append(item)
         }
-        errorBox.replaceChildren(heading, list)
+        // A screen reader reads the whole box after a change, so keep it while its text is the same.
+        if (errorBox.textContent !== heading.textContent + list.textContent!)
+          errorBox.replaceChildren(heading, list)
         errorBox.hidden = false
         statusLine.textContent = ""
       } else {
@@ -384,8 +404,7 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
     const result = sync()
     if (!result.ok) {
       event.preventDefault()
-      const firstInvalid = form.elements.namedItem(result.errors[0].field)
-      if (firstInvalid instanceof HTMLElement) firstInvalid.focus()
+      goToField(result.errors[0].field)
     }
   })
 
@@ -393,8 +412,7 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
     showErrors = true
     const result = sync()
     if (!result.ok) {
-      const firstInvalid = form.elements.namedItem(result.errors[0].field)
-      if (firstInvalid instanceof HTMLElement) firstInvalid.focus()
+      goToField(result.errors[0].field)
       return
     }
     try {
@@ -486,6 +504,14 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
   [aria-invalid="true"] {
     border-color: #c93b57 !important;
     background: #fffafb !important;
+  }
+  label :global(.field-error) {
+    display: block;
+    margin-top: 9px;
+    font-size: 0.82rem;
+    font-weight: 560;
+    color: #9f1d35;
+    overflow-wrap: anywhere;
   }
   .builder-errors:not([hidden]) {
     padding: 13px 16px;
