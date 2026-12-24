@@ -17,6 +17,32 @@ export function normalize(value) {
     .trim()
 }
 
+const words = (value) => normalize(value).split(" ")
+
+// Every listing is a free API, so these words never say what someone is looking for.
+const requestWords = new Set(words("api apis best free"))
+// These must not hide a listing either, but they matter in "open data" or "price list".
+const smallWords = new Set(words("a an and by for from in list of on open or public the to with"))
+
+// The website has the same rules in src/lib/directory.ts. Change both together.
+export function parseSearch(query) {
+  const text = String(query || "")
+  const typed = words(text)
+  const parts = text.split(/\s+/)
+  // Search paths like "GET /api/v1" and joined names like "Open-Meteo" exactly as typed.
+  const without = (list, ignored) =>
+    list.filter((part) => part.includes("/") || !ignored.has(normalize(part)))
+  const kept = without(parts, requestWords)
+  const wanted = words(kept.join(" "))
+  let required = words(without(kept, smallWords).join(" "))
+  // "free api" shows every listing. "open" on its own is a normal search.
+  if (!required[0] && kept.length === parts.length) required = typed
+  const names = [typed, wanted]
+    .filter((list) => list.length > 1 && list.some((w) => requestWords.has(w) || smallWords.has(w)))
+    .map((list) => list.join(""))
+  return { typed, wanted, required, names }
+}
+
 export function needsNoApiKey(auth) {
   return auth === "none" || auth === "header"
 }
@@ -118,9 +144,7 @@ export async function loadCatalog(options = {}) {
 }
 
 export function searchCatalog(catalog, filters = {}) {
-  const queryWords = normalize(filters.query || "")
-    .split(" ")
-    .filter(Boolean)
+  const { wanted, required, names } = parseSearch(filters.query)
   const category = filters.category ? String(filters.category).trim().toLowerCase() : ""
   const auth = filters.auth ? String(filters.auth).trim().toLowerCase() : ""
   const noKey = Boolean(filters.noKey)
@@ -129,7 +153,8 @@ export function searchCatalog(catalog, filters = {}) {
   const period = filters.period ? String(filters.period).trim().toLowerCase() : "day"
   const maxResults = Math.max(1, Math.min(Number(filters.limit) || 10, 100))
 
-  const matches = []
+  // Names typed in full, then listings that also have the small words, then the rest.
+  const groups = [[], [], []]
   for (const api of catalog) {
     if (category && api.category !== category) continue
     if (noKey && !needsNoApiKey(api.auth)) continue
@@ -138,12 +163,13 @@ export function searchCatalog(catalog, filters = {}) {
     if (minLimit > 0) {
       if (!api.quota || api.quota.period !== period || api.quota.limit < minLimit) continue
     }
-    if (queryWords.length > 0) {
-      const haystack = searchText(api)
-      if (!queryWords.every((w) => haystack.includes(w))) continue
-    }
-    matches.push(api)
+    const haystack = searchText(api)
+    if (!required.every((w) => haystack.includes(w))) continue
+    const name = words(api.name).join("")
+    const named = names.some((typed) => name.includes(typed))
+    groups[named ? 0 : wanted.every((w) => haystack.includes(w)) ? 1 : 2].push(api)
   }
+  const matches = groups.flat()
 
   return {
     total: matches.length,

@@ -50,3 +50,50 @@ test("interactive listing builder validates input, fits 320px and pre-fills GitH
   expect(parsed.endpoints).toEqual(["GET /v1/sun", "GET /v1/twilight"])
   await expect(prLink.locator(".lucide-arrow-up-right")).toBeVisible()
 })
+
+test("a category page opens the builder with its category already chosen", async ({ page }) => {
+  await page.goto("/category/weather/")
+  await page.getByRole("link", { name: "Add an API to this category" }).press("Enter")
+  await expect(page).toHaveURL("/submit/?category=weather#builder")
+  await expect(page.locator("#builder")).toHaveAttribute("open", "")
+  await expect(page.locator("#builder summary")).toBeInViewport()
+  const category = page.getByLabel("Category")
+  const preview = page.locator("#builder-json-preview")
+  await expect(category).toHaveValue("weather")
+  await expect(preview).toHaveValue(/"category": "weather"/)
+
+  await category.selectOption("science")
+  await expect(preview).toHaveValue(/"category": "science"/)
+  await page.getByRole("button", { name: "Reset fields" }).click()
+  await expect(category).toHaveValue("weather")
+  await expect(preview).toHaveValue(/"category": "weather"/)
+
+  for (const path of ["/submit/?category=unknown#builder", "/submit/#builder"]) {
+    await page.goto(path)
+    await expect(category).toHaveValue("")
+  }
+})
+
+test("every category has the link, small ones ask for help, and both fit a phone", async ({
+  page,
+  request,
+}) => {
+  const apis: { category: string }[] = await (await request.get("/api/v1/apis.json")).json()
+  const totals = new Map<string, number>()
+  for (const { category } of apis) totals.set(category, (totals.get(category) ?? 0) + 1)
+  for (const [slug, total] of totals) {
+    const html = await (await request.get(`/category/${slug}/`)).text()
+    expect(html, slug).toContain(`href="/submit/?category=${slug}#builder"`)
+    const asked = html.match(/Help wanted: only (\d+) APIs? here so far\./)?.[1]
+    expect(asked, slug).toBe(total < 10 ? String(total) : undefined)
+  }
+
+  const [[smallest]] = [...totals].sort((a, b) => a[1] - b[1])
+  await page.setViewportSize({ width: 320, height: 720 })
+  await page.goto(`/category/${smallest}/`)
+  const link = page.getByRole("link", { name: "Add an API to this category" })
+  await expect(link).toBeInViewport({ ratio: 1 })
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.filter((v) => v.impact === "serious" || v.impact === "critical")).toEqual([])
+})
