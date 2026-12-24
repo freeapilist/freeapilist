@@ -1,0 +1,36 @@
+{
+  "slug": "urlbae",
+  "name": "UrlBae",
+  "provider": "UrlBae",
+  "category": "development",
+  "description": "Shorten URLs, list and update links, and generate QR codes via a JSON REST API.",
+  "summary": "Shorten URLs, track clicks and manage QR codes",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "Permanent Free plan (no credit card required; separate from the 7-day Pro/Business trial) includes Bearer API key access at 10 requests/minute (docs show 30/min as a general example that varies by plan), 80 short links/month, 4,000 link clicks/month, 30-day data retention, unlimited link-in-bio pages, and unlimited QR codes. Campaigns, branded domains, channels and tracking pixels need a paid plan. Operated by Cloudshift Technologies Ltd; terms restrict use to personal, non-commercial, or internal business purposes.",
+  "docs": "https://urlbae.com/developers",
+  "source": "https://urlbae.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/account",
+    "PUT /api/account/update",
+    "GET /api/urls",
+    "GET /api/url/:id",
+    "POST /api/url/add",
+    "PUT /api/url/:id/update",
+    "DELETE /api/url/:id/delete",
+    "GET /api/qr",
+    "GET /api/qr/:id",
+    "POST /api/qr/add"
+  ],
+  "tags": [
+    "url shortener",
+    "qr codes",
+    "link management",
+    "analytics"
+  ]
+}

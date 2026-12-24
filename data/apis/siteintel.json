@@ -1,0 +1,29 @@
+{
+  "slug": "siteintel",
+  "name": "SiteIntel",
+  "provider": "SiteIntel",
+  "category": "development",
+  "description": "Extract website metadata, detected technology stack, public social links, and PNG screenshots from a URL.",
+  "summary": "Website metadata, tech stack & screenshot API",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The public RapidAPI BASIC plan is $0 per month with a hard limit of 100 requests per month and $0 overages across all endpoints (the product homepage copy mentions 50 requests per month). RapidAPI handles authentication and billing; review RapidAPI terms before subscribing. Reselling responses as a standalone data product is prohibited.",
+  "docs": "https://siteintel.duckdns.org/website-metadata-api",
+  "source": "https://rapidapi.com/hidanny0001/api/siteintel/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/analyze",
+    "GET /v1/screenshot",
+    "GET /health"
+  ],
+  "tags": [
+    "website metadata",
+    "tech stack",
+    "open graph",
+    "screenshots"
+  ]
+}

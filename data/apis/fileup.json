@@ -1,0 +1,26 @@
+{
+  "slug": "fileup",
+  "name": "FileUp",
+  "provider": "Sina Sasanpour",
+  "category": "cloud-storage",
+  "description": "Upload temporary files without an account and retrieve expiring direct download links with optional view limits.",
+  "summary": "Keyless expiring file uploads with view limits",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5 uploads / 24 hours (6 MB max)",
+  "terms": "Hosted public API requires no signup or API key. Limits enforced in the public source code are 5 uploads per IP per 24 hours (plus 5 requests per 20 minutes), 6 MB max per file, 5 GB shared server storage cap, configurable expiration from 1 minute to 24 hours (default 2 minutes), optional 1 to 200 max views, and 22 allowed document, image, and audio formats. No separate hosted Terms of Service or SLA is published.",
+  "docs": "https://github.com/RealSinaSnp/FileUp",
+  "source": "https://upload.sinasnp.com/swagger/v1/swagger.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/public/upload",
+    "GET /files/{filePath}"
+  ],
+  "tags": [
+    "temporary files",
+    "file sharing",
+    "file uploads",
+    "expiring links"
+  ]
+}

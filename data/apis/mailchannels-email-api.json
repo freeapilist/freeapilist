@@ -1,0 +1,28 @@
+{
+  "slug": "mailchannels-email-api",
+  "name": "MailChannels Email API",
+  "provider": "MailChannels",
+  "category": "email",
+  "description": "Send transactional emails and validate DKIM, SPF, and Domain Lockdown records for your sending domains.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 email sends / day",
+  "terms": "The Free developer plan costs $0 per month and allows up to 100 recipient sends per day (about 3,000 per month), resetting at 00:00 UTC, with up to 3 domains and 30-day log retention. Usage is counted per recipient rather than per API call and enforces a hard cap that pauses delivery with no overages. Starting requires no card, but sending is limited to verified users on your account until a payment method is added to unlock external recipients. Click tracking requires a paid plan, and Terms prohibit operating a competing commercial email service without written permission.",
+  "docs": "https://docs.mailchannels.com/email-api/overview",
+  "source": "https://docs.mailchannels.com/email-api/billing/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /tx/v1/send",
+    "POST /tx/v1/send-async",
+    "POST /tx/v1/check-domain"
+  ],
+  "tags": [
+    "transactional email",
+    "email delivery",
+    "dkim",
+    "spf",
+    "webhooks"
+  ],
+  "summary": "Send email and check DKIM and SPF records"
+}

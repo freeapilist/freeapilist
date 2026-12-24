@@ -1,0 +1,28 @@
+{
+  "slug": "exerra-phishing-check",
+  "name": "Exerra Phishing Check",
+  "provider": "Exerra",
+  "category": "security",
+  "description": "Check whether a URL or domain appears in Exerra's phishing database and read dataset statistics.",
+  "summary": "Phishing URL and domain reputation lookup",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "The RapidAPI Basic plan ($0/month, FREE tier) includes 500 requests per day with a hard limit at $0 (no overage billing) and a rate limit of 5 requests per second for /scan and /stats lookups. Bulk blocklist downloads (/all/{type}) require a paid plan starting at $2/month.",
+  "docs": "https://rapidapi.com/Exerra/api/exerra-phishing-check",
+  "source": "https://rapidapi.com/Exerra/api/exerra-phishing-check/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /scan",
+    "GET /stats"
+  ],
+  "tags": [
+    "phishing",
+    "url reputation",
+    "domain safety",
+    "threat intelligence"
+  ]
+}

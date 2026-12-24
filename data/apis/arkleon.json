@@ -1,0 +1,33 @@
+{
+  "slug": "arkleon",
+  "name": "Arkleon Data API",
+  "provider": "Arkleon LLC",
+  "category": "finance",
+  "description": "Query point-in-time SEC EDGAR company fundamentals, filings, revisions, and trailing-twelve-month figures as reported on any historical date.",
+  "summary": "Point-in-time SEC EDGAR fundamentals API",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "Self-serve Free API key requires no credit card and grants access to all /v1 endpoints up to 500 requests per UTC day and 10 requests per minute, enforced with HTTP 429 hard limits. Licensed for internal evaluation and use only; redistribution, resale, and credential sharing are prohibited without a separate negotiated agreement.",
+  "docs": "https://arkleon.com/docs",
+  "source": "https://arkleon.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/facts",
+    "GET /v1/filings",
+    "GET /v1/companies",
+    "GET /v1/identifiers",
+    "GET /v1/revisions",
+    "GET /v1/ttm"
+  ],
+  "tags": [
+    "SEC EDGAR",
+    "fundamentals",
+    "point-in-time",
+    "financial filings",
+    "XBRL"
+  ]
+}

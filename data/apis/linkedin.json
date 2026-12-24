@@ -1,0 +1,29 @@
+{
+  "slug": "linkedin",
+  "name": "LinkedIn API",
+  "provider": "LinkedIn",
+  "category": "social",
+  "description": "Authenticate members with OpenID Connect and publish delegated posts to LinkedIn using self-serve OAuth 2.0 APIs.",
+  "summary": "Self-serve OIDC sign-in and LinkedIn sharing.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100000,
+    "period": "day"
+  },
+  "terms": "LinkedIn currently provides its APIs free of charge with no payment card required under its API Terms of Use. Self-serve Open Permissions (Sign In with LinkedIn using OpenID Connect and Share on LinkedIn) require no special partner approval and allow up to 100,000 application requests per UTC day (500 per member/day for /v2/userinfo and 150 per member/day for /v2/ugcPosts), resetting at midnight UTC with HTTP 429 on excess. Marketing, Sales, Talent, and Learning APIs require separate partner approval.",
+  "docs": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+  "source": "https://www.linkedin.com/legal/l/api-terms-of-use",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /oauth/.well-known/openid-configuration",
+    "GET /v2/userinfo",
+    "POST /v2/ugcPosts"
+  ],
+  "tags": [
+    "linkedin",
+    "oauth",
+    "openid connect",
+    "social publishing"
+  ]
+}

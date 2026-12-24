@@ -1,0 +1,32 @@
+{
+  "slug": "the-jobs-api",
+  "name": "The Jobs API",
+  "provider": "The Jobs API",
+  "category": "jobs",
+  "description": "Search active US and Canada employer job postings, ATS feeds, company profiles, and incremental change logs.",
+  "summary": "Search US & Canada employer job postings and feeds",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 25,
+    "period": "month"
+  },
+  "terms": "The RapidAPI BASIC plan is $0/month with hard limits of 25 requests and 250 returned job records per month (US and Canada) and $0 request or record overage. A RapidAPI account and key are required, and RapidAPI separately lists a platform bandwidth fee above 10,240 MB/month ($0.001/MB). Direct keys on thejobsapi.com only include a 14-day trial. Commercial use in your own apps or job boards is allowed if original employer apply links are kept; reselling raw datasets or building a competing jobs API is prohibited.",
+  "docs": "https://thejobsapi.com/docs/reference",
+  "source": "https://rapidapi.com/thejobsapi/api/the-jobs-api-us-canada-job-search/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/jobs",
+    "GET /v1/jobs/{id}",
+    "GET /v1/changes",
+    "GET /v1/active-ats",
+    "GET /v1/organizations",
+    "GET /v1/stats"
+  ],
+  "tags": [
+    "us jobs",
+    "canada jobs",
+    "ats feeds",
+    "job search"
+  ]
+}

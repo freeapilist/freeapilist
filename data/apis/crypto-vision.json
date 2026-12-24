@@ -1,0 +1,30 @@
+{
+  "slug": "crypto-vision",
+  "name": "Crypto Vision",
+  "provider": "Crypto Vision",
+  "category": "cryptocurrency",
+  "description": "Read aggregated cryptocurrency news from 300+ sources alongside live spot prices, source metadata and market sentiment.",
+  "summary": "Crypto news from 300+ sources, prices and metrics",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "hour"
+  },
+  "terms": "No API key or signup is needed for anonymous free-tier routes, which allow 120 requests per hour per IP (other anonymous routes allow 20 per hour per IP, or 10 for browsers). Anonymous /api/news returns up to 3 articles with truncated summaries and /api/prices up to 3 coins; paid routes use x402 USDC micropayments or paid plans. Mirroring the service or reselling raw data without transformation is prohibited, and original news remains subject to publisher terms and attribution.",
+  "docs": "https://cryptocurrency.cv/developers",
+  "source": "https://cryptocurrency.cv/llms.txt",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/news",
+    "GET /api/sources",
+    "GET /api/prices",
+    "GET /api/fear-greed"
+  ],
+  "tags": [
+    "crypto news",
+    "market data",
+    "sentiment",
+    "spot prices"
+  ]
+}

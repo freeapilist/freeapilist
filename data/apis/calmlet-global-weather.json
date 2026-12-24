@@ -1,0 +1,30 @@
+{
+  "slug": "calmlet-global-weather",
+  "name": "Global Weather",
+  "provider": "calmlet",
+  "category": "weather",
+  "description": "Fetch current weather conditions and multi-day forecasts for any latitude and longitude worldwide via RapidAPI.",
+  "summary": "Current weather and forecasts by coordinates",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "RapidAPI Basic ($0/month) includes 500 requests/month with a hard limit ($0 request overage); provider states no card is required on the free plan. RapidAPI account required (X-RapidAPI-Key), and RapidAPI's platform-wide Bandwidth Platform Fee bills $0.001/MB beyond 10,240 MB/month. Weather data is sourced from MET Norway (CC BY 4.0 attribution applies); wrapper commercial terms are not separately stated.",
+  "docs": "https://rapidapi.com/calmlet/api/global-weather-api5",
+  "source": "https://rapidapi.com/calmlet/api/global-weather-api5/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /",
+    "GET /openapi.json",
+    "GET /weather/current",
+    "GET /weather/forecast"
+  ],
+  "tags": [
+    "weather",
+    "forecast",
+    "rapidapi",
+    "coordinates"
+  ]
+}

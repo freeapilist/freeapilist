@@ -1,0 +1,27 @@
+{
+  "slug": "livetrafficcam",
+  "name": "LiveTrafficCam",
+  "provider": "LiveTrafficCam",
+  "category": "transport",
+  "description": "Query live US official DOT, 511, and FAA traffic camera metadata, verified HTTP liveness status, and per-state uptime statistics.",
+  "summary": "Keyless US DOT traffic camera status and uptime.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public; max 200 cams/query, 60s edge cache",
+  "terms": "Free public JSON API at https://livetrafficcam.com with no key or signup. Responses are edge-cached for 60 seconds, capped at 200 cameras per /api/cams.json query, and omit CORS headers (call server-side with a descriptive User-Agent). Credit LiveTrafficCam with a link and retain each camera's operating agency attribution. Source repository files are CC BY 4.0, while individual DOT/511/FAA camera feeds remain subject to their operating agencies' terms; commercial rights vary by source.",
+  "docs": "https://bzsasson.github.io/traffic-camera-sources/api.html",
+  "source": "https://livetrafficcam.com/terms/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/cams.json",
+    "GET /reports/camera-uptime.json",
+    "GET /reports/traffic-camera-statistics.json"
+  ],
+  "tags": [
+    "traffic cameras",
+    "united states",
+    "dot",
+    "road conditions"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "soroban-eu-vat-format-checker",
+  "name": "EU VAT Number Format & Checksum Checker",
+  "provider": "Soroban Data Works",
+  "category": "data-validation",
+  "description": "Validate EU VAT number formats and check digits across 11 countries without querying VIES.",
+  "summary": "Check EU VAT formats and check digits",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Free RapidAPI BASIC plan includes 100 requests per month as a hard limit with $0 overage and no paid plans offered during beta. Requires a free RapidAPI account and X-RapidAPI-Key header; RapidAPI platform terms apply. Checks format and check digits only and does not verify VIES registration.",
+  "docs": "https://rapidapi.com/sorobandataworks/api/eu-vat-number-format-checksum-checker",
+  "source": "https://rapidapi.com/sorobandataworks/api/eu-vat-number-format-checksum-checker/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /validate"
+  ],
+  "tags": [
+    "vat",
+    "eu vat",
+    "checksum",
+    "format validation"
+  ]
+}

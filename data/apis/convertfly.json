@@ -1,0 +1,31 @@
+{
+  "slug": "convertfly",
+  "name": "ConvertFly",
+  "provider": "Dizzus GmbH",
+  "category": "productivity",
+  "description": "Convert, optimize, merge, split, and transform documents, images, audio, and video through job pipelines.",
+  "summary": "File conversion pipelines with 10 free daily tasks",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 free billable tasks per day",
+  "terms": "Free accounts get the first 10 billable tasks each day (UTC) without a credit card, and import/export tasks are free. Exceeding the daily allowance with zero credits returns HTTP 402 instead of billing overages. API keys allow 100 requests per hour, sandbox keys run watermarked tests up to 5 MB without credits, output files expire after 24 hours, and reselling the service requires written consent.",
+  "docs": "https://convertfly.io/docs/api",
+  "source": "https://convertfly.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/v1/jobs",
+    "GET /api/v1/jobs",
+    "GET /api/v1/jobs/{id}",
+    "DELETE /api/v1/jobs/{id}",
+    "GET /api/v1/operations",
+    "POST /api/v1/webhooks"
+  ],
+  "tags": [
+    "file conversion",
+    "pdf",
+    "documents",
+    "media",
+    "ocr"
+  ]
+}

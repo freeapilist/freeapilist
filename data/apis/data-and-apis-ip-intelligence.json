@@ -1,0 +1,31 @@
+{
+  "slug": "data-and-apis-ip-intelligence",
+  "name": "IP Intelligence API",
+  "provider": "Data and APIs",
+  "category": "security",
+  "description": "Inspect IPv4 and IPv6 addresses for country, ASN, cloud or CDN hosting, live Tor exit status, and an explainable risk score.",
+  "summary": "IP country, ASN, cloud, Tor and risk signals",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 shared tokens / month",
+  "terms": "A free API key requires no credit card and shares 500 tokens per month across Data and APIs services with a hard monthly limit and no overages. Every IP Intelligence endpoint costs one token per call (including up to 50 IPs per batch). Credit DB-IP Lite under CC BY 4.0 for geolocation data, and check the Terms of Service regarding commercial authorization.",
+  "docs": "https://dataandapis.com/apis/ip-intelligence",
+  "source": "https://dataandapis.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/ip/{address}",
+    "POST /v1/ip",
+    "GET /v1/ip/me",
+    "GET /v1/asns/{asn}",
+    "GET /v1/asns",
+    "GET /v1/providers",
+    "GET /v1/sources"
+  ],
+  "tags": [
+    "ip intelligence",
+    "asn lookup",
+    "tor exit nodes",
+    "fraud signals"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "packet-guru-agent-verifier",
+  "name": "Agent Verifier",
+  "provider": "packet.guru",
+  "category": "security",
+  "description": "Inspect how an AI agent or bot HTTP request looks externally, validate RFC 9421 Web Bot Auth signatures and key directories, and diagnose signing faults.",
+  "summary": "Verify AI agent Web Bot Auth signatures & IP",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free anonymous access, IP rate-limited",
+  "terms": "Free anonymous self-check API requiring no account, key, or registration (OpenAPI specifies no licence required). Per-IP rate limiting returns HTTP 429 on excessive traffic without a published numeric limit. Subject to packet.guru Terms of Use for lawful diagnostic use on authorized systems; send requests directly without a proxy.",
+  "docs": "https://packet.guru/agents/reference",
+  "source": "https://packet.guru/openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/connection",
+    "GET /api/v1/mcp/server-card"
+  ],
+  "tags": [
+    "web bot auth",
+    "ai agents",
+    "rfc 9421",
+    "bot verification",
+    "network diagnostics"
+  ]
+}

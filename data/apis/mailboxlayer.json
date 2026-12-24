@@ -1,0 +1,28 @@
+{
+  "slug": "mailboxlayer",
+  "name": "Mailboxlayer",
+  "provider": "APILayer",
+  "category": "email",
+  "description": "Validate email syntax, detect typos, flag free or disposable providers and score deliverability.",
+  "summary": "Validate email syntax, typos and provider domains",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Free for non-commercial use up to 100 requests per month at 50 requests per minute, with no payment card and no overage charges (APILayer lists overages as none on Free; legacy mailboxlayer.com copy still mentions 1,000 requests, while pricing tables, FAQ and APILayer's product page all state 100). APILayer's unified product page limits Free to syntax and typo checks, free/disposable provider lookups and quality scoring while reserving real-time SMTP checks, MX lookups, 256-bit HTTPS encryption, catch-all detection and bulk checks for paid tiers, though legacy pages conflict on SMTP and HTTPS and docs allow smtp=0 to skip mailbox checks. Confirm encrypted access before sending keys or sensitive data, and check only authorized addresses.",
+  "docs": "https://apilayer.com/products/mailboxlayer/",
+  "source": "https://apilayer.com/products/mailboxlayer/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /mailboxlayer/api/check"
+  ],
+  "tags": [
+    "email validation",
+    "syntax check",
+    "disposable email",
+    "typo detection",
+    "deliverability"
+  ]
+}

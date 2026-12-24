@@ -1,0 +1,29 @@
+{
+  "slug": "whiskyhunter",
+  "name": "WhiskyHunter",
+  "provider": "Whisky Hunter",
+  "category": "food",
+  "description": "Retrieve historical GBP whisky auction metrics, auction house fee tables, and distillery price indexes.",
+  "summary": "Whisky auction metrics and distillery price data",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free public REST access under fair-use limits",
+  "terms": "Public REST endpoints respond without authentication or payment under provider-enforced fair-use limits (paid memberships apply to web tools and higher MCP data volumes). Restricted to personal, non-commercial use by users of legal drinking age (or 21+); sharing, redistribution, and commercial use are prohibited without written consent.",
+  "docs": "https://whiskyhunter.net/api/",
+  "source": "https://whiskyhunter.net/terms-of-use/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/auctions_info",
+    "GET /api/auctions_data/",
+    "GET /api/auction_data/{slug}/",
+    "GET /api/distilleries_info/",
+    "GET /api/distillery_data/{slug}/"
+  ],
+  "tags": [
+    "whisky",
+    "auctions",
+    "distilleries",
+    "pricing"
+  ]
+}

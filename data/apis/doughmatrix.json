@@ -1,0 +1,31 @@
+{
+  "slug": "doughmatrix",
+  "name": "DoughMatrix",
+  "provider": "DoughMatrix",
+  "category": "food",
+  "description": "Calculate sourdough hydration formulas, flour ceilings, over-pour rescues, and bakery unit pricing.",
+  "summary": "Sourdough math, flour specs, and bakery pricing",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public API; fair-use expected",
+  "terms": "Free keyless public JSON API (also available via a keyless streamable HTTP MCP endpoint). No numeric rate limits are published; the provider notes it is a free pilot and asks callers to keep usage reasonable. No commercial license terms are published.",
+  "docs": "https://www.doughmatrix.com/llms.txt",
+  "source": "https://www.doughmatrix.com/mcp-tools.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/sourdough/flours",
+    "GET /api/sourdough/calculate",
+    "POST /api/sourdough/calculate",
+    "POST /api/sourdough/rescue",
+    "GET /api/pricing/calculate",
+    "POST /api/pricing/calculate"
+  ],
+  "tags": [
+    "baking",
+    "sourdough",
+    "flour",
+    "recipes",
+    "bakery pricing"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "instagram",
+  "name": "Instagram Platform",
+  "provider": "Meta",
+  "category": "social",
+  "description": "Publish media, check publishing limits, and manage authorized Instagram Business and Creator accounts.",
+  "summary": "Manage and publish to Instagram pro accounts.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 posts / 24h; BUC rate limits",
+  "terms": "Meta charges no API fee and requires no payment card for Instagram Platform APIs, which support Instagram Business and Creator accounts via OAuth 2.0. Standard Access works without App Review for accounts you own or manage; multi-business apps serving external accounts require Meta App Review for Advanced Access. Content publishing is capped at 100 API-published posts per rolling 24 hours per account, and general calls follow Business Use Case (4,800 x 24-hour impressions) or Platform rate limits.",
+  "docs": "https://developers.facebook.com/documentation/instagram-platform",
+  "source": "https://developers.facebook.com/docs/graph-api/overview/rate-limiting",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /me",
+    "POST /{ig-id}/media",
+    "POST /{ig-id}/media_publish",
+    "GET /{ig-id}/content_publishing_limit"
+  ],
+  "tags": [
+    "instagram",
+    "social publishing",
+    "media management",
+    "meta graph"
+  ]
+}

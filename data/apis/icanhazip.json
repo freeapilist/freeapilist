@@ -1,0 +1,26 @@
+{
+  "slug": "icanhazip",
+  "name": "icanhazip",
+  "provider": "Cloudflare",
+  "category": "development",
+  "description": "Return the calling connection's public IPv4 or IPv6 address as plain text over HTTPS.",
+  "summary": "Return the caller's public IP in plain text.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public IP lookup (fair use)",
+  "terms": "Free unauthenticated plain-text IP echo operated by Cloudflare at icanhazip.com, ipv4.icanhazip.com, and ipv6.icanhazip.com with no API key or published numeric quota. No dedicated API SLA or commercial license is published; subject to Cloudflare's general website terms and automated edge abuse protections.",
+  "docs": "https://developers.cloudflare.com/cloudflare-one/traffic-controls/egress-policies/dedicated-egress-ips/",
+  "source": "https://major.io/p/a-new-future-for-icanhazip/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "public ip",
+    "ipv4",
+    "ipv6",
+    "network diagnostics",
+    "plain text"
+  ]
+}

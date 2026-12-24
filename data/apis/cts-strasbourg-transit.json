@@ -1,0 +1,33 @@
+{
+  "slug": "cts-strasbourg-transit",
+  "name": "CTS Strasbourg Transit",
+  "provider": "Compagnie des Transports Strasbourgeois",
+  "category": "transport",
+  "description": "Fetch real-time tram and bus departures, traffic alerts, lines, stops, park-and-ride sites, and bike parking data for Strasbourg.",
+  "summary": "Strasbourg live transit, stops, alerts & parking",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Fair use; follow cache headers",
+  "terms": "Free public transit open data under France's Licence Ouverte 2.0 (Etalab) per transport.data.gouv.fr; reuse and commercial use are permitted with attribution. Request a free API token by email, using the contact on the CTS open data page, and pass it as the HTTP Basic Auth username (empty password). No fixed numeric quota is published; avoid excessive requests and respect cache-control, ValidUntil, and ShortestPossibleCycle metadata.",
+  "docs": "https://api.cts-strasbourg.eu/",
+  "source": "https://www.cts-strasbourg.eu/en/open-data/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/siri/2.0/lines-discovery",
+    "GET /v1/siri/2.0/stoppoints-discovery",
+    "GET /v1/siri/2.0/stop-monitoring",
+    "GET /v1/siri/2.0/estimated-timetable",
+    "GET /v1/siri/2.0/general-message",
+    "GET /v1/cts/park-and-ride",
+    "GET /v1/cts/veloparc",
+    "GET /v1/cts/retail-outlet"
+  ],
+  "tags": [
+    "strasbourg",
+    "public transit",
+    "siri",
+    "real-time",
+    "open data"
+  ]
+}

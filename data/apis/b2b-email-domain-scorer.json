@@ -1,0 +1,31 @@
+{
+  "slug": "b2b-email-domain-scorer",
+  "name": "B2B Email & Domain Scorer",
+  "provider": "Mohamed Bahaa",
+  "category": "email",
+  "description": "Score B2B email addresses and company domains for syntax, MX records, provider type, disposable or role flags, typo fixes, and optional SPF/DMARC.",
+  "summary": "Score B2B emails and domains for lead quality",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The RapidAPI BASIC plan is $0/month for 100 requests per month across all endpoints with a hard request cap ($0 request overage). Batch calls accept up to 25 emails, each counting as one request; checks are stateless and do not open SMTP connections. Requires a RapidAPI account and key; RapidAPI may require a card on file and applies its standard 10,240 MB/month platform bandwidth allowance ($0.001/MB excess). Review provider and RapidAPI terms before commercial use.",
+  "docs": "https://rapidapi.com/MohamedBahaa/api/b2b-email-domain-scorer",
+  "source": "https://rapidapi.com/MohamedBahaa/api/b2b-email-domain-scorer/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/email",
+    "GET /v1/domain",
+    "POST /v1/batch",
+    "POST /mcp"
+  ],
+  "tags": [
+    "email validation",
+    "domain check",
+    "disposable email",
+    "lead scoring",
+    "rapidapi"
+  ]
+}

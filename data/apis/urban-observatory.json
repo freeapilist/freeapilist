@@ -1,0 +1,35 @@
+{
+  "slug": "urban-observatory",
+  "name": "Urban Observatory Sensor API",
+  "provider": "Newcastle University Urban Observatory",
+  "category": "open-data",
+  "description": "Query real-time and historical urban sensor locations, variables, and measurements across Newcastle and surrounding areas.",
+  "summary": "Read real-time and historical UK urban sensor data.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open sensor feeds, no key",
+  "terms": "Public read-only v2 sensor endpoints return JSON, CSV, or Shapefile data over HTTPS without an API key or documented numeric quota. Sensor feeds span multiple public and brokered sources, so check individual feed licence metadata before commercial reuse.",
+  "docs": "https://api.v2.urbanobservatory.ac.uk/",
+  "source": "https://api.v2.urbanobservatory.ac.uk/openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /sensors/json",
+    "GET /sensors/page",
+    "GET /sensors/csv",
+    "GET /sensors/shp",
+    "GET /sensors/data/json",
+    "GET /sensors/data/csv",
+    "GET /sensors/{sensor_name}/data/json",
+    "GET /sensors/{sensor_name}/data/csv",
+    "GET /variables/json/",
+    "GET /themes/json/"
+  ],
+  "tags": [
+    "urban sensors",
+    "air quality",
+    "smart city",
+    "newcastle",
+    "environment"
+  ]
+}

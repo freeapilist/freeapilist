@@ -1,0 +1,31 @@
+{
+  "slug": "tranco",
+  "name": "Tranco",
+  "provider": "Tranco Project",
+  "category": "open-data",
+  "description": "Query daily top-site domain popularity rankings and archived list metadata from the manipulation-hardened Tranco research dataset.",
+  "summary": "Research-grade top domain rankings and history",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "terms": "Read-only domain rank and list metadata endpoints require no API key, account, or credit card. Domain rank lookups are rate-limited to 1 request per second; optional free account registration with HTTP Basic Auth enables PUT /api/lists/create (1 concurrent custom list). Default daily lists combine five upstream sources including Cloudflare Radar (CC BY-NC 4.0), CrUX (CC BY-SA 4.0), Majestic (CC BY 3.0), Cisco Umbrella, and Farsight, restricting commercial reuse of default lists; cite Tranco and follow upstream source licenses.",
+  "docs": "https://tranco-list.eu/api_documentation",
+  "source": "https://tranco-list.eu/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/ranks/domain/{domain}",
+    "GET /api/lists/date/{date}",
+    "GET /api/lists/id/{list_id}",
+    "PUT /api/lists/create"
+  ],
+  "tags": [
+    "domain ranking",
+    "top sites",
+    "web security",
+    "internet measurement",
+    "research"
+  ]
+}

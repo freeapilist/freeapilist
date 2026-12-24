@@ -1,0 +1,24 @@
+{
+  "slug": "hellosalut",
+  "name": "HelloSalut",
+  "provider": "Stefan Bohacek",
+  "category": "geolocation",
+  "description": "Look up a localized greeting for a visitor by IP address, country code, or browser language.",
+  "summary": "Localized hello greetings by IP or language.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Free public beta API requiring no key, account, or credit card. Supports manual mode via lang, ip, or cc query parameters and automatic mode via mode=auto. No request quota or commercial terms are stated on the project page.",
+  "docs": "https://stefanbohacek.com/project/hellosalut-api/",
+  "source": "https://stefanbohacek.com/project/hellosalut-api/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "greetings",
+    "IP geolocation",
+    "localization",
+    "languages"
+  ]
+}

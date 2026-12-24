@@ -1,0 +1,33 @@
+{
+  "slug": "destatis-genesis",
+  "name": "GENESIS-Online",
+  "provider": "Destatis (Federal Statistical Office of Germany)",
+  "category": "government",
+  "description": "Retrieve official German federal statistical tables, time series, cubes, and metadata from Destatis GENESIS-Online via REST JSON.",
+  "summary": "Official German federal statistics REST API",
+  "auth": "account",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free account access, fair use",
+  "terms": "Free of charge under Data Licence Germany - Attribution - Version 2.0 (dl-de/by-2-0), permitting commercial and non-commercial reuse with attribution. Catalogue, search, metadata, and data POST endpoints require a free GENESIS-Online account, authenticating via username and password HTTP headers or a personal read-only API token in the username header; qualitysigns and whoami GET endpoints are open. Fair use applies with no published fixed request cap.",
+  "docs": "https://genesis.destatis.de/genesisWS/swagger-ui/index.html",
+  "source": "https://www.destatis.de/EN/Service/OpenData/api-webservice.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /genesisWS/rest/2020/find/find",
+    "POST /genesisWS/rest/2020/catalogue/tables",
+    "POST /genesisWS/rest/2020/catalogue/statistics",
+    "POST /genesisWS/rest/2020/data/table",
+    "POST /genesisWS/rest/2020/data/tablefile",
+    "POST /genesisWS/rest/2020/data/timeseries",
+    "POST /genesisWS/rest/2020/metadata/table",
+    "GET /genesisWS/rest/2020/catalogue/qualitysigns"
+  ],
+  "tags": [
+    "germany",
+    "statistics",
+    "government",
+    "open-data",
+    "destatis"
+  ]
+}

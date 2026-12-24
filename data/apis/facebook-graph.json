@@ -1,0 +1,28 @@
+{
+  "slug": "facebook-graph",
+  "name": "Facebook Graph API",
+  "provider": "Meta",
+  "category": "social",
+  "description": "Query and manage authorized Facebook social graph nodes, pages, posts and media.",
+  "summary": "Read and manage authorized Facebook Graph data.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "200 calls / active user / hour",
+  "terms": "Standard Graph API calls have no per-call fees or billing setup. Requires a Meta Developer app and OAuth access tokens. Apps receive automatic Standard Access for users with app roles; querying external users requires Business Verification, App Review and annual Data Use Checkup. Platform Rate Limits allow 200 calls per rolling hour per active user for app tokens, while user tokens and Business Use Case routes apply separate throttling limits.",
+  "docs": "https://developers.facebook.com/docs/graph-api/overview/",
+  "source": "https://developers.facebook.com/docs/graph-api/overview/rate-limiting/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /me",
+    "GET /{user-id}",
+    "GET /{object-id}/picture"
+  ],
+  "tags": [
+    "facebook",
+    "meta",
+    "social graph",
+    "pages",
+    "oauth"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "molicheck",
+  "name": "Molicheck",
+  "provider": "Molicheck",
+  "category": "science",
+  "description": "Calculate molarity, C1V1 dilutions and pharmaceutical GMP impurity or cleaning validation limits via JSON.",
+  "summary": "Lab molarity, dilution and GMP limit calculations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Free anonymous access with no API key or signup, rate-limited to about 60 requests per 60 seconds per IP (returns HTTP 429 with Retry-After). Open CORS is enabled. Results are for planning only and not regulatory advice; no explicit hosted-API commercial terms are published.",
+  "docs": "https://molicheck.com/api",
+  "source": "https://molicheck.com/api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/health",
+    "POST /v1/molarity",
+    "POST /v1/c1v1",
+    "POST /v1/ich-m7",
+    "POST /v1/elemental-impurity",
+    "POST /v1/aet",
+    "POST /v1/maco"
+  ],
+  "tags": [
+    "laboratory",
+    "chemistry",
+    "calculators",
+    "molarity",
+    "gmp"
+  ]
+}

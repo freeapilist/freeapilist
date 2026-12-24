@@ -1,0 +1,33 @@
+{
+  "slug": "close-knit",
+  "name": "Close Knit",
+  "provider": "Close Knit",
+  "category": "open-data",
+  "description": "Query evidence-backed open data on neighbourhoods, housing prices, crime, schools, flood risk, and commutes across England and London.",
+  "summary": "England and London neighbourhood open data",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free keyless access, rate limited",
+  "terms": "Free keyless access on /api/v2/tools and /mcp for personal use and individual AI agents, with per-client rate limits (HTTP 429 with Retry-After). Contact Close Knit for team or commercial product use, do not compile per-home address lists, and cite Close Knit and each source licence (OGL v3.0, ODbL 1.0, TfL Open Data). Legacy /api/v1 web-map endpoints may enforce browser checks.",
+  "docs": "https://getcloseknit.com/openapi.json",
+  "source": "https://github.com/bmsdave/close-knit-mcp",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v2/tools",
+    "POST /api/v2/tools/{tool_name}",
+    "GET /api/v2/downloads/places.csv",
+    "GET /api/v2/downloads/travel-times.csv",
+    "GET /api/v2/query.csv",
+    "POST /mcp"
+  ],
+  "tags": [
+    "uk",
+    "england",
+    "london",
+    "neighbourhoods",
+    "housing",
+    "open-data",
+    "mcp"
+  ]
+}

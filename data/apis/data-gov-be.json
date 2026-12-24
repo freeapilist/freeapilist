@@ -1,0 +1,26 @@
+{
+  "slug": "data-gov-be",
+  "name": "Data.gov.be",
+  "provider": "Government of Belgium",
+  "category": "government",
+  "description": "Query Belgium's national DCAT-AP open data catalog metadata through its public Linked Data Fragments server.",
+  "summary": "Belgian open data Linked Data Fragments API",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Keyless LDF catalog queries",
+  "terms": "Operated by FPS BOSA as an experimental public Linked Data Fragments (Triple Pattern Fragments) API returning 100 items per page with no API key or fee. Portal metadata on data.gov.be is published under CC0 for commercial and non-commercial reuse (source citation recommended); check each publisher's license for linked datasets.",
+  "docs": "https://data.gov.be/en/api-rss",
+  "source": "https://data.gov.be/en/terms-use",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /datagovbe"
+  ],
+  "tags": [
+    "Belgium",
+    "open data",
+    "DCAT-AP",
+    "Linked Data Fragments",
+    "RDF"
+  ]
+}

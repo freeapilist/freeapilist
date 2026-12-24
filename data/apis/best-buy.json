@@ -1,0 +1,31 @@
+{
+  "slug": "best-buy",
+  "name": "Best Buy",
+  "provider": "Best Buy",
+  "category": "shopping",
+  "description": "Query Best Buy product catalogs, real-time pricing, store locations, category trees, and open-box availability.",
+  "summary": "Search Best Buy products, stores, and open-box stock",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50000,
+    "period": "day"
+  },
+  "terms": "Self-serve developer keys include 50,000 calls per day and 5 calls per second across Products, Stores, Categories, Recommendations, and Buying Options (excess calls return HTTP 403; Commerce API is invite-only) with no fees in the Terms of Service. Use is limited to apps or websites connected to offers or sales of Best Buy products with Best Buy logo attribution, 72-hour maximum temporary caching, no competitor price analysis, and Affiliate membership required for games, CDs, DVDs, or Blu-ray content.",
+  "docs": "https://bestbuyapis.github.io/api-documentation/",
+  "source": "https://developer.bestbuy.com/legal",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/products",
+    "GET /v1/products/{sku}.json",
+    "GET /v1/stores",
+    "GET /v1/categories",
+    "GET /beta/products/openBox"
+  ],
+  "tags": [
+    "retail catalog",
+    "product prices",
+    "store locations",
+    "ecommerce"
+  ]
+}

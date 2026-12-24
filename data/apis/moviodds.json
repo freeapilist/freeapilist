@@ -1,0 +1,31 @@
+{
+  "slug": "moviodds",
+  "name": "MoviOdds",
+  "provider": "MoviOdds",
+  "category": "sports",
+  "description": "Fetch bet365 pre-match and live main-line odds, match catalogs, fixtures and finished scores across 24 sports.",
+  "summary": "bet365 odds, fixtures and match results",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "Permanent Free plan (no credit card) includes 5,000 REST requests per month across all account keys (UTC reset), up to 30 requests per minute per key, main lines only (match result, handicap and total, plus double chance and BTTS in soccer) and 24-hour history. Section 9 confirms every REST endpoint is included on Free, except Bet Builder, virtual sports, closing lines and WebSocket, which require paid plans. Over-limit calls return HTTP 429 with Retry-After. Independent service not affiliated with bet365; 18+ only; not a bookmaker. Terms grant a personal, non-exclusive, non-transferable right and state data may be used in your own apps, tools and sites, while reselling raw API access requires written approval.",
+  "docs": "https://moviodds.com/doc",
+  "source": "https://moviodds.com/pricing/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /odds",
+    "GET /results",
+    "GET /catalog",
+    "GET /health"
+  ],
+  "tags": [
+    "bet365",
+    "sports odds",
+    "fixtures",
+    "match results",
+    "live scores"
+  ]
+}

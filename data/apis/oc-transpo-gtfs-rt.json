@@ -1,0 +1,27 @@
+{
+  "slug": "oc-transpo-gtfs-rt",
+  "name": "OC Transpo GTFS-RT API",
+  "provider": "OC Transpo",
+  "category": "transport",
+  "description": "Fetch real-time vehicle positions and trip updates in JSON or protobuf for Ottawa's OC Transpo transit network.",
+  "summary": "Ottawa real-time bus and train GTFS feeds",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free key; no numeric quota published",
+  "terms": "Requires a free developer portal subscription key sent via the Ocp-Apim-Subscription-Key header (portal notes subscriptions are available to authorized users; no paid plans or card requirements are listed). Base URL is https://nextrip-public-api.azure-api.net/octranspo/. No numeric rate limit is published; developers are expected to cache static GTFS schedules daily and avoid degrading service. Covered by OC Transpo / City of Ottawa royalty-free Open Data terms permitting non-commercial and commercial use.",
+  "docs": "https://nextrip-public-api.developer.azure-api.net/",
+  "source": "https://nextrip-public-api.developer.azure-api.net/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /octranspo/gtfs-rt-vp/beta/v1/VehiclePositions",
+    "GET /octranspo/gtfs-rt-tp/beta/v1/TripUpdates"
+  ],
+  "tags": [
+    "ottawa",
+    "canada",
+    "gtfs-rt",
+    "real-time",
+    "public transport"
+  ]
+}

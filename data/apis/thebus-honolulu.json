@@ -1,0 +1,31 @@
+{
+  "slug": "thebus-honolulu",
+  "name": "TheBus HEA Web Services API",
+  "provider": "Oahu Transit Services",
+  "category": "transport",
+  "description": "Fetch real-time bus arrivals and GTFS-linked route shape data for Honolulu's public transit network.",
+  "summary": "Honolulu bus arrivals and route data",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 250000,
+    "period": "day"
+  },
+  "terms": "Requires a free registered AppID passed as the key query parameter (no payment card; higher daily limits on request). Default cap is 250,000 requests per day; inactive AppIDs are deleted after 6 months. Grants a limited, revocable license to use, reproduce, and redistribute the data with prominent attribution: 'Route and arrival data provided by permission of Oahu Transit Services, Inc' (commercial terms are not explicitly specified).",
+  "docs": "https://hea.thebus.org/api_info.asp",
+  "source": "https://hea.thebus.org/api/documentation/Web%20Services%20API.pdf",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /arrivalsJSON/",
+    "GET /routeJSON/",
+    "GET /arrivals/",
+    "GET /route/"
+  ],
+  "tags": [
+    "honolulu",
+    "hawaii",
+    "bus",
+    "real-time",
+    "public transport"
+  ]
+}

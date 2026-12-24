@@ -1,0 +1,35 @@
+{
+  "slug": "nhs-website-content",
+  "name": "NHS Website Content API",
+  "provider": "NHS England",
+  "category": "health",
+  "description": "Syndicate official NHS Health A to Z conditions, symptoms, treatments, medicines, mental health, and Live Well content as Schema.org JSON.",
+  "summary": "Official NHS health, conditions and medicines JSON",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1200,
+    "period": "minute"
+  },
+  "terms": "Free public sector API open to anyone for commercial and non-commercial use under the Open Government Licence v3.0. Production access (1,200 requests/minute; Integration 120/minute) requires an API key header, NHS Digital Onboarding Service approval, and accepting the Online Connection Agreement; open Sandbox allows 60 requests/minute without a key. Mandatory NHS attribution and 7-day maximum cache refresh apply; third-party assets and NHS trademarks are excluded from OGL.",
+  "docs": "https://digital.nhs.uk/developer/api-catalogue/nhs-website-content/v2",
+  "source": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /nhs-website-content/health-a-to-z",
+    "GET /nhs-website-content/health-a-to-z/conditions",
+    "GET /nhs-website-content/conditions",
+    "GET /nhs-website-content/symptoms",
+    "GET /nhs-website-content/tests-and-treatments",
+    "GET /nhs-website-content/medicines",
+    "GET /nhs-website-content/mental-health",
+    "GET /nhs-website-content/live-well",
+    "GET /nhs-website-content/manifest/pages"
+  ],
+  "tags": [
+    "nhs",
+    "health a-z",
+    "medical conditions",
+    "medicines"
+  ]
+}

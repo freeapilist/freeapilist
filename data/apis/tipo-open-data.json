@@ -1,0 +1,32 @@
+{
+  "slug": "tipo-open-data",
+  "name": "TIPO Patent and Trademark Open Data API",
+  "provider": "Taiwan Intellectual Property Office",
+  "category": "open-data",
+  "description": "Query Taiwanese patent and trademark open data records, status changes, priorities, annuities, and filings in JSON or XML.",
+  "summary": "Taiwan patent & trademark open data (XML/JSON).",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free API token; up to 5,000 rows/req",
+  "terms": "Published free of charge under Taiwan's Open Government Data License v1.0, allowing personal and commercial value-added reuse worldwide with attribution. Request a free verification code (tk) by emailing TIPO's application form to the address on its open data page, with no fee or card; unauthenticated requests return 25 sample rows, and up to 5,000 rows can be fetched per call.",
+  "docs": "https://cloud.tipo.gov.tw/S220/opdata",
+  "source": "https://www.tipo.gov.tw/tw/tipo1/36-17871.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /S220/opdataapi/api/PatentRights",
+    "GET /S220/opdataapi/api/PatentPub",
+    "GET /S220/opdataapi/api/PatentAppl",
+    "GET /S220/opdataapi/api/PatentPriority",
+    "GET /S220/opdataapi/api/PatentAnnuity",
+    "GET /S220/opdataapi/api/TmarkRights",
+    "GET /S220/opdataapi/api/TmarkAppl"
+  ],
+  "tags": [
+    "taiwan",
+    "patents",
+    "trademarks",
+    "intellectual property",
+    "open government data"
+  ]
+}

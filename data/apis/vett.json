@@ -1,0 +1,29 @@
+{
+  "slug": "vett",
+  "name": "Vett",
+  "provider": "Wimberly Solutions",
+  "category": "government",
+  "description": "Screen entity names against official government sanctions, export control, and regulatory watchlists across multiple jurisdictions.",
+  "summary": "Multi-jurisdiction government sanctions screening",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The public RapidAPI BASIC plan provides 100 requests per month as a hard limit ($0 overage) at up to 10 requests per minute; excess calls stop until reset. Although the provider page states no credit card, RapidAPI freemium listings require a RapidAPI account and may require a payment card on file under RapidAPI billing rules. Legitimate business due diligence is permitted, but raw data resale, FCRA consumer-report uses, debt collection, insurance underwriting, and sole-basis adverse actions are prohibited.",
+  "docs": "https://wimberly.solutions/api/",
+  "source": "https://rapidapi.com/Gorp405/api/global-sanctions-export-control-screener/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /screen/all",
+    "GET /lists/global/status"
+  ],
+  "tags": [
+    "sanctions",
+    "watchlists",
+    "ofac",
+    "compliance",
+    "kyb"
+  ]
+}

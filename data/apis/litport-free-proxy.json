@@ -1,0 +1,27 @@
+{
+  "slug": "litport-free-proxy",
+  "name": "Litport Free Proxy",
+  "provider": "Litport",
+  "category": "development",
+  "description": "Fetch filtered lists and snapshots of public HTTP and SOCKS proxy observations with latency, uptime, country and anonymity metadata.",
+  "summary": "Filtered public proxy observations in JSON or CSV",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access, 60s response cache",
+  "terms": "Free keyless public access with no account or card required. No explicit numeric request cap is published; responses carry a 60-second Cache-Control window with ETag support and data may trail the latest check by up to 3 minutes. Listed third-party proxies are unverified and intended only for non-sensitive testing; never send credentials or private data through them.",
+  "docs": "https://litport.net/docs/free-proxy-api",
+  "source": "https://litport.net/free-proxy",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/free-proxy",
+    "GET /api/free-proxy/snapshot"
+  ],
+  "tags": [
+    "proxy list",
+    "network testing",
+    "http",
+    "socks5",
+    "uptime"
+  ]
+}

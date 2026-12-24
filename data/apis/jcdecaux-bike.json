@@ -1,0 +1,31 @@
+{
+  "slug": "jcdecaux-bike",
+  "name": "JCDecaux Bike",
+  "provider": "JCDecaux",
+  "category": "transport",
+  "description": "Retrieve bike-share city contracts and real-time station bike and dock availability across JCDecaux networks.",
+  "summary": "Live bike-share station availability across cities.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free API key; no stated request cap",
+  "terms": "Free developer registration provides a personal apiKey query parameter required by docs for dynamic endpoints (refresh every minute; live vls/v3 calls also answered without a key during review). No numeric rate limit is published. Distributed under the Etalab Open Licence (compatible with ODC-BY and CC-BY 2.0): commercial reuse and redistribution are allowed with mandatory attribution.",
+  "docs": "https://developer.jcdecaux.com/",
+  "source": "https://developer.jcdecaux.com/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /vls/v1/contracts",
+    "GET /vls/v1/stations",
+    "GET /vls/v1/stations/{station_number}",
+    "GET /vls/v3/contracts",
+    "GET /vls/v3/stations",
+    "GET /vls/v3/stations/{station_number}"
+  ],
+  "tags": [
+    "bike sharing",
+    "cycling",
+    "open data",
+    "stations",
+    "mobility"
+  ]
+}

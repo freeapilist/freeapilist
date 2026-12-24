@@ -1,0 +1,30 @@
+{
+  "slug": "nist-nvd",
+  "name": "National Vulnerability Database",
+  "provider": "NIST",
+  "category": "security",
+  "description": "Query official CVE vulnerability records, change history, CPE product dictionaries, and data sources from NIST.",
+  "summary": "Search official NIST CVE and CPE vulnerability data",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "5 req / 30s (50 / 30s with free key)",
+  "terms": "Free public U.S. government API with no credit card required. Unauthenticated requests allow 5 calls per rolling 30-second window, or 50 calls per 30 seconds with a free API key sent in the apiKey request header. Public domain data; commercial use is allowed with the NVD attribution notice and without implying NIST endorsement.",
+  "docs": "https://nvd.nist.gov/developers/vulnerabilities",
+  "source": "https://nvd.nist.gov/developers/terms-of-use",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /rest/json/cves/2.0",
+    "GET /rest/json/cvehistory/2.0",
+    "GET /rest/json/cpes/2.0",
+    "GET /rest/json/cpematch/2.0",
+    "GET /rest/json/source/2.0"
+  ],
+  "tags": [
+    "cve",
+    "vulnerabilities",
+    "cpe",
+    "nist",
+    "security advisories"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "tle-api",
+  "name": "TLE API",
+  "provider": "Ivan Stanojevic",
+  "category": "science",
+  "description": "Search and retrieve daily-updated NORAD two-line element sets and propagate satellite orbital positions.",
+  "summary": "NORAD satellite TLE sets & orbit propagation",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access, no key required",
+  "terms": "Free keyless public HTTPS API with CORS enabled and no registration required. Satellite orbital elements are updated daily from CelesTrak and cached with a 10-minute Cache-Control header. No fixed numeric rate limit or commercial hosting terms are published; backend source code is GPL-3.0.",
+  "docs": "https://tle.ivanstanojevic.me/",
+  "source": "https://github.com/ivanstan/tle-api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/tle",
+    "GET /api/tle/{id}",
+    "GET /api/tle/{id}/propagate",
+    "GET /api/tle/popular",
+    "GET /api/tle/stats"
+  ],
+  "tags": [
+    "satellites",
+    "orbital mechanics",
+    "tle",
+    "space",
+    "astronomy"
+  ]
+}

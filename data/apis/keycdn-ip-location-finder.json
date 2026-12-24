@@ -1,0 +1,27 @@
+{
+  "slug": "keycdn-ip-location-finder",
+  "name": "IP Location Finder",
+  "provider": "KeyCDN",
+  "category": "geolocation",
+  "description": "Resolve an IPv4 address, IPv6 address or hostname to approximate geolocation, ASN and ISP metadata.",
+  "summary": "IP and hostname geolocation with User-Agent credit",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3,
+    "period": "second"
+  },
+  "terms": "Free public access allows up to 3 requests per second without registration or an API key. Every request must send a User-Agent header in keycdn-tools URL format pointing to your project website and include a visible backlink to KeyCDN's IP Location Finder, or requests receive HTTP 403. Uses MaxMind GeoLite data; confirm commercial rights before production use.",
+  "docs": "https://tools.keycdn.com/geo",
+  "source": "https://tools.keycdn.com/geo",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /geo.json"
+  ],
+  "tags": [
+    "ip geolocation",
+    "hostname lookup",
+    "asn",
+    "maxmind"
+  ]
+}

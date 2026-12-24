@@ -1,0 +1,30 @@
+{
+  "slug": "lurkapi",
+  "name": "LurkAPI",
+  "provider": "LurkAPI",
+  "category": "social",
+  "description": "Fetch structured JSON for public social posts, subreddits, videos, transcripts, and ad libraries across 16 platforms.",
+  "summary": "Public social data JSON API with daily credits.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Top-up to 20 credits / day",
+  "terms": "Free accounts start with 100 credits and require no payment card; once per UTC day, balances below 20 are topped back up to 20 credits. Most endpoints cost 1 credit (1–31 credits across 92 endpoints; credit-balance checks are free). Exhausted balances return HTTP 402 at no charge, optional prepaid packs never expire, and standard rate limits are 50 requests per 10 seconds. Terms allow building products on top of LurkAPI (key reselling is prohibited) and note free credits may change.",
+  "docs": "https://lurkapi.com/docs",
+  "source": "https://lurkapi.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/reddit/subreddit",
+    "GET /v1/youtube/video",
+    "GET /v1/youtube/video/transcript",
+    "GET /v1/facebook/adLibrary/search/ads",
+    "GET /v1/account/credit-balance"
+  ],
+  "tags": [
+    "social data",
+    "reddit",
+    "youtube",
+    "ad library",
+    "mcp"
+  ]
+}

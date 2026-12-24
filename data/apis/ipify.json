@@ -1,0 +1,25 @@
+{
+  "slug": "ipify",
+  "name": "ipify",
+  "provider": "ipify",
+  "category": "development",
+  "description": "Return the caller’s public IPv4 or IPv6 address in plain text, JSON, or JSONP format.",
+  "summary": "Free public IPv4 and IPv6 address lookup API",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No stated rate limit",
+  "terms": "Free public utility with no API key, signup, visitor logging, or stated request limit for personal and commercial apps. Supports IPv4 (api.ipify.org), IPv6 (api6.ipify.org), and universal IPv4/IPv6 (api64.ipify.org) hosts in plain text, JSON, or JSONP. The separate IP Geolocation API at geo.ipify.org requires a paid plan after starter credits.",
+  "docs": "https://www.ipify.org/",
+  "source": "https://github.com/rdegges/ipify-api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "public ip",
+    "ipv4",
+    "ipv6",
+    "network diagnostics"
+  ]
+}

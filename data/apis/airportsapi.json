@@ -1,0 +1,24 @@
+{
+  "slug": "airportsapi",
+  "name": "airportsapi",
+  "provider": "airport-web.appspot.com",
+  "category": "transport",
+  "description": "Retrieve airport names, official website URLs, and last-update timestamps by ICAO code, covering mostly German airports.",
+  "summary": "Look up German airport names and URLs by ICAO",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Live keyless public JSON endpoint with no published rate limits, pricing page, license, or terms of use. Coverage is mostly German airports, and observed last_update timestamps date from 2017 to 2020. Discovery metadata lists optional Google OAuth/key parameters that are not enforced on GET lookups.",
+  "docs": "https://airport-web.appspot.com/api/docs/",
+  "source": "https://airport-web.appspot.com/api/docs/swagger.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /_ah/api/airportsapi/v1/airports/{icao_code}"
+  ],
+  "tags": [
+    "airports",
+    "aviation",
+    "icao",
+    "germany"
+  ]
+}

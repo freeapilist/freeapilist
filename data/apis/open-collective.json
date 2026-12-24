@@ -1,0 +1,28 @@
+{
+  "slug": "open-collective",
+  "name": "Open Collective",
+  "provider": "Open Collective",
+  "category": "social",
+  "description": "Query public collectives, community profiles, contributors, and transparent funding activity via Open Collective’s GraphQL v2 API.",
+  "summary": "Public GraphQL v2 API for collectives & funding",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "Public GraphQL v2 queries require no API key or account and allow up to 10 requests per minute. Authenticating with a free Personal-Token header or OAuth raises the limit to 100 requests per minute and unlocks account actions. Terms of Service explicitly permit commercial applications built on the official API or OAuth flow.",
+  "docs": "https://developers.opencollective.com/welcome",
+  "source": "https://developers.opencollective.com/access",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /graphql/v2"
+  ],
+  "tags": [
+    "graphql",
+    "crowdfunding",
+    "open source",
+    "communities",
+    "transparency"
+  ]
+}

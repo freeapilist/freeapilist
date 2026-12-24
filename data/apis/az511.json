@@ -1,0 +1,26 @@
+{
+  "slug": "az511",
+  "name": "AZ511",
+  "provider": "Arizona Department of Transportation",
+  "category": "transport",
+  "description": "Fetch live Arizona work zone events and roadway restrictions as standardized WZDx v4.1 GeoJSON data.",
+  "summary": "Arizona DOT work zones as live WZDx GeoJSON",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Keyless WZDx feed; no published quota",
+  "terms": "The WZDx v4.1 GeoJSON feed at /api/wzdx is publicly accessible without a key, account, or published quota. Separate /api/v2/get/* REST endpoints (cameras, events, alerts, message boards, weather stations, rest areas) require a registered AZ511 account and API key throttled to 10 calls every 60 seconds; no explicit commercial license statement is published.",
+  "docs": "https://www.az511.com/developers/doc",
+  "source": "https://www.az511.com/about/disclaimer",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/wzdx"
+  ],
+  "tags": [
+    "arizona",
+    "traffic",
+    "work zones",
+    "wzdx",
+    "geojson"
+  ]
+}

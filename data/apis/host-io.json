@@ -1,0 +1,32 @@
+{
+  "slug": "host-io",
+  "name": "Host.io",
+  "provider": "Host.io",
+  "category": "development",
+  "description": "Look up DNS records, homepage metadata, IPinfo hosting details, and related domains for a domain name.",
+  "summary": "Look up DNS, web metadata, and related domains.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The permanent free plan includes 1,000 requests per month with up to 5 results per page, no credit card, and no hidden charges or auto-upgrades. Terms of Service restrict free-tier use strictly to personal, non-commercial use; commercial use requires a paid plan, and email harvesting or data resale are prohibited.",
+  "docs": "https://host.io/docs",
+  "source": "https://host.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/web/{domain}",
+    "GET /api/dns/{domain}",
+    "GET /api/related/{domain}",
+    "GET /api/full/{domain}",
+    "GET /api/domains/{field}/{value}"
+  ],
+  "tags": [
+    "domains",
+    "dns",
+    "hosting",
+    "metadata",
+    "ipinfo"
+  ]
+}

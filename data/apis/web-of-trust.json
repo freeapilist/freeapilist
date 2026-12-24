@@ -1,0 +1,27 @@
+{
+  "slug": "web-of-trust",
+  "name": "Web of Trust",
+  "provider": "WOT Services",
+  "category": "security",
+  "description": "Check domain and IP address safety scores, confidence levels and threat categories.",
+  "summary": "Domain safety scores and threat categories.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Direct plans on mywot.com start at $39/month with a 14-day trial, while myWOT’s verified RapidAPI Basic plan includes 100 requests per month (up to 10 targets per call) with a hard limit and $0 overages. RapidAPI requires card verification on freemium listings. Licensed API use is limited to internal business purposes.",
+  "docs": "https://rapidapi.com/mywot-mywot-default/api/wot-web-risk-and-safe-browsing",
+  "source": "https://rapidapi.com/mywot-mywot-default/api/wot-web-risk-and-safe-browsing/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /targets"
+  ],
+  "tags": [
+    "domain reputation",
+    "phishing",
+    "safe browsing",
+    "url safety"
+  ]
+}

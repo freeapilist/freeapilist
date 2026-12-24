@@ -1,0 +1,34 @@
+{
+  "slug": "apimetro",
+  "name": "Apimetro",
+  "provider": "Hernán Galileo Cabrera Garibaldi",
+  "category": "transport",
+  "description": "Query lines, stations, ridership analytics, territorial polygons, and GeoJSON geometries across 10 Mexico City and Metro Area public transit systems.",
+  "summary": "Query Mexico City transit lines and GeoJSON maps",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "No API key, credit card, or published numeric rate limit. Licensed under Business Source License 1.1 (converts to Apache 2.0 on 2029-04-12): free for non-commercial use (personal, academic, education, journalism, public sector/government). Offering Apimetro or derivatives as a commercial hosted, embedded, or managed service requires a separate commercial license. Metro ridership data cites STC Metro / datos.cdmx.gob.mx (CC BY 4.0); Metrobús, Mexibús, and Mexicable use unofficial OSMAN MAPS data.",
+  "docs": "https://www.apimetro.dev/docs",
+  "source": "https://github.com/galigaribaldi/Apimetro/blob/main/LICENSE",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /movilidad/{sistema}/linea",
+    "GET /movilidad/{sistema}/estacion",
+    "GET /movilidad/{sistema}/descripcion-linea",
+    "GET /movilidad/{sistema}/descripcion-estacion",
+    "GET /movilidad/mapas/geojsonLinea",
+    "GET /movilidad/mapas/geojsonEstacion",
+    "GET /movilidad/mapas/geojsonPoligono",
+    "GET /movilidad/analitico/afluencia-estacion",
+    "GET /movilidad/analitico/afluencia-linea",
+    "GET /movilidad/analitico/agebs"
+  ],
+  "tags": [
+    "transit",
+    "mexico-city",
+    "cdmx",
+    "geojson",
+    "gtfs"
+  ]
+}

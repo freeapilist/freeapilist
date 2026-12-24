@@ -1,0 +1,34 @@
+{
+  "slug": "chargealong",
+  "name": "ChargeAlong",
+  "provider": "ChargeAlong",
+  "category": "transport",
+  "description": "Search public EV charging sites, nearby connectors, vehicle charging speeds, and EV trip plans across five countries.",
+  "summary": "EV chargers and trip planning without a key",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "No fixed quota (edge flood limits)",
+  "terms": "Free, anonymous, read-only access with no key, signup, or fixed quota; generous edge limits prevent flooding and responses are cached for one hour. Preserve each record's source and licence attribution (Open Charge Map, Transport for NSW, Queensland Government, GeoNames, and G-NAF under CC BY 4.0; OpenStreetMap under ODbL).",
+  "docs": "https://chargealong.io/docs/",
+  "source": "https://chargealong.io/en/copyright/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/countries",
+    "GET /v1/overview",
+    "GET /v1/search",
+    "GET /v1/nearby",
+    "GET /v1/sites/{publicID}",
+    "GET /v1/trips/plan",
+    "GET /v1/vehicles",
+    "GET /v1/vehicles/{slug}",
+    "GET /v1/countries/{country}/networks",
+    "GET /v1/countries/{country}/routes"
+  ],
+  "tags": [
+    "ev charging",
+    "charging stations",
+    "electric vehicles",
+    "trip planning"
+  ]
+}

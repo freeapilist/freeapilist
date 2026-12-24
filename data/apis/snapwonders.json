@@ -1,0 +1,32 @@
+{
+  "slug": "snapwonders",
+  "name": "snapWONDERS",
+  "provider": "Golden Software Engineers",
+  "category": "art-design",
+  "description": "Run forensic photo and video checks, convert media formats, and apply encrypted steganography.",
+  "summary": "Analyse, convert, and protect photos and videos",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "120 sessions/hour; free account key",
+  "terms": "Free verified accounts can generate API keys with no credit card required. Free-tier keys enforce a 120 upload-sessions/hour limit, 1-day result expiry, 95 MB direct uploads (TUS for larger), 200 MB convert jobs, and 10 GB analyse jobs. Use is limited to your own or your organization's content; analysing third-party user uploads, white-labeling, and commercial use of device fingerprint data are restricted, and shared results must keep snapWONDERS attribution and watermarks.",
+  "docs": "https://snapwonders.com/developers",
+  "source": "https://snapwonders.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/status",
+    "POST /api/analyse/session",
+    "POST /api/upload",
+    "POST /api/analyse/job",
+    "GET /api/analyse/job/{uid}",
+    "GET /api/analyse/result/{jobUid}",
+    "POST /api/convert/session",
+    "POST /api/convert/job"
+  ],
+  "tags": [
+    "image forensics",
+    "media conversion",
+    "metadata analysis",
+    "steganography"
+  ]
+}

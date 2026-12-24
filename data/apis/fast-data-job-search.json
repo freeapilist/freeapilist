@@ -1,0 +1,28 @@
+{
+  "slug": "fast-data-job-search",
+  "name": "Fast Data Job Search",
+  "provider": "Fast Data",
+  "category": "jobs",
+  "description": "Search de-duplicated job openings across Bundesagentur für Arbeit, Arbeitnow, Remote OK, Himalayas, and company ATS career boards in one JSON feed.",
+  "summary": "Search German, remote, and ATS jobs via Apify.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "$5 of shared Apify credit per month",
+  "terms": "Apify's Free plan provides $5 per month in renewable platform usage credit with no credit card required; pay-as-you-go overages are disabled on Free and services pause at the $5 limit ($0.20/CU, up to 5 concurrent runs). Although the Actor README still quotes a legacy $2.50 per 1,000 jobs fee, Apify's live billing switched this Actor to pay-per-usage ($0 developer fee) on 2026-12-05. No standalone commercial license is published; check Apify and upstream job board terms.",
+  "docs": "https://apify.com/fast_data_asap/job-search-api/api",
+  "source": "https://apify.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v2/acts/fast_data_asap~job-search-api/run-sync-get-dataset-items",
+    "POST /v2/acts/fast_data_asap~job-search-api/runs",
+    "POST /v2/acts/fast_data_asap~job-search-api/run-sync"
+  ],
+  "tags": [
+    "germany jobs",
+    "remote jobs",
+    "arbeitnow",
+    "greenhouse",
+    "lever"
+  ]
+}
