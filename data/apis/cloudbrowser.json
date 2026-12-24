@@ -1,0 +1,31 @@
+{
+  "slug": "cloudbrowser",
+  "name": "Cloudbrowser",
+  "provider": "Cloudbrowser",
+  "category": "development",
+  "description": "Create, pause, resume, fork, and manage persistent cloud Chrome browsers with CDP and Live View access over REST.",
+  "summary": "Persistent cloud Chrome browsers over REST",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "1 browser-hour/month (10 min/day)",
+  "terms": "Free plan includes 1 browser-hour per UTC calendar month and 1 concurrently running browser with no payment card required. Daily runtime caps are 20 minutes on the first UTC day after email verification and 10 minutes per UTC day thereafter; browsers auto-pause at the limit with no overage charges. Scoped API tokens are included on every plan.",
+  "docs": "https://cloudbrowser.tv/docs/api",
+  "source": "https://cloudbrowser.tv/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/browsers",
+    "POST /api/v1/browsers",
+    "GET /api/v1/browsers/{browserId}",
+    "POST /api/v1/browsers/{browserId}/pause",
+    "POST /api/v1/browsers/{browserId}/resume",
+    "POST /api/v1/browsers/{browserId}/fork",
+    "GET /api/v1/usage"
+  ],
+  "tags": [
+    "cloud browser",
+    "browser automation",
+    "cdp",
+    "chrome"
+  ]
+}

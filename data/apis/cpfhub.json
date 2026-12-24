@@ -1,0 +1,32 @@
+{
+  "slug": "cpfhub",
+  "name": "CPFHub",
+  "provider": "CPFHub.io",
+  "category": "data-validation",
+  "description": "Validate Brazilian CPF and CNPJ tax identifiers, check live Receita Federal registration status, and run KYC verification flows.",
+  "summary": "Brazilian CPF/CNPJ validation & KYC (50 cr/mo)",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "50 credits / month",
+  "terms": "Free plan includes 50 credits per month renewing on the 1st (UTC) with no credit card required; requests stop with HTTP 403 when exhausted and incur no overage charges. Simple CPF and CNPJ lookups cost 1 credit, live Receita Federal checks cost 1.5, KYC sessions cost 5, and errors, not-found responses, or GET /quota cost 0. Default burst limits are 30/min (simple) and 5/min (real-time). Commercial SaaS integration is permitted for legitimate LGPD verification and fraud-prevention uses; marketing, prospecting, and database resale are prohibited.",
+  "docs": "https://www.cpfhub.io/en/documentation/introduction",
+  "source": "https://www.cpfhub.io/en/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /cpf/{cpf}",
+    "POST /cpf/realtime",
+    "POST /cpf/bulk",
+    "GET /cnpj/{cnpj}",
+    "POST /cnpj/bulk",
+    "POST /kyc/links",
+    "GET /quota"
+  ],
+  "tags": [
+    "brazil",
+    "cpf",
+    "cnpj",
+    "kyc",
+    "validation"
+  ]
+}

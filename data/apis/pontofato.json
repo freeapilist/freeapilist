@@ -1,0 +1,28 @@
+{
+  "slug": "pontofato",
+  "name": "PontoFato",
+  "provider": "WRP Consultoria e Informática",
+  "category": "geolocation",
+  "description": "Look up Brazilian postal codes, street addresses, census summaries and registered businesses.",
+  "summary": "Brazilian CEP, address and business data",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open public summaries; 5 detailed / day",
+  "terms": "Postal-code summaries, suggestions, basic street and company records (detalhe=cadastro), and the /enderecos/ JSON/ODbL 1.0 dataset are open without an account or API key. Detailed point lookups and neighborhood radius queries include 5 free calls per day on a free account, returning HTTP 402 beyond quota unless paying opt-in via prepaid credit or x402 (no auto-billed card overages). Public /enderecos/ data is ODbL 1.0 (commercial use permitted with attribution and share-alike); company and personal records follow LGPD.",
+  "docs": "https://pontofato.com/developers",
+  "source": "https://pontofato.com/api/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/cep/{cep}",
+    "GET /api/sugerir",
+    "GET /api/empresas"
+  ],
+  "tags": [
+    "brazil",
+    "cep",
+    "addresses",
+    "census",
+    "companies"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "replynodes-markdown",
+  "name": "ReplyNodes Markdown API",
+  "provider": "ReplyNodes",
+  "category": "development",
+  "description": "Convert an authorized public web page into clean Markdown without an account or API key.",
+  "summary": "Convert public web pages to Markdown without a key",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Keyless access on md.replynodes.com allows 100 requests per UTC day per client IP (both cache hits and misses count) with no signup or credit card; excess calls return HTTP 429. An optional free workspace key adds 500 one-time credits without a card. Retrieved data remains subject to each source site's terms.",
+  "docs": "https://replynodes.com/markdown-api/",
+  "source": "https://replynodes.com/pricing/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /{target}",
+    "HEAD /{target}"
+  ],
+  "tags": [
+    "markdown",
+    "web extraction",
+    "ai agents",
+    "content conversion"
+  ]
+}

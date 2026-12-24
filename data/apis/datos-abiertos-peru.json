@@ -1,0 +1,28 @@
+{
+  "slug": "datos-abiertos-peru",
+  "name": "Datos Abiertos Perú",
+  "provider": "Government of Peru",
+  "category": "government",
+  "description": "List and inspect Peruvian public-sector datasets, publishing institutions, and downloadable resource metadata without an API key.",
+  "summary": "Peru national open data catalog metadata",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open catalog metadata",
+  "terms": "No API key is required for the DKAN/CKAN v3 catalog metadata endpoints (package_list, package_show, current_package_list_with_resources, and group_list), and no fixed request quota is published. Note that the portal's DKAN datastore search route does not currently return valid JSON. Check each dataset's license_title (commonly ODC-By) before reuse.",
+  "docs": "https://www.datosabiertos.gob.pe/",
+  "source": "https://www.datosabiertos.gob.pe/api/3/action/current_package_list_with_resources?limit=1",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/3/action/package_list",
+    "GET /api/3/action/package_show",
+    "GET /api/3/action/current_package_list_with_resources",
+    "GET /api/3/action/group_list"
+  ],
+  "tags": [
+    "Peru",
+    "open data",
+    "DKAN",
+    "CKAN"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "mailtester-ninja",
+  "name": "MailTester Ninja",
+  "provider": "MailTester Ninja",
+  "category": "email",
+  "description": "Verify whether an email address is deliverable in real time without storing submitted addresses.",
+  "summary": "Real-time email deliverability verification",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "terms": "Pass the literal free value in the key query parameter for 10 checks per day per IP with no signup or credit card. An optional renewable 7-day free token (via a web human check, no account or card) raises the allowance to 50 checks per day. Free calls are paced at one request every 30 seconds and return HTTP 429 over the cap; the Finder endpoint requires a paid plan, and reselling or harvesting lists is prohibited.",
+  "docs": "https://mailtester.ninja/api/",
+  "source": "https://mailtester.ninja/free-email-verification-api/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /ninja"
+  ],
+  "tags": [
+    "email verification",
+    "deliverability",
+    "mx",
+    "smtp"
+  ]
+}

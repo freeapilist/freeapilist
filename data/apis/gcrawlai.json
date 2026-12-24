@@ -1,0 +1,31 @@
+{
+  "slug": "gcrawlai",
+  "name": "GcrawlAI",
+  "provider": "Gramosoft",
+  "category": "development",
+  "description": "Convert authorized public web pages into clean Markdown, structured HTML, discovered links, or screenshots.",
+  "summary": "Convert authorized pages to Markdown or JSON.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 request credits / month",
+  "terms": "The free plan includes 50 monthly request credits and up to 2 concurrent requests with no credit card required, authenticating via the X-API-Key header. Credit usage scales by enabled formats, crawled pages, or batches of 10 links; failed requests are not billed, and hitting the monthly limit returns HTTP 429. Terms prohibit crawling in violation of target sites' terms, robots.txt, or privacy laws, and explicitly license commercial data redistribution during paid subscriptions.",
+  "docs": "https://gcrawlai.com/docs/",
+  "source": "https://gcrawlai.com/pricing/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /gc/api/v1/scrape",
+    "POST /gc/api/v1/crawl",
+    "POST /gc/api/v1/links",
+    "POST /gc/api/v1/screenshot",
+    "POST /gc/api/v1/search",
+    "GET /gc/api/v1/my-plan"
+  ],
+  "tags": [
+    "web scraping",
+    "markdown",
+    "crawling",
+    "screenshots",
+    "rag"
+  ]
+}

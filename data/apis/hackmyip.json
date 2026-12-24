@@ -1,0 +1,37 @@
+{
+  "slug": "hackmyip",
+  "name": "HackMyIP",
+  "provider": "HackMyIP",
+  "category": "geolocation",
+  "description": "Look up caller or target IP addresses for geolocation, ASN, ISP, VPN and datacenter classification, plus bulk IP, DNS and WHOIS queries.",
+  "summary": "Keyless IP geolocation, ASN, VPN and DNS lookups.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "No API key, signup or paid plan is required. Per-IP rate limits are 60 requests per minute on /api/lookup and /api/v1/* routes, 100 per minute on /api/ip, and 20 per minute on /api/bulk (up to 50 IPs per request), with HTTP 429 and Retry-After on excess traffic. Free for commercial use with a backlink to hackmyip.com; lookups of other IPs use DB-IP Lite (CC BY 4.0) requiring attribution to DB-IP. Third-party RIPEstat ASN-by-number/org lookups prohibit commercial reuse without RIPE NCC permission.",
+  "docs": "https://hackmyip.com/api-docs",
+  "source": "https://hackmyip.com/api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/ip",
+    "GET /api/lookup",
+    "GET /api/v1/ip",
+    "GET /api/v1/ip/{ip}",
+    "GET /api/score",
+    "POST /api/bulk",
+    "GET /api/dns",
+    "GET /api/whois",
+    "GET /api/rdns"
+  ],
+  "tags": [
+    "ip geolocation",
+    "geoip",
+    "asn",
+    "vpn detection",
+    "dns",
+    "whois"
+  ]
+}

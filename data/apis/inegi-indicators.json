@@ -1,0 +1,26 @@
+{
+  "slug": "inegi-indicators",
+  "name": "INEGI Indicator Bank API",
+  "provider": "INEGI",
+  "category": "government",
+  "description": "Query official Mexican national, state, and municipal statistical indicators and metadata from INEGI in JSON or XML.",
+  "summary": "Mexican national, state and municipal statistics",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free token for indicator queries",
+  "terms": "Free access with an email-registered developer token and no published fixed request quota. INEGI's Terms of Free Use permit indefinite copying, adaptation, and commercial reuse provided INEGI is credited as the source, metadata is preserved, and derived changes are clearly disclosed.",
+  "docs": "https://www.inegi.org.mx/servicios/api-indicadores/",
+  "source": "https://www.inegi.org.mx/inegi/terminos.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /app/api/indicadores/desarrolladores/jsonxml/INDICATOR/{indicator}/{lang}/{area}/{recent}/{source}/{version}/{token}",
+    "GET /app/api/indicadores/desarrolladores/jsonxml/CL_INDICATOR/{indicator}/{lang}/{source}/{version}/{token}"
+  ],
+  "tags": [
+    "Mexico",
+    "INEGI",
+    "official statistics",
+    "indicators"
+  ]
+}

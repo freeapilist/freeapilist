@@ -1,0 +1,27 @@
+{
+  "slug": "ip2whois",
+  "name": "IP2WHOIS Domain WHOIS API",
+  "provider": "IP2Location",
+  "category": "development",
+  "description": "Look up public domain WHOIS registration records, registrar metadata, domain age, and nameservers across 1,800+ TLDs.",
+  "summary": "Domain WHOIS lookup API with 500 free calls/month",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "A free IP2Location.io account (no credit card required) includes 500 Domain WHOIS API queries per month, plus 50 Hosted Domain and 50,000 IP Geolocation queries, with no overage charges. Attribution is required on the free plan. Internal business use and application integration are permitted; reselling raw responses, rebuilding a standalone database, exposing API keys client-side, or caching responses past 30 days is prohibited.",
+  "docs": "https://www.ip2whois.com/developers-api",
+  "source": "https://www.ip2location.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v2"
+  ],
+  "tags": [
+    "whois",
+    "domain lookup",
+    "dns",
+    "registrar"
+  ]
+}

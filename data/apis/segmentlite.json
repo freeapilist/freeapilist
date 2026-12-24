@@ -1,0 +1,31 @@
+{
+  "slug": "segmentlite",
+  "name": "SegmentLite",
+  "provider": "HooddShop",
+  "category": "development",
+  "description": "Ingest Segment-style track and identify events and fan them out asynchronously to registered webhook destinations.",
+  "summary": "Event routing and webhook fan-out REST API",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 events / month",
+  "terms": "The Developer Free sandbox tier includes 1,000 ingested events per month and up to 3 webhook destinations with no credit card required; paid upgrades use Stripe checkout. Use https://www.hooddshop.com as the API host (the segmentlite.hooddshop.com label in the page inspector does not resolve). Commercial-use terms are not separately specified.",
+  "docs": "https://www.hooddshop.com/docs",
+  "source": "https://www.hooddshop.com/segmentlite",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/track",
+    "POST /v1/identify",
+    "GET /v1/destinations",
+    "POST /v1/destinations",
+    "DELETE /v1/destinations/{dest_id}",
+    "GET /v1/stats",
+    "GET /v1/health"
+  ],
+  "tags": [
+    "event routing",
+    "webhooks",
+    "analytics ingestion",
+    "telemetry"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "prague-open-data",
+  "name": "Prague Open Data",
+  "provider": "City of Prague",
+  "category": "government",
+  "description": "Search Prague municipal open datasets, inspect metadata, and retrieve DCAT-AP-CZ download links without an API key.",
+  "summary": "Search Prague municipal datasets via MCP and DCAT",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public catalog & MCP",
+  "terms": "Public read-only access with no token or OAuth via the Streamable HTTP MCP endpoint at api.lkod.cz/mcp/praha (search_datasets, get_dataset_metadata, list_distributions) and the DCAT-AP-CZ JSON-LD catalog. Individual dataset distributions carry publisher-specific open licenses such as CC BY 4.0; verify each dataset's license before reuse.",
+  "docs": "https://lkod.cz/catalog/praha/mcp-server",
+  "source": "https://lkod.cz/catalog/praha",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /mcp/praha",
+    "GET /lod/03bdf7d6-a255-4e22-83f9-4b17b6822602/catalog",
+    "GET /lod/03bdf7d6-a255-4e22-83f9-4b17b6822602/catalog/{dataset_id}"
+  ],
+  "tags": [
+    "prague",
+    "czechia",
+    "open data",
+    "dcat",
+    "mcp"
+  ]
+}

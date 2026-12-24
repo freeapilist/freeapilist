@@ -1,0 +1,31 @@
+{
+  "slug": "mytempmail",
+  "name": "MyTempMail",
+  "provider": "MyTempMail",
+  "category": "email",
+  "description": "Create disposable receive-only email inboxes and poll incoming messages for signup and QA testing.",
+  "summary": "Disposable inboxes for signup and QA testing",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "3 inboxes/day; 1,800 polls/hr per IP",
+  "terms": "Free public API with no API key or signup required. Limits are 3 new addresses per IP and per fingerprint per 24 hours, up to 1 hour mailbox lifetime with 1 free refresh, 10 stored messages per inbox, 900 polls per token (1,800 per IP) per hour, and 240 message reads per token (600 per IP) per hour. Turnstile verification may be required on address creation, and returned mailbox tokens grant access to that inbox.",
+  "docs": "https://mytempmail.cc/developers/",
+  "source": "https://mytempmail.cc/developers/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/settings",
+    "POST /api/address",
+    "GET /api/address/{token}",
+    "POST /api/address/refresh",
+    "GET /api/mails/{token}",
+    "GET /api/mail/{token}/{id}",
+    "DELETE /api/mail/{token}/{id}"
+  ],
+  "tags": [
+    "disposable email",
+    "temporary email",
+    "qa",
+    "email testing"
+  ]
+}

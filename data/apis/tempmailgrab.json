@@ -1,0 +1,30 @@
+{
+  "slug": "tempmailgrab",
+  "name": "TempMailGrab",
+  "provider": "TempMailGrab",
+  "category": "email",
+  "description": "Create private disposable inboxes and read messages with auto-extracted OTP codes and verification links.",
+  "summary": "Disposable test inboxes with OTP extraction",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1 concurrent inbox, 24h TTL",
+  "terms": "A free developer account (email or GitHub, no credit card) issues an API key with one concurrent private inbox and a 24-hour TTL. Premium ($9/month) adds unlimited concurrent inboxes, up to 72-hour TTL and full webhook/dashboard features; published docs and pricing cite differing rate-limit figures (100 requests per 10 seconds vs. 100 per second), and responses include rate-limit headers.",
+  "docs": "https://tempmailgrab.com/api-docs",
+  "source": "https://tempmailgrab.com/premium",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/v1/inbox",
+    "GET /api/v1/inbox/{id}/messages",
+    "GET /api/v1/inbox/{id}/messages/{mid}",
+    "DELETE /api/v1/inbox/{id}",
+    "DELETE /api/v1/inbox/{id}/messages",
+    "POST /api/v1/inbox/{id}/test-message"
+  ],
+  "tags": [
+    "disposable email",
+    "email testing",
+    "otp",
+    "qa"
+  ]
+}

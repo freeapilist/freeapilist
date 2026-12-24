@@ -1,0 +1,27 @@
+{
+  "slug": "ip2location-io",
+  "name": "IP2Location.io",
+  "provider": "IP2Location",
+  "category": "geolocation",
+  "description": "Look up country, region, city, coordinates, time zone, ASN and basic proxy status for an IPv4 or IPv6 address.",
+  "summary": "IP geolocation, ASN and basic proxy lookup",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Keyless IP geolocation allows 1,000 requests per day per client IP, resetting at 00:00 UTC. A free account API key raises the allowance to 50,000 IP geolocation queries per month (plus 500 Domain WHOIS and 50 Hosted Domain queries) with no card and a hard stop at the limit. Visible attribution to IP2Location.io is required on free tiers; cached responses expire after 30 days and database reconstruction or standalone resale is prohibited.",
+  "docs": "https://www.ip2location.io/ip2location-documentation",
+  "source": "https://www.ip2location.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "ip geolocation",
+    "geoip",
+    "asn",
+    "proxy detection"
+  ]
+}

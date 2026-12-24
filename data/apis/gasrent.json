@@ -1,0 +1,26 @@
+{
+  "slug": "gasrent",
+  "name": "Gasrent Prices",
+  "provider": "Gasrent",
+  "category": "cryptocurrency",
+  "description": "Read live TRON energy and bandwidth rental floor prices across volumes and durations in JSON.",
+  "summary": "Live TRON energy and bandwidth rental floor prices",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Keyless public price feed (30s cache)",
+  "terms": "GET /api/v1/prices and GET /api/v1/health require no API key, account, or TRX deposit; responses are CORS-enabled and cached publicly for 30 seconds while floor prices refresh every 15 seconds. Harmful scraping or overloading may be blocked under the Terms of Service. Placing rental orders, custom quotes, and balance operations require a cabinet API key (150 requests per UTC minute, 5,000 per UTC hour) and a prepaid TRX balance outside this free price feed.",
+  "docs": "https://gasrent.click/api.html",
+  "source": "https://gasrent.click/api.md",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/prices",
+    "GET /api/v1/health"
+  ],
+  "tags": [
+    "TRON",
+    "TRX",
+    "energy prices",
+    "bandwidth"
+  ]
+}
