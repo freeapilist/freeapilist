@@ -55,9 +55,15 @@ test("words such as free and API keep every result, and a typed name comes first
   await expect(cards(page)).toHaveCount(12)
   await expect(page.getByRole("heading", { name: "No matches" })).toBeHidden()
 
+  const sort = page.getByRole("combobox", { name: "Sort APIs" })
+  await expect(sort.locator("option:checked")).toHaveText("Recently reviewed")
   await search.fill("open meteo api")
   await expect(cards(page).first()).toHaveAttribute("data-api", "open-meteo")
-  await page.getByRole("combobox", { name: "Sort APIs" }).selectOption("az")
+  await expect(sort.locator("option:checked")).toHaveText("Best match")
+  await search.fill("free weather api without a key")
+  await expect(cards(page).first()).toHaveAttribute("data-auth", /none|header/)
+  await expect(page.locator('#results article:visible[data-auth="key"]')).toHaveCount(0)
+  await sort.selectOption("az")
   const ascending = await cards(page).getByRole("heading").allTextContents()
   expect(ascending).toEqual([...ascending].sort(new Intl.Collator("en").compare))
 
@@ -187,4 +193,61 @@ test("four selected APIs survive reload and a fifth cannot displace one", async 
   await search.fill("ProWebLook GeoIP")
   await fifth.check()
   await expect(page.locator('[data-count="compare"]')).toHaveText("1")
+})
+
+test("open filter menus on a phone are not covered by the sort box", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 780 })
+  await page.goto("/")
+  await page.getByText("More filters").click()
+  const done = page.locator("#done-filters")
+  await expect(done).toBeVisible()
+  const covered = await done.evaluate((button) => {
+    const box = button.getBoundingClientRect()
+    return [0.05, 0.25, 0.5, 0.75, 0.95].filter((part) => {
+      const top = document.elementFromPoint(box.x + box.width * part, box.y + box.height / 2)
+      return !button.contains(top)
+    })
+  })
+  expect(covered).toEqual([])
+})
+
+test("choosing an API to compare on the Saved page keeps the place and the focus", async ({
+  page,
+}) => {
+  const slugs = ["open-meteo", "github-rest", "frankfurter", "weatherapi", "rest-countries"]
+  await page.setViewportSize({ width: 390, height: 780 })
+  await page.goto("/saved/")
+  await page.evaluate((saved) => {
+    for (const key of Object.keys(localStorage)) localStorage.removeItem(key)
+    for (const slug of saved) document.querySelector<HTMLElement>(`[data-save="${slug}"]`)!.click()
+  }, slugs)
+  await expect(cards(page)).toHaveCount(slugs.length)
+  const box = cards(page).last().getByRole("checkbox")
+  await box.scrollIntoViewIfNeeded()
+  const before = await page.evaluate(() => window.scrollY)
+  expect(before).toBeGreaterThan(200)
+  await box.focus()
+  await page.keyboard.press("Space")
+  await expect(box).toBeChecked()
+  await expect(box).toBeFocused()
+  expect(Math.abs((await page.evaluate(() => window.scrollY)) - before)).toBeLessThan(5)
+})
+
+test("the columns on the Compare page follow the order of selection for the Tab key too", async ({
+  page,
+}) => {
+  await page.goto("/")
+  const selected = ["weatherapi", "github-rest", "open-meteo"]
+  for (const slug of selected) {
+    await page.getByRole("searchbox").fill(slug)
+    await card(page, slug).getByRole("checkbox").check()
+  }
+  await page.goto("/compare/")
+  const columns = page.locator("[data-column]:visible")
+  await expect(columns).toHaveCount(3)
+  const order = () =>
+    columns.evaluateAll((list) => list.map((el) => (el as HTMLElement).dataset.column))
+  expect(await order()).toEqual(selected)
+  await page.getByRole("button", { name: "Remove GitHub REST API" }).click()
+  expect(await order()).toEqual(["weatherapi", "open-meteo"])
 })

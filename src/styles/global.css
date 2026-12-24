@@ -526,6 +526,8 @@ main > * {
 .hero {
   text-align: center;
   position: relative;
+  /* The open filter menus hang over the tools below. */
+  z-index: 1;
   isolation: isolate;
   padding: 44px 0 32px;
 }
