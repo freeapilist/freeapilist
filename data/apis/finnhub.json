@@ -1,0 +1,40 @@
+{
+  "slug": "finnhub",
+  "name": "Finnhub Stock API",
+  "provider": "Finnhub",
+  "category": "finance",
+  "description": "Retrieve real-time US stock quotes, symbol lookups, company profiles, SEC filings, financial metrics, earnings calendars, and market news.",
+  "summary": "Real-time US stock quotes, fundamentals, and news",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Permanent $0/month Free plan allows 60 API calls per minute with a global ceiling of 30 calls per second; exceeding limits returns HTTP 429 with no overage billing. Covers 29 free endpoints including US quotes, company profile v2, SEC filings, 1 year of company news, and 50 WebSocket symbols. Strictly limited to personal, non-professional use; business use and redistribution are prohibited without written approval.",
+  "docs": "https://finnhub.io/docs/api",
+  "source": "https://finnhub.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/quote",
+    "GET /api/v1/search",
+    "GET /api/v1/stock/symbol",
+    "GET /api/v1/stock/profile2",
+    "GET /api/v1/stock/metric",
+    "GET /api/v1/stock/financials-reported",
+    "GET /api/v1/stock/filings",
+    "GET /api/v1/company-news",
+    "GET /api/v1/news",
+    "GET /api/v1/calendar/earnings",
+    "GET /api/v1/calendar/ipo",
+    "GET /api/v1/stock/recommendation",
+    "GET /api/v1/stock/market-status"
+  ],
+  "tags": [
+    "stocks",
+    "quotes",
+    "fundamentals",
+    "SEC filings",
+    "financial news"
+  ]
+}

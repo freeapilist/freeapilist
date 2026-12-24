@@ -1,0 +1,26 @@
+{
+  "slug": "suumer",
+  "name": "Suumer",
+  "provider": "Suumer",
+  "category": "events",
+  "description": "Search verified local US events by town, ZIP code, coordinates, date range, and category.",
+  "summary": "Find verified local US events by town and date",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free open feed; no key required",
+  "terms": "Free public JSON feed with no API key or sign-in required and open CORS. No fixed request quota is published. Data is licensed under CC BY 4.0 per Suumer's data terms; credit Suumer and link to suumer.com or each event's Suumer URL when displaying listings.",
+  "docs": "https://github.com/suumer-app/suumer-events",
+  "source": "https://github.com/suumer-app/suumer-us-events",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/events"
+  ],
+  "tags": [
+    "local events",
+    "united states",
+    "trivia",
+    "live music",
+    "community events"
+  ]
+}

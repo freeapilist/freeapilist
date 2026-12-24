@@ -1,0 +1,33 @@
+{
+  "slug": "battle-net",
+  "name": "Battle.net API",
+  "provider": "Blizzard Entertainment",
+  "category": "games",
+  "description": "Fetch official World of Warcraft, Hearthstone, Diablo III, and StarCraft II game data and community profiles.",
+  "summary": "Blizzard game data for WoW, Hearthstone, D3 & SC2",
+  "auth": "oauth",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 36000,
+    "period": "hour"
+  },
+  "terms": "Free OAuth 2.0 developer access (no credit card; requires a Battle.net account with two-factor authentication) allows 36,000 requests per hour and 100 requests per second per client across up to 50 clients, with throttling or HTTP 429 on excess calls. Blizzard prohibits paid apps or premium features using API data, forbids monetization or data resale, requires source attribution without implying endorsement, and mandates a 30-day maximum cache TTL.",
+  "docs": "https://community.developer.battle.net/documentation/guides/getting-started",
+  "source": "https://www.blizzard.com/en-us/legal/a2989b50-5f16-43b1-abec-2ae17cc09dd6/blizzard-developer-api-terms-of-use",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /data/wow/token/index",
+    "GET /data/wow/achievement/index",
+    "GET /data/wow/achievement/{achievementId}",
+    "GET /hearthstone/cards",
+    "GET /d3/data/act"
+  ],
+  "tags": [
+    "blizzard",
+    "battle.net",
+    "world of warcraft",
+    "hearthstone",
+    "diablo",
+    "starcraft"
+  ]
+}

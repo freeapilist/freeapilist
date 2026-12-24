@@ -1,0 +1,31 @@
+{
+  "slug": "helsinki-region-infoshare",
+  "name": "Helsinki Region Infoshare",
+  "provider": "Cities of Helsinki, Espoo, Vantaa and Kauniainen",
+  "category": "government",
+  "description": "Search open municipal datasets, publishing organizations, and tabular DataStore resources across Helsinki, Espoo, Vantaa, and Kauniainen.",
+  "summary": "Helsinki region CKAN open data catalog API",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public CKAN API",
+  "terms": "Free keyless CKAN v3 Action and DataStore API with no published request quota. Metadata and datasets are generally licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), allowing commercial and non-commercial reuse with publisher attribution unless an individual dataset specifies otherwise.",
+  "docs": "https://hri.fi/en_gb/support/how-to-use-data/data-search-instructions/",
+  "source": "https://hri.fi/en_gb/terms-and-conditions/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /data/api/3/action/package_search",
+    "GET /data/api/3/action/package_list",
+    "GET /data/api/3/action/package_show",
+    "GET /data/api/3/action/organization_list",
+    "GET /data/api/3/action/datastore_search",
+    "GET /data/api/3/action/status_show"
+  ],
+  "tags": [
+    "finland",
+    "helsinki",
+    "ckan",
+    "open data",
+    "municipal"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "ip-api-io",
+  "name": "IP-API.io",
+  "provider": "IP-API.io",
+  "category": "geolocation",
+  "description": "Look up IPv4 and IPv6 geolocation, ASN, ISP, VPN, proxy, and threat intelligence data.",
+  "summary": "IP geolocation, ASN, VPN and threat lookup.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Free plan includes 1,000 IP requests and 100 email validation requests per month with automatic monthly renewal and no credit card required. All response fields are included on the free tier, and exceeded limits return HTTP 429. Commercial usage terms for the free plan should be confirmed because the /terms page returned 404 during review.",
+  "docs": "https://ip-api.io/api-docs.html",
+  "source": "https://ip-api.io/ip-geolocation-api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/ip",
+    "GET /api/v1/ip/{ip}",
+    "GET /api/v1/risk-score/{ip}",
+    "GET /api/v1/email/{email}"
+  ],
+  "tags": [
+    "IP geolocation",
+    "ASN",
+    "VPN detection",
+    "proxy detection",
+    "threat intelligence"
+  ]
+}

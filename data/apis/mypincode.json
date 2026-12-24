@@ -1,0 +1,28 @@
+{
+  "slug": "mypincode",
+  "name": "MyPincode",
+  "provider": "My Pincode",
+  "category": "geolocation",
+  "description": "Look up Indian postal PIN codes, post offices and nearest PIN codes from GPS coordinates.",
+  "summary": "Indian PIN code and GPS lookup",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Free public REST API requiring no API key, rate-limited to 60 requests per minute per IP address (HTTP 429 with Retry-After and X-RateLimit-Remaining headers). Provided as is for developers, researchers and applications without warranty; scraping that bypasses rate limits may result in IP blocking. Data sourced from India Post.",
+  "docs": "https://mypincode.live/api-documentation",
+  "source": "https://mypincode.live/pages/api-terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/pincode/{pincode}",
+    "GET /api/v1/detect"
+  ],
+  "tags": [
+    "india",
+    "pin code",
+    "post offices",
+    "reverse geocoding"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "andmed-eesti-ee",
+  "name": "Andmed.eesti.ee",
+  "provider": "Government of Estonia",
+  "category": "government",
+  "description": "Search Estonia's national open data gateway for published datasets, metadata records, categories and classifiers.",
+  "summary": "Estonian open data gateway catalog and metadata API",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Keyless catalog read access",
+  "terms": "Public read routes for published datasets and core classifiers work without an API key or fee. Organization management and protected routes require registering on the portal to create an API key (valid 1 year, up to 64 keys) and exchanging it via POST /api/auth/key-login. Follow each dataset's publisher license and comply with GDPR when personal data is present.",
+  "docs": "https://andmed.eesti.ee/api/dataset-docs/",
+  "source": "https://andmed.eesti.ee/api/dataset-docs/json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v3/datasets/search",
+    "GET /api/v3/datasets/{dataset_identifier}",
+    "GET /api/v2/core/categories",
+    "GET /api/v2/core/keywords",
+    "GET /api/v2/core/ems-categories",
+    "GET /api/v2/core/classifiers/{classifier}"
+  ],
+  "tags": [
+    "Estonia",
+    "open data",
+    "catalog",
+    "OpenAPI",
+    "DCAT-AP"
+  ]
+}

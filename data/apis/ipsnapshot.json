@@ -1,0 +1,28 @@
+{
+  "slug": "ipsnapshot",
+  "name": "IPSnapshot",
+  "provider": "IPNOVA",
+  "category": "geolocation",
+  "description": "Retrieve geolocation, ASN, ISP and VPN, Tor or datacenter flags for any IPv4 or IPv6 address.",
+  "summary": "IP geolocation, ASN and VPN/Tor detection",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Keyless access allows 100 requests per day and 30 per minute per IP with open CORS for personal use and evaluation, with HTTP 429 cutoff and no billing. A free no-card IPNOVA account raises access to 5,000 monthly lookups shared across IPNOVA APIs. Paid plans add commercial licensing with a hard cap; geolocation and ASN data use DB-IP Lite under CC BY 4.0 and reselling the free API is prohibited.",
+  "docs": "https://ipsnapshot.com/ip-lookup-api",
+  "source": "https://ipsnapshot.com/ip-lookup-api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/ip/{ip}",
+    "GET /api/ip/self"
+  ],
+  "tags": [
+    "ip geolocation",
+    "vpn detection",
+    "asn",
+    "tor"
+  ]
+}
