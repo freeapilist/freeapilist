@@ -1,0 +1,32 @@
+{
+  "slug": "shodan",
+  "name": "Shodan",
+  "provider": "Shodan",
+  "category": "security",
+  "description": "Look up indexed internet-facing host banners, open ports, match counts, and DNS resolutions with a Shodan API key.",
+  "summary": "Host banner, open-port, count, and DNS lookups",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "terms": "Every free Shodan account includes a no-card free API plan rate-limited to 1 request per second for host IP lookups, search counts, DNS resolution, utility endpoints, and unfiltered page-1 searches. Filtered searches, paging beyond page 1, domain DNS lookups, on-demand scans, and streaming require a paid Membership or API subscription; commercial use requires a paid API plan.",
+  "docs": "https://developer.shodan.io/api",
+  "source": "https://account.shodan.io/billing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /shodan/host/{ip}",
+    "GET /shodan/host/count",
+    "GET /dns/resolve",
+    "GET /dns/reverse",
+    "GET /api-info"
+  ],
+  "tags": [
+    "host intelligence",
+    "open ports",
+    "dns lookup",
+    "attack surface",
+    "shodan"
+  ]
+}

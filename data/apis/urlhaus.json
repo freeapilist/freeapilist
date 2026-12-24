@@ -1,0 +1,30 @@
+{
+  "slug": "urlhaus",
+  "name": "URLhaus",
+  "provider": "abuse.ch",
+  "category": "security",
+  "description": "Check whether a URL, domain, IP address, or file hash has been reported for malware distribution and inspect its blocklist status.",
+  "summary": "Malicious URL, host, and hash reputation lookups",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free for non-commercial use",
+  "terms": "Requires a free abuse.ch account and Auth-Key sent in the Auth-Key HTTP header; no credit card is required. Free Community API access covers not-for-profit and non-commercial use under abuse.ch fair-use principles (numeric limits are unpublished, and excessive volume may be temporarily throttled for up to 72 hours). Commercial or for-profit use requires a paid Spamhaus subscription, and AI training requires written consent.",
+  "docs": "https://urlhaus-api.abuse.ch/",
+  "source": "https://abuse.ch/terms-of-use/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/url/",
+    "POST /v1/host/",
+    "POST /v1/urlid/",
+    "POST /v1/payload/",
+    "GET /v1/urls/recent/"
+  ],
+  "tags": [
+    "url reputation",
+    "malware urls",
+    "blocklists",
+    "threat intelligence",
+    "host lookup"
+  ]
+}

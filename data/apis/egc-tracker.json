@@ -1,0 +1,32 @@
+{
+  "slug": "egc-tracker",
+  "name": "EGC Tracker",
+  "provider": "Trakyo",
+  "category": "social",
+  "description": "Analyze public X post performance, winning formats and company benchmarks across tracked tech markets.",
+  "summary": "Benchmark tech company X posts and winning hooks.",
+  "auth": "header",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free read-only access under fair-use limits",
+  "terms": "Free read-only JSON access with no API key or payment card required; an optional Bearer key is available. Send a descriptive User-Agent header because default agents like Python urllib are blocked. Docs describe no fixed cap while Terms of Use enforce fair-use daily limits and prohibit bulk mirroring, reselling, competing lists, or spamming, harassing or profiling listed individuals.",
+  "docs": "https://egctracker.com/docs",
+  "source": "https://egctracker.com/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/stats",
+    "GET /api/v1/markets",
+    "GET /api/v1/companies",
+    "GET /api/v1/compare",
+    "GET /api/v1/hooks",
+    "GET /api/v1/now",
+    "POST /api/v1/score"
+  ],
+  "tags": [
+    "social analytics",
+    "x",
+    "twitter",
+    "marketing",
+    "benchmarks"
+  ]
+}

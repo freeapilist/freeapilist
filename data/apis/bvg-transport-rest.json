@@ -1,0 +1,33 @@
+{
+  "slug": "bvg-transport-rest",
+  "name": "BVG transport.rest",
+  "provider": "transport.rest",
+  "category": "transport",
+  "description": "Search Berlin and Brandenburg BVG stops, live departures, arrivals, and transit journeys over a keyless JSON API.",
+  "summary": "Berlin BVG live departures and journeys",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "terms": "No API key, registration, or payment required on the public v6 instance. Documented rate limit is 100 requests per minute (burst up to 200 requests per minute); CORS and caching headers (ETag, Cache-Control) are enabled. Wrapper software (derhuerst/bvg-rest) is ISC-licensed, while upstream BVG data commercial terms are not explicitly stated.",
+  "docs": "https://v6.bvg.transport.rest/api.html",
+  "source": "https://v6.bvg.transport.rest/api.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /locations",
+    "GET /stops",
+    "GET /stops/{id}",
+    "GET /stops/{id}/departures",
+    "GET /stops/{id}/arrivals",
+    "GET /journeys"
+  ],
+  "tags": [
+    "berlin",
+    "germany",
+    "bvg",
+    "real-time",
+    "public transport"
+  ]
+}

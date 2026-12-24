@@ -1,0 +1,29 @@
+{
+  "slug": "lanyard",
+  "name": "Lanyard",
+  "provider": "Phineas Walton",
+  "category": "social",
+  "description": "Read opt-in Discord presence, Spotify activity, and real-time key-value data for personal websites and apps.",
+  "summary": "Opt-in Discord presence and KV REST API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public reads; 512 KV pairs/user",
+  "terms": "Hosted free at api.lanyard.rest with no API key, billing, or payment card required to read presence data or subscribe via WebSocket. Users explicitly opt in by joining the Lanyard Discord server. Optional KV store updates use a free bot-issued API key and support up to 512 string pairs per user (255-char keys, 30,000-char values). No fixed REST call quota is published; WebSockets are recommended for high-traffic displays.",
+  "docs": "https://github.com/Phineas/lanyard",
+  "source": "https://github.com/Phineas/lanyard",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /",
+    "GET /v1/users/{user_id}",
+    "PUT /v1/users/{user_id}/kv/{key}",
+    "PATCH /v1/users/{user_id}/kv",
+    "DELETE /v1/users/{user_id}/kv/{key}"
+  ],
+  "tags": [
+    "discord",
+    "presence",
+    "realtime",
+    "key-value store"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "threatcluster",
+  "name": "ThreatCluster",
+  "provider": "ThreatCluster",
+  "category": "security",
+  "description": "Query clustered cyber threat incidents, CVEs, IOCs, threat actors, and ransomware victim metadata over REST.",
+  "summary": "Clustered threat intelligence, CVEs, and IOCs",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 credits / day (30 req/min)",
+  "terms": "Free accounts require no credit card and include a non-expiring read-only key via the X-API-Key header with 100 credits per day (resetting at 00:00 UTC) and 30 requests per minute, covering the last 7 days of history with 10-row list caps and 72-hour delayed leak-site listings. Lookups cost 1 credit, feeds/STIX cost 3, searches cost 5, empty results cost 0, and overages return HTTP 429. Keyed responses are licensed for internal use and your own tooling; reselling or serving data to customers requires a Business agreement.",
+  "docs": "https://threatcluster.io/api",
+  "source": "https://threatcluster.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/public/v1/me",
+    "GET /api/public/v1/threats",
+    "GET /api/public/v1/threats/{identifier}",
+    "GET /api/public/v1/threats/{identifier}/iocs",
+    "GET /api/public/v1/vulnerabilities/{cve_id}",
+    "GET /api/public/v1/iocs/lookup",
+    "GET /api/public/v1/search"
+  ],
+  "tags": [
+    "threat intelligence",
+    "cve",
+    "ioc",
+    "ransomware",
+    "security advisories"
+  ]
+}

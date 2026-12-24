@@ -1,0 +1,37 @@
+{
+  "slug": "ai-kit-nhtsa-edge-api",
+  "name": "AI Kit Data (NHTSA Edge API)",
+  "provider": "AI Kit LLC",
+  "category": "transport",
+  "description": "Decode full or partial VINs offline, list vehicle makes and models, query bundled EPA fuel economy records, and check cached NHTSA safety recalls via a keyless edge API.",
+  "summary": "Offline NHTSA vPIC VIN decoding and EPA data",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "No API key, account, or credit card required. Rate-limited to 120 requests/minute per client and edge location (returns HTTP 429 with Retry-After when exceeded, or HTTP 503 if the limiter binding fails). Open-source MIT-licensed Cloudflare Workers service by AI Kit LLC, independent of NHTSA/U.S. DOT; underlying vPIC data is U.S. public domain (17 U.S.C. § 105). Recall lookups are proxied to NHTSA and cached; EPA and EU RDW enrichment is model-level.",
+  "docs": "https://data.ai-kit.net/docs",
+  "source": "https://github.com/AIKitLLC/nhtsa-edge-api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/vin/{vin}",
+    "GET /api/v1/vin/{vin}/unified",
+    "GET /api/v1/vin/{vin}/compare",
+    "GET /api/v1/makes",
+    "GET /api/v1/models",
+    "GET /api/v1/fuel-economy",
+    "GET /api/v1/recalls/{vin}",
+    "GET /vehicles/DecodeVinValues/{vin}",
+    "GET /vehicles/DecodeVin/{vin}",
+    "POST /vehicles/DecodeVINValuesBatch/"
+  ],
+  "tags": [
+    "vehicles",
+    "vin decoder",
+    "nhtsa",
+    "fuel economy",
+    "recalls"
+  ]
+}

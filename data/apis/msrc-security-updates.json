@@ -1,0 +1,29 @@
+{
+  "slug": "msrc-security-updates",
+  "name": "MSRC Security Updates API",
+  "provider": "Microsoft",
+  "category": "security",
+  "description": "Fetch Microsoft Security Response Center monthly security update summaries and full CVRF/CSAF vulnerability advisories without an API key.",
+  "summary": "Keyless Microsoft CVE, CVRF & CSAF security feeds",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public keyless access",
+  "terms": "Public read-only CVRF/CSAF API hosted at api.msrc.microsoft.com/cvrf/v3.0 with no API key or registration required and no published numeric request quota. Supports JSON and XML CVRF documents and OData filtering on update summaries; check Microsoft terms before redistributing advisory feeds.",
+  "docs": "https://msrc.microsoft.com/update-guide/developer",
+  "source": "https://api.msrc.microsoft.com/cvrf/v3.0/swagger/v3/swagger.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /cvrf/v3.0/updates",
+    "GET /cvrf/v3.0/updates/{key}",
+    "GET /cvrf/v3.0/cvrf/{id}",
+    "GET /cvrf/v3.0/csaf/{id}"
+  ],
+  "tags": [
+    "cve",
+    "cvrf",
+    "csaf",
+    "security advisories",
+    "microsoft"
+  ]
+}
