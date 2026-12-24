@@ -1,5 +1,5 @@
 import { AxeBuilder } from "@axe-core/playwright"
-import { expect, test } from "@playwright/test"
+import { expect, test, type Page } from "@playwright/test"
 
 test("interactive listing builder validates input, fits 320px and pre-fills GitHub PR URL", async ({
   page,
@@ -49,6 +49,92 @@ test("interactive listing builder validates input, fits 320px and pre-fills GitH
   expect(parsed.quota).toEqual({ limit: 3000, period: "day" })
   expect(parsed.endpoints).toEqual(["GET /v1/sun", "GET /v1/twilight"])
   await expect(prLink.locator(".lucide-arrow-up-right")).toBeVisible()
+})
+
+const entry = {
+  name: "Tide Lantern",
+  category: "environment",
+  description: "Get tide times and water levels for harbors around the world.",
+  terms: "1,000 requests per day are free.\nCredit the provider with a link.",
+  docs: "https://tidelantern.dev/docs",
+  endpoints: "GET /v1/tides",
+  tags: "tides, harbors",
+}
+const fill = async (page: Page, change: Record<string, string> = {}) => {
+  for (const [name, value] of Object.entries({ ...entry, ...change })) {
+    const field = page.locator(`#builder-form [name="${name}"]`)
+    if (name === "category") await field.selectOption(value)
+    else await field.fill(value)
+  }
+}
+
+test("the reason for a refusal is visible under its field on a phone", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 664 })
+  for (const [name, value] of [
+    ["name", ""],
+    ["category", ""],
+    ["quotaLimit", "1.000"],
+    ["description", "Send api_key=abc to read the tides."],
+    ["terms", "Free API key: 1,000 requests per day."],
+    ["docs", "http://tidelantern.dev/docs"],
+    ["endpoints", "https://api.tidelantern.dev/v1/tides"],
+    ["tags", "tides"],
+  ]) {
+    await page.goto(`/submit/?field=${name}#builder`)
+    await fill(page, { [name]: value })
+    await page.locator("#builder-pr-link").click()
+    const note = page.locator(".field-error")
+    await expect(note, name).toHaveCount(1)
+    await expect(note, name).toBeInViewport({ ratio: 1 })
+    await expect(page.locator(`#builder-form [name="${name}"]`)).toBeFocused()
+  }
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.filter((v) => v.impact === "serious" || v.impact === "critical")).toEqual([])
+
+  await fill(page)
+  await expect(page.locator(".field-error")).toHaveCount(0)
+})
+
+test("the builder works in browsers without URL.parse", async ({ page }) => {
+  await page.addInitScript(() => Reflect.deleteProperty(URL, "parse"))
+  await page.goto("/submit/#builder")
+  await fill(page)
+  const href = await page.locator("#builder-pr-link").getAttribute("href")
+  const listing = JSON.parse(new URL(href!).searchParams.get("value")!)
+  expect(listing.docs).toBe(entry.docs)
+  expect(listing.terms).toBe(entry.terms.replaceAll("\n", " "))
+})
+
+test("the summary names each field and is not read out again after every letter", async ({
+  page,
+}) => {
+  await page.goto("/submit/#builder")
+  await fill(page, { description: "API key: free", terms: "Free API key: 100 requests per day." })
+  await page.locator("#builder-pr-link").click()
+  const summary = page.locator("#builder-errors")
+  await expect(summary.getByRole("listitem")).toHaveText([
+    /^One-sentence description: This looks like/,
+    /^Free access & usage terms: This looks like/,
+  ])
+  await summary.evaluate((box) => {
+    box.dataset.changes = "0"
+    new MutationObserver(() => {
+      box.dataset.changes = String(Number(box.dataset.changes) + 1)
+    }).observe(box, { childList: true, subtree: true, characterData: true })
+  })
+  const terms = page.locator('#builder-form [name="terms"]')
+  await terms.pressSequentially(" More text")
+  await expect(summary).toHaveAttribute("data-changes", "0")
+  await terms.fill(entry.terms)
+  await expect(summary.getByRole("listitem")).toHaveCount(1)
+  await expect(summary).toHaveAttribute("data-changes", "1")
+})
+
+test("a long limit with separators is not cut", async ({ page }) => {
+  await page.goto("/submit/#builder")
+  await fill(page, { quotaLimit: "" })
+  await page.locator('#builder-form [name="quotaLimit"]').pressSequentially("100 000 000 000")
+  await expect(page.locator("#builder-json-preview")).toHaveValue(/"limit": 100000000000,/)
 })
 
 test("a category page opens the builder with its category already chosen", async ({ page }) => {

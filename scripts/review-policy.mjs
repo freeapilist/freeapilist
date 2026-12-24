@@ -51,8 +51,13 @@ export function isEvidenceUrl(value) {
     /\\|%[a-f\d]{2}/i.test(decoded(value))
   )
     return false
-  const url = URL.parse(value)
-  if (!url || url.username || url.password || url.port) return false
+  let url
+  try {
+    url = new URL(value)
+  } catch {
+    return false
+  }
+  if (url.username || url.password || url.port) return false
   const host = url.hostname
   // URL normalizes integer, octal and hexadecimal IPv4 spellings. Require a DNS name.
   return (
