@@ -276,6 +276,10 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
     [...categorySelect.options].map((opt) => opt.value).filter(Boolean),
   )
 
+  // Category pages link here with their category. Resetting the form keeps that choice.
+  const chosen = new URLSearchParams(location.search).get("category")
+  for (const opt of categorySelect.options) opt.defaultSelected = opt.value === chosen
+
   let slugTouched = false
   let showErrors = false
 

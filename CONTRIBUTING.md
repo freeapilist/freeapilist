@@ -6,6 +6,8 @@
 
 Include services with ongoing public access or a recurring free allowance. Exclude time-limited trials, one-time credits and offers that require a paid subscription. Disclose any billing setup, automatic overage charges or usage restrictions. Never include credentials or personal account data.
 
+Pull requests prepared with an AI tool are welcome when they cover one API, name the tool and name the person who is responsible and answers review questions. A maintainer reviews every one. AI agents should follow [AGENTS.md](AGENTS.md).
+
 Search [the catalog](data/apis) by product and provider before adding a file. Keep related endpoints, plans and versions together in one listing. If free access ends, report the change with the provider’s announcement or pricing page.
 
 ## Edit a listing
