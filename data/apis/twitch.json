@@ -5,13 +5,13 @@
   "category": "social",
   "description": "Look up game titles, category identifiers and artwork references on Twitch.",
   "auth": "oauth",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": null,
   "allowance": "Point-based rate limits",
-  "terms": "A registered application can use an app access token for game metadata. Twitch meters calls in points and returns remaining capacity and reset times in response headers. No single per-call quota applies across the API.",
+  "terms": "A registered application can use an app access token for game metadata. Twitch meters calls in points and returns remaining capacity and reset times in response headers. Your app may charge for its own features. You may not sell or share Twitch data or give user data to advertisers. Keep data for at most 24 hours.",
   "docs": "https://dev.twitch.tv/docs/api/reference/games",
   "source": "https://dev.twitch.tv/docs/api/get-started/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /helix/games"
   ],

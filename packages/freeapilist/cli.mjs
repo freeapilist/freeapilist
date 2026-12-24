@@ -16,7 +16,7 @@ import {
 } from "./lib.mjs"
 import { startMcpStdioServer } from "./mcp.mjs"
 
-const HELP_TEXT = `freeapilist v${PACKAGE_VERSION} — Search 1,600+ verified free APIs (${SITE_ORIGIN})
+const HELP_TEXT = `freeapilist v${PACKAGE_VERSION} — Search 1,900+ verified free APIs (${SITE_ORIGIN})
 
 Usage:
   freeapilist search [query] [options]

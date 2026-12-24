@@ -11,10 +11,10 @@
     "limit": 100,
     "period": "month"
   },
-  "terms": "Keyless public GET requests work with rate limits; an optional free Basic account provides 100 monthly credits (1 credit per API request) with no credit card required, resetting each billing cycle without rollover. Basic covers HTTP proxies across 10 countries without auto-rotation, while paid plans unlock HTTPS/SOCKS protocols and 100+ countries. Commercial use, resale, or redistribution requires written permission per the Terms of Service.",
+  "terms": "Works without a key for 4 requests per day and 100 per month. An optional free Basic account also provides 100 monthly credits (1 credit per API request) with no credit card required, resetting each billing cycle without rollover. Basic covers HTTP proxies across 10 countries without auto-rotation, while paid plans unlock HTTPS/SOCKS protocols and 100+ countries. Commercial use, resale, or redistribution requires written permission per the Terms of Service.",
   "docs": "https://proxifly.dev/docs",
   "source": "https://proxifly.dev/pricing",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /proxy",
     "GET /ip"

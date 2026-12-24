@@ -7,13 +7,13 @@
   "auth": "key",
   "commercial": "unknown",
   "quota": {
-    "limit": 60,
-    "period": "minute"
+    "limit": 30000,
+    "period": "month"
   },
-  "terms": "The free plan permits 2,000 provider lookups a day and 30,000 a month per account. Both reset in UTC. Domain classification works without sending a full email address. New company profiles have a separate quota.",
+  "terms": "The free plan permits 2,000 provider lookups a day and 30,000 a month per account, with up to 60 requests per minute. Both reset in UTC. Domain classification works without sending a full email address. New company profiles have a separate quota.",
   "docs": "https://pingutil.com/api",
   "source": "https://pingutil.com/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "POST /v1/lookup"
   ],

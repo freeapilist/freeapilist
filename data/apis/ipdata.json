@@ -10,10 +10,10 @@
     "limit": 1000,
     "period": "day"
   },
-  "terms": "Each calling IP gets 1,000 city-level lookups a day. Country and ASN results remain available without a cap. Commercial projects must credit ipdata.",
+  "terms": "Each calling IP gets 1,000 city-level lookups a day. Country and ASN results remain available without a cap. The page of the free service allows commercial use if you credit ipdata. The general terms of ipdata still say that free accounts are not for commercial products.",
   "docs": "https://ipdata.co/free",
   "source": "https://ipdata.co/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /{ip}"
   ],

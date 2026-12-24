@@ -7,13 +7,13 @@
   "auth": "key",
   "commercial": "unknown",
   "quota": {
-    "limit": 1,
-    "period": "second"
+    "limit": 1000,
+    "period": "month"
   },
-  "terms": "The free plan includes 1,000 credits per month without a payment card. A standard domain classification uses one credit. Extra features can have separate credit costs.",
+  "terms": "The free plan includes 1,000 credits per month without a payment card, at one request per second. A standard domain classification uses one credit. Extra features can have separate credit costs. Without a key, lookups are limited to 5 per hour per IP and return fewer fields.",
   "docs": "https://www.usercheck.com/docs/api/domain-endpoint",
   "source": "https://www.usercheck.com/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /domain/{domain}"
   ],

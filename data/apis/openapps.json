@@ -7,13 +7,13 @@
   "auth": "none",
   "commercial": "unknown",
   "quota": {
-    "limit": 1000,
-    "period": "hour"
+    "limit": 4500,
+    "period": "day"
   },
-  "terms": "Public access allows 1,000 calls per hour per IP and 5,000 calls and rows per rolling day across channels. Anonymous charts cover the US top 200. A free key raises limits to 3,000 calls per hour and 15,000 per day.",
+  "terms": "API calls without a key are limited to 900 per hour and 4,500 per rolling day per IP, with 4,500 rows per day. The documented totals of 1,000 and 5,000 include 10% that is kept for the website. Anonymous charts cover the US top 200. A free key raises the totals to 3,000 calls per hour and 15,000 per day.",
   "docs": "https://theopenapps.com/docs/api",
   "source": "https://theopenapps.com/docs/api",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v1/stores",
     "GET /v1/charts/{store}/{chart}"

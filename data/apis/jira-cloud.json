@@ -1,14 +1,15 @@
 {
   "category": "productivity",
-  "reviewed": "2026-12-11",
-  "auth": "oauth",
-  "commercial": "unknown",
+  "reviewed": "2026-12-24",
+  "auth": "key",
+  "commercial": "allowed",
   "quota": null,
+  "allowance": "Up to 10 users",
   "slug": "jira-cloud",
   "name": "Jira Cloud REST API",
   "provider": "Atlassian",
   "description": "Find Jira projects and read their details by project ID or key.",
-  "terms": "Jira Cloud is free for teams of up to 10 users. Project visibility follows the caller’s permissions. Atlassian may deactivate inactive free sites.",
+  "terms": "Jira Cloud is free for teams of up to 10 users. If a site gets more users, Atlassian starts a free trial of the Standard plan. A site that still has more than 10 users and no payment details when the trial ends loses its subscription. Most read endpoints allow 25 requests per second on free sites. Use an API token for your own scripts and OAuth 2.0 for apps that other people use. Project visibility follows the caller’s permissions. You may charge for your own app, but not resell Jira. Atlassian may deactivate inactive free sites.",
   "docs": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-projects/",
   "source": "https://www.atlassian.com/en/software/jira/pricing",
   "endpoints": [
@@ -20,6 +21,5 @@
     "issues",
     "projects",
     "atlassian"
-  ],
-  "allowance": "Up to 10 users"
+  ]
 }

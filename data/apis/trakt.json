@@ -10,10 +10,10 @@
     "limit": 500,
     "period": "5 minutes"
   },
-  "terms": "Standard API access is free for commercial and personal apps. Public GET requests share a limit of 500 per five minutes per client ID and public IP. Include the required Trakt credit and follow its caching and reuse rules.",
+  "terms": "Standard API access is free for commercial and personal apps. Creating an app needs a verified GitHub account. In a new app, only you and up to 16 invited people can sign in. Opening it to everyone needs Production access, which Trakt has to grant. Public GET requests share a limit of 500 per five minutes per client ID and public IP. Apps without use for 30 days are deleted. Include the required Trakt credit and follow its caching and reuse rules.",
   "docs": "https://developer.trakt.tv/docs/search",
   "source": "https://developer.trakt.tv/docs/api-use-policy",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /search/movie",
     "GET /search/show",

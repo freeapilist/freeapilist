@@ -4,14 +4,14 @@
   "provider": "Microsoft",
   "category": "development",
   "description": "List development projects visible to an authorized Azure DevOps user.",
-  "auth": "oauth",
+  "auth": "key",
   "commercial": "unknown",
   "quota": null,
   "allowance": "First 5 Basic users free",
-  "terms": "Basic includes the first five users in an organization. Project listings are limited to projects the caller can access. Additional seats and optional services have separate prices.",
+  "terms": "A new organization needs an active Azure subscription, and a normal Azure account asks for a payment card at sign-up. The first five Basic users are free. Use above the free limits is billed to that subscription. Use a personal access token for your own scripts, or Microsoft Entra sign-in for apps. Project listings are limited to projects the caller can access.",
   "docs": "https://learn.microsoft.com/en-us/rest/api/azure/devops/core/projects/list?view=azure-devops-rest-7.1",
-  "source": "https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/",
-  "reviewed": "2026-12-11",
+  "source": "https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/create-organization",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /{organization}/_apis/projects"
   ],

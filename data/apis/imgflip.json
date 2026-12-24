@@ -8,10 +8,10 @@
   "commercial": "unknown",
   "quota": null,
   "allowance": "Public template list",
-  "terms": "Reading the popular template list needs no key. Premium tools have separate fees. Check image rights before reusing templates, which can contain user-uploaded material.",
+  "terms": "Reading the popular template list needs no key. Link back to Imgflip when you show images from its servers. No fixed limit is published, but warn Imgflip before you send 100,000 or more requests a day. Premium tools have separate fees. Check image rights before reusing templates, which can contain user-uploaded material.",
   "docs": "https://imgflip.com/api",
   "source": "https://imgflip.com/api",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /get_memes"
   ],

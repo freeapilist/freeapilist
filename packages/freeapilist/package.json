@@ -2,7 +2,7 @@
   "name": "freeapilist",
   "version": "1.0.0",
   "mcpName": "io.github.freeapilist/freeapilist",
-  "description": "Zero-dependency CLI and Model Context Protocol (MCP) server to search, filter, and compare 1,600+ verified free and public APIs from FreeAPIList.",
+  "description": "Zero-dependency CLI and Model Context Protocol (MCP) server to search, filter, and compare 1,900+ verified free and public APIs from FreeAPIList.",
   "license": "MIT",
   "type": "module",
   "bin": {

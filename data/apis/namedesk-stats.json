@@ -5,13 +5,15 @@
   "category": "open-data",
   "description": "Compare monthly counts of top-level domains, registrars and registry operators.",
   "auth": "none",
-  "commercial": "unknown",
-  "quota": null,
-  "allowance": "Free aggregate statistics",
-  "terms": "The statistics routes are free without a key. Credit Namedesk and the sources listed in the response metadata.",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "The statistics routes are free without a key, with a limit per IP. Commercial use is allowed. Credit Namedesk with a link and name the sources listed in the response metadata. Do not resell the numbers as a dataset or use them for a competing service.",
   "docs": "https://namedesk.app/docs/api/stats",
   "source": "https://api.namedesk.app/v1/stats/summary",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v1/stats/summary"
   ],

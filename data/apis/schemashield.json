@@ -11,10 +11,10 @@
     "limit": 50,
     "period": "month"
   },
-  "terms": "Free RapidAPI BASIC plan allows 50 requests per month as a hard limit with $0 overage; requests are capped at 200 entities, 500 lineage edges and 200 query references and never connect to a live database. Requires a free RapidAPI account and X-RapidAPI-Key header; RapidAPI platform terms and Daradigu terms apply.",
+  "terms": "Free RapidAPI BASIC plan allows 50 requests per month as a hard limit with $0 overage; requests are capped at 200 entities, 500 lineage edges and 200 query references and never connect to a live database. Requires a free RapidAPI account and X-RapidAPI-Key header. The terms of RapidAPI and of the provider (daradigu.com) apply.",
   "docs": "https://rapidapi.com/kaiasistentedavid/api/schema-change-risk",
   "source": "https://rapidapi.com/kaiasistentedavid/api/schema-change-risk/pricing",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "POST /risk"
   ],

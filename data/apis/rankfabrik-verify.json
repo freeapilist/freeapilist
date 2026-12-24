@@ -8,11 +8,11 @@
   "auth": "key",
   "commercial": "unknown",
   "quota": null,
-  "allowance": "500 settled addresses per month",
-  "terms": "The free product key renews 500 units each month without a credit card or expiry date. Only settled addresses returned consume a unit; empty or unsettled results cost none. Requests beyond the monthly cap return HTTP 429 with no overage billing.",
+  "allowance": "500 verified addresses / month",
+  "terms": "The free product key renews 500 units each month without a credit card or expiry date. A unit is used for each address that the service checks; addresses that were not checked cost nothing. Requests beyond the monthly cap return HTTP 429 with no overage billing.",
   "docs": "https://rankfabrik.com/produits/verification",
   "source": "https://rankfabrik.com/inscription",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /verifier",
     "GET /verifier-lot"

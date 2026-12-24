@@ -1,5 +1,6 @@
 /api/v1/*
   X-Robots-Tag: noindex, follow
+  Access-Control-Allow-Origin: *
 
 /sponsor/return/*
   Referrer-Policy: no-referrer

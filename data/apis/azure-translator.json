@@ -5,12 +5,12 @@
   "category": "ai",
   "description": "Translate text into several target languages in a single request.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
-  "terms": "The free F0 tier covers two million characters per month across standard translation and custom translation training. Use an Azure subscription key and pass api-version and to in the query.",
+  "terms": "The free F0 tier covers two million characters per month across standard translation and custom translation training. Calls fail when the free amount is used up. Azure sign-up needs a phone number and a credit or debit card. A new free account must move to pay-as-you-go pricing within 30 days, or when its start credit is used up, to keep the free tier. Use an Azure subscription key and pass api-version and to in the query.",
   "docs": "https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/quickstart/rest-api",
   "source": "https://azure.microsoft.com/en-us/pricing/details/translator/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "POST /translate"
   ],

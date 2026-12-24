@@ -5,15 +5,15 @@
   "category": "ai",
   "description": "Extract text from images and scanned PDFs into structured JSON.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": {
-    "limit": 25000,
-    "period": "month"
+    "limit": 500,
+    "period": "day"
   },
-  "terms": "The free key covers 25,000 requests per month, with a separate limit of 500 per day per IP. Files can be up to 1 MB and PDFs up to three pages.",
+  "terms": "The free key allows 500 requests per day per IP address and 25,000 per month with the default engine. Engine 3 has its own 1,000 per month. Files can be up to 1 MB and PDFs up to three pages. Commercial projects may use it, but there is no uptime guarantee.",
   "docs": "https://ocr.space/ocrapi",
   "source": "https://ocr.space/ocrapi",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "POST /parse/image"
   ],

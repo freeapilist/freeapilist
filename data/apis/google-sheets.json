@@ -1,14 +1,15 @@
 {
   "category": "development",
-  "reviewed": "2026-12-11",
-  "auth": "oauth",
+  "reviewed": "2026-12-24",
+  "auth": "key",
   "commercial": "unknown",
   "quota": null,
+  "allowance": "60 reads per minute per user",
   "slug": "google-sheets",
   "name": "Google Sheets API",
   "provider": "Google",
   "description": "Read spreadsheet ranges and update cell values in Google Sheets.",
-  "terms": "Reads and writes are free. Each has its own allowance of 60 per minute per user per project and 300 per minute across the project.",
+  "terms": "Reads and writes are free. An API key is enough to read a sheet that is shared with anyone on the internet. Private sheets and changes need OAuth. Reads and writes each have their own allowance of 60 per minute per user per project and 300 per minute across the project.",
   "docs": "https://developers.google.com/workspace/sheets/api/reference/rest",
   "source": "https://developers.google.com/workspace/sheets/api/limits",
   "endpoints": [
@@ -20,6 +21,5 @@
     "workspace",
     "cells",
     "ranges"
-  ],
-  "allowance": "60 reads per minute per user"
+  ]
 }

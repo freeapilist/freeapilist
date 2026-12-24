@@ -20,6 +20,7 @@
   "tags": [
     "current conditions",
     "weather forecast",
-    "air temperature"
+    "air temperature",
+    "openweathermap"
   ]
 }

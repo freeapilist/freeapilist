@@ -7,10 +7,10 @@
   "auth": "none",
   "commercial": "allowed",
   "quota": null,
-  "terms": "The open endpoint requires attribution and permits commercial currency conversion. Cache daily updates and avoid redistributing the rates. Requests are throttled.",
+  "terms": "The open endpoint requires attribution and permits commercial currency conversion. Rates change once a day, and you may cache them. Redistributing them is not allowed. One request per hour is never rate limited. After too many requests, your IP address is blocked for 20 minutes.",
   "docs": "https://www.exchangerate-api.com/docs/free",
   "source": "https://www.exchangerate-api.com/docs/free",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v6/latest/{base}"
   ],

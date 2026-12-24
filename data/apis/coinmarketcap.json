@@ -1,24 +1,24 @@
 {
   "category": "cryptocurrency",
-  "reviewed": "2026-12-11",
-  "auth": "key",
+  "reviewed": "2026-12-24",
+  "auth": "none",
   "commercial": "allowed",
   "quota": null,
+  "allowance": "15,000 credits / month with a free key",
   "slug": "coinmarketcap",
   "name": "CoinMarketCap",
   "provider": "CoinMarketCap",
   "description": "Read cryptocurrency rankings, current prices and market capitalization.",
-  "terms": "The Basic plan includes 15,000 call credits per month and allows 50 requests per minute. Commercial use is included. A free developer account provides the API key without a card.",
-  "docs": "https://coinmarketcap.com/academy/article/how-to-get-a-coinmarketcap-api-key-and-make-your-first-call",
+  "terms": "Calls without a key need no account and are meant for tests and prototypes. They share a rate limit per IP address, and no number is published. The free Basic plan needs an account and a key, but no card. It includes 15,000 call credits per month and 50 requests per minute. Commercial use needs this plan or a paid one. Calls stop when the credits run out. Commercial products must show a credit with a link to CoinMarketCap.",
+  "docs": "https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api",
   "source": "https://coinmarketcap.com/api/pricing/",
   "endpoints": [
-    "GET /v1/cryptocurrency/listings/latest"
+    "GET /public-api/v3/cryptocurrency/listings/latest"
   ],
   "tags": [
     "market data",
     "rankings",
     "prices",
     "market cap"
-  ],
-  "allowance": "15,000 credits per month"
+  ]
 }

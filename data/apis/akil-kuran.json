@@ -7,13 +7,13 @@
   "auth": "key",
   "commercial": "allowed",
   "quota": {
-    "limit": 60,
-    "period": "minute"
+    "limit": 10000,
+    "period": "day"
   },
   "terms": "Free API key from an Akıl Kuran account. Each key allows 60 requests per minute (20 for search) and 10,000 per day. Commercial use is allowed with visible credit to Akıl Kuran and the translator; translators keep their own rights. Call it from a server, as browser CORS is not enabled.",
   "docs": "https://akilkuran.com/docs/api",
   "source": "https://github.com/alitura1/akilkuran-api",
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /surahs/{id}/verses/{n}",
     "GET /surahs/{id}/verses/{n}/words",
@@ -25,7 +25,8 @@
     "turkish",
     "translations",
     "arabic roots",
-    "mcp"
+    "mcp",
+    "akil kuran"
   ],
   "summary": "Qur'an text, Turkish translations and roots."
 }

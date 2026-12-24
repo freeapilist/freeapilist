@@ -8,10 +8,10 @@
   "commercial": "restricted",
   "quota": null,
   "allowance": "Free development sandbox",
-  "terms": "Use a Plaid client ID and sandbox secret for development with test data. Live financial access requires separate production approval and terms. The overview does not specify a fixed sandbox request allowance.",
+  "terms": "Use a Plaid client ID and Sandbox secret for development with test data. Sandbox use is always free. Rate limits depend on the endpoint. The institution list allows 10 requests per minute. Real bank data needs a paid plan or a Trial plan, which is only for new teams in the US and Canada.",
   "docs": "https://plaid.com/docs/api/institutions/",
   "source": "https://plaid.com/docs/sandbox/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "POST /institutions/get"
   ],

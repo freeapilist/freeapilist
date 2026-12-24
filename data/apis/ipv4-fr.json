@@ -5,16 +5,16 @@
   "category": "development",
   "description": "Inspect DNS records, SSL/TLS certificates, HTTP headers, WHOIS, IP geolocation, DNSBL blacklists, open ports, and CIDR subnets.",
   "summary": "DNS, SSL, WHOIS, IP, and network diagnostic API",
-  "auth": "key",
+  "auth": "none",
   "commercial": "unknown",
   "quota": {
-    "limit": 25,
+    "limit": 20,
     "period": "day"
   },
-  "terms": "Free API keys (registered by email, no credit card) allow 25 requests per day and 1 URL monitor, returning HTTP 429 when exceeded with no automatic overage charges. Anonymous access allows 20 requests per day per IP on /api/v1/my-ip and /api/v1/domain-score/{domain}. Bulk endpoints and AI domain audits require paid plans or x402 payments. Only inspect domains and systems you are authorized to test; commercial license terms are not explicitly stated.",
+  "terms": "Works without a key for 20 requests per day per IP. The docs promise this only for your own IP address and the domain score, but most other endpoints also answer without a key. A free API key (registered by email, no credit card) allows 25 requests per day and 1 URL monitor. Excess calls return HTTP 429 with no automatic overage charges. Bulk endpoints and AI domain audits require paid plans or x402 payments. Only inspect domains and systems you are authorized to test; commercial license terms are not explicitly stated.",
   "docs": "https://ipv4.fr/docs.html",
   "source": "https://ipv4.fr/legal.html",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/v1/my-ip",
     "GET /api/v1/ip/{ip}",

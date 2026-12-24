@@ -1,14 +1,14 @@
 {
   "category": "development",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "auth": "key",
   "commercial": "unknown",
   "quota": null,
   "slug": "jstash",
   "name": "jstash",
   "provider": "jstash",
-  "description": "Store JSON documents in public or private bins with a stable URL.",
-  "terms": "A free account needs no card and includes 100 bins of up to 100 KB each. Monthly caps are 5,000 writes and 50,000 metered reads. Public reads are unmetered.",
+  "description": "Store JSON documents in public bins with a stable URL.",
+  "terms": "A free account needs no card and includes 100 public bins and 5,000 writes a month. Reading public bins is unmetered and needs no key. Private bins need the paid Pro plan. A trial bin needs no account and ends after seven days.",
   "docs": "https://jstash.app/docs/",
   "source": "https://jstash.app/pricing/",
   "endpoints": [
@@ -21,5 +21,5 @@
     "test data",
     "bins"
   ],
-  "allowance": "50,000 metered reads per month"
+  "allowance": "100 public bins of up to 100 KB"
 }

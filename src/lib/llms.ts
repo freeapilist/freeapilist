@@ -21,11 +21,11 @@ export function llmsText(items: API[], repo: string, site?: URL) {
 
 > FreeAPIList is an open-source directory of ${total} APIs that developers can use for free, in ${groups.length} categories. Each listing gives the free limits, sign-in method, commercial use terms, example endpoints, links to the provider's own documentation and the date it was last reviewed.
 
-To find an API, read the JSON catalog instead of the web pages. It holds every listing in one file and needs no key.
+To find an API, read the JSON catalog instead of the web pages. It holds every listing in one file and needs no key. If your tool can only read part of a ${size} MB file, open the category pages below instead. Each one shows all its APIs with their limits.
 
 ### The JSON catalog
 
-\`GET ${catalog}\` returns one JSON array of ${total} objects, about ${size} MB, most recently reviewed first. There are no pages or search parameters, so download it once and filter it yourself. It sends no CORS headers, so fetch it from a script or server and not from browser code on another website.
+\`GET ${catalog}\` returns one JSON array of ${total} objects, about ${size} MB, most recently reviewed first. There are no pages or search parameters, so download it once and filter it yourself. Browser code on any website may load it too.
 
 Each object describes one API:
 

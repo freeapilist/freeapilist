@@ -5,13 +5,13 @@
   "category": "development",
   "description": "Test REST clients against predictable sample resources and status codes.",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": null,
   "allowance": "Anonymous demo with IP limits",
-  "terms": "The public demo includes read-only JSON examples without a key or account. Anonymous requests are limited per IP. Stored projects and some testing features have separate plans.",
+  "terms": "The public demo includes read-only JSON examples without a key or account. Each IP address has a daily limit, and the response headers show it. A free account with a key gets 250 requests per day. Free use is for personal projects, learning, teaching and evaluation. Commercial use needs a paid plan.",
   "docs": "https://reqres.in/docs",
   "source": "https://reqres.in/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/unknown"
   ],

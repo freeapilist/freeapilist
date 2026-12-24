@@ -5,7 +5,7 @@
   "category": "sports",
   "description": "Look up NBA teams and game results through a multisport data service.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": {
     "limit": 5,
     "period": "minute"
@@ -13,7 +13,7 @@
   "terms": "A free account includes team and game data. Five requests per minute apply on the free plan. Detailed statistics and standings can require a higher tier.",
   "docs": "https://nba.balldontlie.io/",
   "source": "https://www.balldontlie.io/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v1/teams",
     "GET /v1/games"

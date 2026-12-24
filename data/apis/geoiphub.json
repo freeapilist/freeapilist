@@ -5,16 +5,16 @@
   "category": "geolocation",
   "description": "Look up IPv4 and IPv6 addresses for geolocation, ASN details, VPN and proxy detection, threat indicators and risk scores.",
   "summary": "IP geolocation, ASN, VPN detection and risk scores.",
-  "auth": "key",
+  "auth": "none",
   "commercial": "unknown",
   "quota": {
-    "limit": 1500,
-    "period": "day"
+    "limit": 30,
+    "period": "minute"
   },
-  "terms": "The Free plan includes 1,500 IP lookups per UTC day forever with every response field included and no credit card required; send your API key in the x-api-key header. Excess calls return HTTP 429 until 00:00 UTC. Anonymous keyless testing allows 30 lookups per minute per IP with a two-hour block if exceeded. Do not resell, repackage or bulk-scrape data.",
+  "terms": "Works without a key for 30 lookups per minute per IP, meant for trying the API and for small scripts. An address that goes over is blocked for two hours. A free key (no credit card, sent in the x-api-key header) allows 1,500 lookups per UTC day with every response field, and the provider asks for it in production. Excess calls return HTTP 429 until 00:00 UTC. Do not resell, repackage or bulk-scrape data.",
   "docs": "https://help.geoiphub.com/docs/api",
   "source": "https://geoiphub.com/pricing",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v1/lookup/{ip}"
   ],

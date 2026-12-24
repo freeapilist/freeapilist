@@ -4,16 +4,16 @@
   "provider": "Netlify",
   "category": "development",
   "description": "Read project configuration and check deployment metadata for Netlify sites.",
-  "auth": "oauth",
-  "commercial": "unknown",
+  "auth": "key",
+  "commercial": "allowed",
   "quota": {
     "limit": 500,
     "period": "minute"
   },
-  "terms": "The permanent Free plan includes 300 monthly usage credits with a hard limit. Most API requests allow 500 calls per minute. Some operations have lower limits. Use OAuth 2 or a personal token for authorized sites.",
+  "terms": "The permanent Free plan includes 300 monthly usage credits with a hard limit, and projects pause when the credits are used up. Most API requests allow 500 calls per minute. Deploys through the API are limited to three per minute and 100 per day. Use a personal access token for your own scripts and OAuth 2 for apps that other people use. Commercial use is allowed, but you may not resell Netlify itself.",
   "docs": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
   "source": "https://www.netlify.com/pricing/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/v1/sites",
     "GET /api/v1/sites/{site_id}"

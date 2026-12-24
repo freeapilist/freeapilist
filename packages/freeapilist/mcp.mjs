@@ -17,7 +17,7 @@ export const MCP_TOOLS = [
   {
     name: "search_free_apis",
     description:
-      "Search and filter 1,600+ reviewed free and public APIs on FreeAPIList by keyword, endpoint, category, keyless access, commercial policy, or rate limit.",
+      "Search and filter 1,900+ reviewed free and public APIs on FreeAPIList by keyword, endpoint, category, keyless access, commercial policy, or rate limit.",
     inputSchema: {
       type: "object",
       properties: {

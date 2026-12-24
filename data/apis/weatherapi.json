@@ -10,10 +10,10 @@
     "limit": 100000,
     "period": "month"
   },
-  "terms": "The free plan includes one day of history and limited alerts and air quality data. All keys on an account share a limit of 10 calls per second.",
+  "terms": "The free plan includes one day of history and limited alerts and air quality data. All keys on an account share a limit of 10 calls per second. Credit WeatherAPI.com by name or logo and show your users a weather disclaimer. Keep current data for at most one hour and forecasts for at most 24 hours. One key is for one app or service, and you may not sell the data itself.",
   "docs": "https://www.weatherapi.com/docs/",
   "source": "https://www.weatherapi.com/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v1/current.json",
     "GET /v1/forecast.json"

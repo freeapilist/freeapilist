@@ -5,13 +5,13 @@
   "category": "entertainment",
   "description": "Find timestamped search results across indexed videos and podcasts.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": null,
-  "allowance": "1,000 credits per month",
-  "terms": "The free account includes 1,000 credits a month shared by web and API use without a card. The newest 30 days are excluded. Search costs depend on how many results you retrieve.",
+  "allowance": "600 credits per month",
+  "terms": "The free account includes 600 credits a month shared by web and API use without a card. The newest 30 days are excluded. Search costs depend on how many results you retrieve. Use is limited to personal or internal business work, and shared results need a credit with a link. Resale, bulk redistribution and AI training need a written license.",
   "docs": "https://arcmira.com/docs",
   "source": "https://arcmira.com/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v1/search"
   ],

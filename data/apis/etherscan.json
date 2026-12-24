@@ -3,24 +3,24 @@
   "name": "Etherscan",
   "provider": "Etherscan",
   "category": "blockchain",
-  "description": "List supported Ethereum-compatible networks and their block explorers.",
+  "description": "Read account balances, transactions and contract data from Ethereum-compatible networks.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": {
     "limit": 100000,
     "period": "day"
   },
-  "terms": "The free API key covers selected chains and allows up to three calls per second. Calls stop at 100,000 per day with no overage fees. Pro endpoints are excluded.",
-  "docs": "https://docs.etherscan.io/api-reference/endpoint/chainlist",
+  "terms": "Personal and research use only. The free API key covers selected chains and allows up to three calls per second. Calls stop at 100,000 per day with no overage fees. Show “Powered by Etherscan.io APIs” wherever you publish the data. Commercial use starts with the Advanced plan. Pro endpoints are excluded.",
+  "docs": "https://docs.etherscan.io/api-reference/endpoint/balance",
   "source": "https://docs.etherscan.io/resources/rate-limits",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
-    "GET /v2/chainlist"
+    "GET /v2/api"
   ],
   "tags": [
     "ethereum",
-    "network metadata",
-    "block explorers",
-    "chain ids"
+    "account balances",
+    "transactions",
+    "smart contracts"
   ]
 }

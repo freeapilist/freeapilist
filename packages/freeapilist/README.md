@@ -1,6 +1,6 @@
 # `freeapilist` — CLI & MCP Server
 
-Search, filter, and inspect **1,600+ reviewed free and public APIs** from [FreeAPIList](https://freeapilist.dev/) right from your terminal or inside AI coding assistants (**Claude Code**, **Cursor**, **Windsurf**, **VS Code**, **Antigravity**) over the Model Context Protocol (`stdio`).
+Search, filter, and inspect **1,900+ reviewed free and public APIs** from [FreeAPIList](https://freeapilist.dev/) right from your terminal or inside AI coding assistants (**Claude Code**, **Cursor**, **Windsurf**, **VS Code**, **Antigravity**) over the Model Context Protocol (`stdio`).
 
 Zero third-party dependencies. Powered by the read-only static catalog at [`https://freeapilist.dev/api/v1/apis.json`](https://freeapilist.dev/api/v1/apis.json) with a 1-hour local cache.
 

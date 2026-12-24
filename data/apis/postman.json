@@ -5,15 +5,15 @@
   "category": "development",
   "description": "Retrieve metadata for API collections and workspaces you can access.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": {
-    "limit": 10,
-    "period": "10 seconds"
+    "limit": 10000,
+    "period": "month"
   },
-  "terms": "Free accounts have a monthly API allowance shown in resource usage. Collection and workspace reads allow ten calls per ten seconds. The general per-user limit is 300 requests per minute.",
+  "terms": "The Free plan is for one user and includes 10,000 Postman API calls per month. Calls stop with an error when the allowance is used up. Collection and workspace reads allow ten calls per ten seconds. The general limit is 300 requests per minute per user. You may use it for yourself or inside your own organization, but you may not resell it or use it commercially in other ways.",
   "docs": "https://learning.postman.com/api-docs/api-reference",
   "source": "https://learning.postman.com/latest-v-12/docs/reference/postman-api/postman-api-rate-limits",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /collections",
     "GET /workspaces"

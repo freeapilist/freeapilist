@@ -5,13 +5,13 @@
   "category": "email",
   "description": "Browse transactional email templates for receipts and account notifications.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
   "allowance": "300 email sends / day",
-  "terms": "Free accounts include 300 sends each day across campaigns and transactional email. Unused sends expire daily and the Brevo footer is required. The template list falls under the general limit of 300 SMTP API requests per hour.",
+  "terms": "Free accounts include 300 sends each day across campaigns and transactional email. Unused sends expire daily and the Brevo footer is required. The template list falls under the general limit of 300 SMTP API requests per hour. Brevo’s terms cover professional use only, not private use.",
   "docs": "https://developers.brevo.com/reference/get-smtp-templates",
   "source": "https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v3/smtp/templates"
   ],
