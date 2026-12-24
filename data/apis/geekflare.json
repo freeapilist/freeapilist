@@ -1,0 +1,34 @@
+{
+  "slug": "geekflare",
+  "name": "Geekflare API",
+  "provider": "Geekflare",
+  "category": "development",
+  "description": "Scrape and crawl public web pages, run web searches, capture screenshots, and audit DNS, brand, and Lighthouse metrics.",
+  "summary": "Web scraping, search, screenshot, and site APIs.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "500 credits / month",
+  "terms": "Free accounts include 500 recurring credits per month with no credit card required, capped at 1 request per second and 7-day log retention across all 16 APIs (rotating proxies require a paid plan). Endpoints cost 0.25 to 10 credits per successful call, failed calls are uncharged, and requests return HTTP 402 at zero balance with no auto-overage. Terms permit personal and internal business application use but prohibit building a competing service.",
+  "docs": "https://docs.geekflare.com/endpoint/reference",
+  "source": "https://geekflare.com/pricing/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /webscraping",
+    "POST /crawl/sync",
+    "POST /map",
+    "POST /search",
+    "POST /screenshot",
+    "POST /brand",
+    "POST /dnsrecord",
+    "POST /lighthouse",
+    "POST /up"
+  ],
+  "tags": [
+    "web scraping",
+    "screenshots",
+    "web search",
+    "lighthouse",
+    "dns"
+  ]
+}

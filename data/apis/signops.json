@@ -1,0 +1,30 @@
+{
+  "slug": "signops",
+  "name": "SignOps",
+  "provider": "Veritas Tech Solutions",
+  "category": "authentication",
+  "description": "Verify passkeys, TOTP authenticator codes, in-app login approvals and email OTPs, and send push notifications.",
+  "summary": "Passkeys, TOTP, login approvals, OTP and push.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "1,000 passkeys & 10,000 TOTP / month",
+  "terms": "Free ($0/month, no credit card, one app) includes 1,000 passkey sign-ins, 10,000 TOTP checks, 10,000 sign-in checks, 100 approvals, 1,000 email codes and 1,000 push devices monthly, stopping at HTTP 403 until the 1st IST with no overage billing. Test keys work immediately; live keys require brief account approval and a verified domain for email codes.",
+  "docs": "https://signops.dev/docs/",
+  "source": "https://signops.dev/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/passkeys/verify",
+    "POST /v1/totp/verify",
+    "POST /v1/approve",
+    "POST /v1/push",
+    "GET /v1/users/{user_id}/passkeys"
+  ],
+  "tags": [
+    "passkeys",
+    "totp",
+    "email otp",
+    "push notifications",
+    "login approvals"
+  ]
+}

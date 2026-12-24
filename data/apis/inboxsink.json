@@ -1,0 +1,33 @@
+{
+  "slug": "inboxsink",
+  "name": "inboxsink",
+  "provider": "KIPDEV SAS",
+  "category": "email",
+  "description": "Create private disposable test inboxes and long-poll for incoming verification codes and links during end-to-end tests.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Free accounts include an API key capped at 1,000 calls per month with no credit card required; excess calls return HTTP 429 without auto-billing. API-created inboxes are receive-only, private to the creating key, accept messages up to 10 MB, and expire after their TTL. Custom domains and webhooks require the paid Developer plan. Reselling the free tier is prohibited and the Developer plan is intended for professional use.",
+  "docs": "https://inboxsink.com/docs",
+  "source": "https://inboxsink.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/domains",
+    "POST /v1/inboxes",
+    "GET /v1/inboxes/{id}/wait",
+    "GET /v1/inboxes/{id}/messages",
+    "GET /v1/messages/{id}",
+    "DELETE /v1/inboxes/{id}"
+  ],
+  "tags": [
+    "disposable email",
+    "email testing",
+    "otp",
+    "test inbox",
+    "end-to-end testing"
+  ],
+  "summary": "Private test inboxes for codes and links"
+}

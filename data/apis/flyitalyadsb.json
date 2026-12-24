@@ -1,0 +1,36 @@
+{
+  "slug": "flyitalyadsb",
+  "name": "FlyItalyADSB",
+  "provider": "Nesso Labs S.r.l.",
+  "category": "transport",
+  "description": "Query live and historical worldwide ADS-B and MLAT aircraft positions, profiles, callsigns, squawk codes, and overflights as JSON.",
+  "summary": "Live and historical global ADS-B aircraft data",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 300000,
+    "period": "month"
+  },
+  "terms": "Free tier (€0/month, no credit card, self-serve key by email with no approval step) allows 300,000 requests/month (resets on the 1st), 30 requests/minute per key (100/min per IP cap), and up to a 500 km query radius via X-Api-Key. Hard-capped with 429/403 responses; refused requests do not count and never incur overage charges. Commercial use is allowed on the Free plan with credit ('Flight data: FlyItalyADSB (flyitalyadsb.com), CC BY-SA 4.0'); reselling raw data as an API/feed requires a separate agreement. Data is unfiltered with military, PIA, and LADD flags in dbFlags.",
+  "docs": "https://github.com/flyitalyadsb/adsb-api",
+  "source": "https://github.com/flyitalyadsb/adsb-api/blob/main/llms.txt",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v2/lat/{lat}/lon/{lon}/dist/{dist}",
+    "GET /v2/icao/{hex}",
+    "GET /v2/callsign/{callsign}",
+    "GET /v2/reg/{reg}",
+    "GET /v2/sqk/{squawk}",
+    "GET /v2/type/{type}",
+    "GET /v2/profile/{icao}",
+    "GET /v2/history/{icao}/{date}",
+    "GET /v2/overflights"
+  ],
+  "tags": [
+    "aviation",
+    "ads-b",
+    "aircraft tracking",
+    "flight data",
+    "cc-by-sa"
+  ]
+}

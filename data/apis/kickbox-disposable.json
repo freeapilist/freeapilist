@@ -1,0 +1,24 @@
+{
+  "slug": "kickbox-disposable",
+  "name": "Kickbox Disposable Email API",
+  "provider": "Kickbox",
+  "category": "email",
+  "description": "Check whether an email domain or address belongs to a known disposable email provider.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The open.kickbox.com disposable lookup endpoint is free with no API key, no account, and no published numeric quota, provided as-is and as available without SLA guarantees. Kickbox's separate full Email Verification API only offers 100 one-time starter credits and is paid.",
+  "docs": "https://open.kickbox.com/",
+  "source": "https://open.kickbox.com/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/disposable/{domain}"
+  ],
+  "tags": [
+    "disposable email",
+    "email providers",
+    "signup forms",
+    "domain validation"
+  ],
+  "summary": "Check for disposable email domains"
+}

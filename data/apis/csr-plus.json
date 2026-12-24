@@ -1,0 +1,33 @@
+{
+  "slug": "csr-plus",
+  "name": "CSR.plus API",
+  "provider": "CSR.plus",
+  "category": "security",
+  "description": "Generate and decode PKCS#10 CSRs, inspect SSL/TLS chains, search certificate transparency logs, and check CAA or revocation status.",
+  "summary": "Free SSL/TLS check, CT, CAA, and CSR REST API",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10–30 req/min per IP by endpoint",
+  "terms": "Free and unauthenticated with no API keys, accounts, or billing, and CORS enabled. Rate limits per IP are 10 req/min for /api/generate, 30 req/min for /api/ssl-check, /api/ct, and /api/caa, 20 req/min for /api/revocation, /api/ssl-tracer, and /api/openssl-trace, and unlimited for /api/decode (HTTP 429 on excess). Generated keys and CSRs stay in memory and are never stored; use local key generation for production secrets. Fair-use terms apply.",
+  "docs": "https://csr.plus/docs/api",
+  "source": "https://csr.plus/docs/api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/generate",
+    "POST /api/decode",
+    "GET /api/ssl-check",
+    "GET /api/ct",
+    "GET /api/caa",
+    "GET /api/revocation",
+    "GET /api/ssl-tracer",
+    "GET /api/openssl-trace"
+  ],
+  "tags": [
+    "ssl",
+    "tls",
+    "csr",
+    "certificates",
+    "certificate transparency"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "microsoft-graph",
+  "name": "Microsoft Graph",
+  "provider": "Microsoft",
+  "category": "productivity",
+  "description": "Access Microsoft 365, Outlook mail, calendars, tasks, and Entra user profiles through a unified REST API.",
+  "summary": "Microsoft 365, Outlook, calendar & identity API",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "130,000 req / 10s global cap",
+  "terms": "Standard Microsoft Graph v1.0 APIs have no API fee for free personal Microsoft accounts (profile, Outlook mail, calendar, contacts, To Do) and Microsoft Entra ID Free without an Azure billing card. Global throttling is 130,000 requests per 10 seconds per app across tenants, alongside tighter service-specific limits. Enterprise M365 workloads require user licenses, and metered endpoints such as assignSensitivityLabel require linked Azure billing.",
+  "docs": "https://learn.microsoft.com/en-us/graph/api/overview?view=graph-rest-1.0",
+  "source": "https://learn.microsoft.com/en-us/graph/metered-api-overview",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1.0/me",
+    "GET /v1.0/me/messages",
+    "GET /v1.0/me/calendars",
+    "GET /v1.0/me/todo/lists"
+  ],
+  "tags": [
+    "microsoft 365",
+    "microsoft entra",
+    "outlook",
+    "calendar",
+    "productivity"
+  ]
+}

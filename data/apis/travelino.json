@@ -1,0 +1,32 @@
+{
+  "slug": "travelino",
+  "name": "Travelino",
+  "provider": "Travelino, Inc.",
+  "category": "transport",
+  "description": "Search vacation rental homes, inspect availability calendars, fetch itemized stay quotes, and browse property reference metadata over JSON.",
+  "summary": "Search vacation rentals, calendars, and quotes",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "300 req / 10 min (IP) or 1,200 (key)",
+  "terms": "Public read endpoints (/stays, /reference, /openapi.json) and the read-only MCP server (https://travelino.com/mcp) require no account, key, or card and allow 300 requests per 10 minutes per IP (HTTP 429 with Retry-After when exceeded). Authenticated host and booking routes use a free Bearer tvk_ API key at 1,200 requests per 10 minutes; completed bookings carry a 10% host fee (1% for Founding Hosts) with no guest booking fee. API-specific commercial redistribution rules are not stated in the booking or host terms.",
+  "docs": "https://travelino.com/developers/",
+  "source": "https://travelino.com/api/v1/openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/stays",
+    "GET /api/v1/stays/{slug}",
+    "GET /api/v1/stays/{slug}/calendar",
+    "GET /api/v1/stays/{slug}/quote",
+    "GET /api/v1/reference",
+    "GET /api/v1/reference/timezones"
+  ],
+  "tags": [
+    "travel",
+    "vacation rentals",
+    "accommodation",
+    "availability",
+    "pricing",
+    "mcp"
+  ]
+}

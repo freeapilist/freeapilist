@@ -1,0 +1,26 @@
+{
+  "slug": "tiktok-login-kit",
+  "name": "TikTok Login Kit",
+  "provider": "TikTok",
+  "category": "social",
+  "description": "Authenticate TikTok users via OAuth 2.0 and read basic user-consented profile metadata through Display API v2.",
+  "summary": "Authenticate TikTok users and read basic profiles",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "600 req/min on Display API",
+  "terms": "Section V of the TikTok Developer Terms states TikTok does not currently charge for Developer Services, though it reserves the right to introduce fees later with prior notice. Access requires an approved app with Privacy Policy and Terms URLs, user-granted OAuth 2.0 scopes (default user.info.basic), and compliance with TikTok For Business Commercial Terms. Endpoint-specific sliding-window rate limits apply (default 600 requests/min on /v2/user/info/, returning HTTP 429 when exceeded).",
+  "docs": "https://developers.tiktok.com/doc/login-kit-web",
+  "source": "https://www.tiktok.com/legal/page/global/tik-tok-developer-terms-of-service/en",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v2/oauth/token/",
+    "GET /v2/user/info/"
+  ],
+  "tags": [
+    "oauth login",
+    "user profile",
+    "tiktok",
+    "display api"
+  ]
+}

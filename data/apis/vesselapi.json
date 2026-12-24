@@ -1,0 +1,38 @@
+{
+  "slug": "vesselapi",
+  "name": "VesselAPI",
+  "provider": "Solward Kft.",
+  "category": "transport",
+  "description": "Query live and recent AIS vessel positions, port arrival and departure events, navigation infrastructure, EU MRV emissions, and marine casualty records.",
+  "summary": "Track live AIS vessels, ports, and emissions",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 150,
+    "period": "month"
+  },
+  "terms": "Permanent free tier includes 150 successful data-returning API calls per month across all REST endpoints (empty results, errors, and 404s do not count); no credit card required and requests stop until the next monthly reset. Webhook/WebSocket notifications are paid-only. Short-window rolling 5-minute limits apply (500/5 min per IP, 3,000/5 min per key, 300/5 min per key on /v1/location/*; HTTP 429 with Retry-After). License permits internal use on all plans; displaying data to end users requires prior written consent with attribution, and bulk export/redistribution or competing API feeds are prohibited.",
+  "docs": "https://vesselapi.com/docs",
+  "source": "https://vesselapi.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/vessel/{id}",
+    "GET /v1/vessel/{id}/position",
+    "GET /v1/vessel/{id}/eta",
+    "GET /v1/vessel/{id}/emissions",
+    "GET /v1/vessel/{id}/casualties",
+    "GET /v1/search/vessels",
+    "GET /v1/location/vessels/bounding-box",
+    "GET /v1/port/{unlocode}",
+    "GET /v1/portevents/port/{unlocode}",
+    "GET /v1/emissions"
+  ],
+  "tags": [
+    "maritime",
+    "ais",
+    "vessels",
+    "ships",
+    "ports",
+    "emissions"
+  ]
+}

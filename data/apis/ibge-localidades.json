@@ -1,0 +1,27 @@
+{
+  "slug": "ibge-localidades",
+  "name": "IBGE Localidades",
+  "provider": "IBGE",
+  "category": "geolocation",
+  "description": "Retrieve official Brazilian geographic and administrative divisions including regions, states, municipalities, and districts.",
+  "summary": "Official Brazilian states, regions, and cities.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public Brazilian federal government open data API provided by IBGE with no API key, registration, or stated request quota. Credit IBGE as the data source and review IBGE portal terms in a standard browser; HTML docs pages may present bot protection to automated scripts.",
+  "docs": "https://servicodados.ibge.gov.br/api/docs/localidades",
+  "source": "https://servicodados.ibge.gov.br/api/docs/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/localidades/regioes",
+    "GET /api/v1/localidades/estados",
+    "GET /api/v1/localidades/estados/{uf}",
+    "GET /api/v1/localidades/estados/{uf}/municipios"
+  ],
+  "tags": [
+    "brazil",
+    "administrative divisions",
+    "municipalities",
+    "open data"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "mailsenpai-dns-check",
+  "name": "MailSenpai DNS Check",
+  "provider": "MailSenpai",
+  "category": "email",
+  "description": "Inspect a domain's SPF, DKIM, DMARC and MX records to diagnose email deliverability issues.",
+  "summary": "Check domain SPF, DKIM, DMARC and MX records",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 30,
+    "period": "hour"
+  },
+  "terms": "Free without an API key or account. Allows 30 checks per hour per IP address; answers served from the 15-minute cache do not count, and over-limit requests return HTTP 429. Commercial use is allowed, and linking back to MailSenpai is appreciated but not required.",
+  "docs": "https://en.mailsenpai.com/dns-check-api/",
+  "source": "https://en.mailsenpai.com/dns-check-api/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /tools/dns-check"
+  ],
+  "tags": [
+    "dns",
+    "spf",
+    "dkim",
+    "dmarc",
+    "deliverability"
+  ]
+}

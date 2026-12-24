@@ -1,0 +1,33 @@
+{
+  "slug": "google-photos",
+  "name": "Google Photos APIs",
+  "provider": "Google",
+  "category": "cloud-storage",
+  "description": "Let users pick photos and videos from Google Photos or upload and organize app-created media and albums.",
+  "summary": "Pick user photos or manage app-created media",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10,000/day (Library); 100k/min (Picker)",
+  "terms": "Both the Library API and Picker API are generally available without a billing account or Partner Program membership, using OAuth 2.0 user consent (no service accounts). Library API limits are 10,000 requests and 75,000 media-byte requests per project per day (app-created data only since April 2025). Picker API limits are 100,000 requests and 1,000,000 media-byte requests per project per minute. Exceeding quotas returns 429; public apps need OAuth verification and must follow Google Photos developer policies.",
+  "docs": "https://developers.google.com/photos",
+  "source": "https://developers.google.com/photos/overview/api-limits-quotas",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/sessions",
+    "GET /v1/sessions/{sessionId}",
+    "DELETE /v1/sessions/{sessionId}",
+    "GET /v1/mediaItems",
+    "GET /v1/albums",
+    "POST /v1/albums",
+    "POST /v1/mediaItems:batchCreate",
+    "POST /v1/mediaItems:search"
+  ],
+  "tags": [
+    "google photos",
+    "photos",
+    "albums",
+    "media picker",
+    "cloud storage"
+  ]
+}

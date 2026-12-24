@@ -1,0 +1,37 @@
+{
+  "slug": "mailfornet",
+  "name": "Mailfornet",
+  "provider": "Mubarah Solutions LLC",
+  "category": "email",
+  "description": "Provision disposable test inboxes, long-poll for incoming mail, and extract verification codes or links in automated tests.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 250,
+    "period": "month"
+  },
+  "terms": "Free developer accounts include 250 API requests per calendar month (resetting on the 1st) with no credit card required and no expiry. Excess calls return HTTP 429 quota_exceeded with no automatic billing; optional prepaid top-ups start at $5 ($0.01 per inbox creation; reading, waiting, code extraction, webhooks, and domain lookups are free). Fair use limits the API to testing your own software and forbids bulk account creation on third-party services.",
+  "docs": "https://mailfornet.com/api",
+  "source": "https://mailfornet.com/developers/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/inboxes",
+    "DELETE /v1/inboxes/{address}",
+    "GET /v1/inboxes/{address}/messages",
+    "GET /v1/inboxes/{address}/code",
+    "GET /v1/messages/{id}",
+    "GET /v1/domains",
+    "GET /v1/usage",
+    "POST /v1/webhooks",
+    "GET /v1/webhooks",
+    "DELETE /v1/webhooks/{id}"
+  ],
+  "tags": [
+    "disposable email",
+    "email testing",
+    "otp",
+    "test inbox",
+    "webhooks"
+  ],
+  "summary": "Test inboxes that extract codes and links"
+}

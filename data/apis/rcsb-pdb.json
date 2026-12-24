@@ -1,0 +1,34 @@
+{
+  "slug": "rcsb-pdb",
+  "name": "RCSB PDB Data API",
+  "provider": "RCSB PDB",
+  "category": "science",
+  "description": "Retrieve 3D macromolecular structure metadata, polymer entities, assemblies, chemical components, and archive holdings from the Protein Data Bank via REST or GraphQL.",
+  "summary": "Protein Data Bank 3D structure metadata API",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public access (fair use)",
+  "terms": "Free public REST and GraphQL access with no API key or account. PDB archive and RCSB PDB API data are released under the CC0 1.0 Public Domain Dedication, allowing commercial reuse (integrated external resources may have separate terms); attribution is encouraged. Dynamic fair-use rate limits return HTTP 429 on bursts; batch endpoints allow up to 1,000 IDs per request.",
+  "docs": "https://data.rcsb.org/",
+  "source": "https://www.rcsb.org/pages/usage-policy",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /rest/v1/core/entry/{entry_id}",
+    "GET /rest/v1/core/polymer_entity/{entry_id}/{entity_id}",
+    "GET /rest/v1/core/assembly/{entry_id}/{assembly_id}",
+    "GET /rest/v1/core/chemcomp/{comp_id}",
+    "GET /rest/v1/core/pubmed/{entry_id}",
+    "GET /rest/v1/holdings/current/entry_ids",
+    "GET /rest/v1/holdings/status/{entry_id}",
+    "POST /graphql"
+  ],
+  "tags": [
+    "biology",
+    "proteins",
+    "structural biology",
+    "pdb",
+    "graphql",
+    "open science"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "bitpanda",
+  "name": "Bitpanda Public API",
+  "provider": "Bitpanda",
+  "category": "cryptocurrency",
+  "description": "Fetch monthly cryptocurrency trade volumes and average EUR prices published by Bitpanda.",
+  "summary": "Monthly Bitpanda crypto volumes and EUR prices",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "second"
+  },
+  "terms": "Monthly crypto trade volumes require no API key or card and share the read limit of 50 requests per second, returning HTTP 429 with Retry-After when exceeded. Live asset, currency, ticker, and portfolio routes on api.public.bitpanda.com require a verified Bitpanda account API key with scoped permissions.",
+  "docs": "https://docs.public.bitpanda.com/list-monthly-trade-volumes",
+  "source": "https://docs.public.bitpanda.com/api-and-mcp-rate-limits",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/trade-volumes/crypto/monthly"
+  ],
+  "tags": [
+    "trade volume",
+    "crypto prices",
+    "EUR prices",
+    "exchange data"
+  ]
+}

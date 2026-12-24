@@ -1,0 +1,34 @@
+{
+  "slug": "pantry",
+  "name": "Pantry",
+  "provider": "Rohan Likhite",
+  "category": "cloud-storage",
+  "description": "Store, merge, and retrieve perishable JSON objects in named cloud baskets with optional JSON Schema validation.",
+  "summary": "Free perishable cloud JSON storage in baskets",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2,
+    "period": "second"
+  },
+  "terms": "Free hosted JSON storage with no paid plans or credit card; register with an email on getpantry.cloud to receive a Pantry ID used in API paths. Supports up to 100 baskets per Pantry, 1.44 MB max per basket, and 2 API calls per second. Inactive baskets are automatically deleted after 30 days without read or write activity. No separate hosted commercial terms are published; the GitHub repository LICENSE is CC BY-NC 4.0.",
+  "docs": "https://documenter.getpostman.com/view/3281832/SzmZeMLC",
+  "source": "https://getpantry.cloud/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /apiv1/pantry/{pantryId}",
+    "PUT /apiv1/pantry/{pantryId}",
+    "POST /apiv1/pantry/{pantryId}/basket/{basketName}",
+    "GET /apiv1/pantry/{pantryId}/basket/{basketName}",
+    "PUT /apiv1/pantry/{pantryId}/basket/{basketName}",
+    "DELETE /apiv1/pantry/{pantryId}/basket/{basketName}",
+    "GET /apiv1/public/{publicBasketId}"
+  ],
+  "tags": [
+    "json storage",
+    "cloud storage",
+    "key-value",
+    "prototyping",
+    "perishable data"
+  ]
+}

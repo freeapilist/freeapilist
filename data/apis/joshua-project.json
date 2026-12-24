@@ -1,0 +1,34 @@
+{
+  "slug": "joshua-project",
+  "name": "Joshua Project",
+  "provider": "Joshua Project",
+  "category": "open-data",
+  "description": "Query global demographic statistics on countries, regions, continents, languages, and ethnic people groups.",
+  "summary": "Global people group, country, and language data",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free API key, fair use",
+  "terms": "Free of charge with an email-verified API key; strictly non-commercial use only (no data sales, commercial products, or revenue generation). Public uses must display visible attribution ('Data provided by Joshua Project' with hyperlink), provide value-added presentation rather than direct replication, and observe fair-use access limits.",
+  "docs": "https://api.joshuaproject.net/v1/docs/available_api_requests",
+  "source": "https://api.joshuaproject.net/terms_of_use",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/continents/{id}.{format}",
+    "GET /v1/countries.{format}",
+    "GET /v1/countries/{id}.{format}",
+    "GET /v1/languages.{format}",
+    "GET /v1/languages/{id}.{format}",
+    "GET /v1/people_groups.{format}",
+    "GET /v1/people_groups_global.{format}",
+    "GET /v1/regions/{id}.{format}",
+    "GET /v1/totals.{format}"
+  ],
+  "tags": [
+    "demographics",
+    "countries",
+    "languages",
+    "people-groups",
+    "open-data"
+  ]
+}

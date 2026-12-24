@@ -1,0 +1,29 @@
+{
+  "slug": "redditapis",
+  "name": "RedditAPIs",
+  "provider": "RedditAPIs",
+  "category": "social",
+  "description": "Fetch public Reddit posts, comment trees, subreddit listings, and search results through a hosted REST API.",
+  "summary": "Hosted third-party Reddit read & search REST API",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Every account receives 1,000 free reads per calendar month (plus $0.50 in one-time signup credits and 1 free keyword monitor) with no credit card and no trial clock. Public read endpoints need only a RedditAPIs Bearer key and run at a 20-call burst and 10 reads/second steady pace; paid reads, votes, writes, and DMs require prepaid credits. Commercial use is permitted under section 06A, and callers remain responsible for complying with Reddit rules. Independent third-party service unaffiliated with Reddit, Inc.",
+  "docs": "https://docs.redditapis.com/docs",
+  "source": "https://www.redditapis.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/reddit/subreddits/popular",
+    "GET /api/reddit/posts",
+    "GET /api/reddit/search/communities"
+  ],
+  "tags": [
+    "reddit",
+    "subreddits",
+    "social data",
+    "discussions"
+  ]
+}

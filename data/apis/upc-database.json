@@ -1,0 +1,32 @@
+{
+  "slug": "upc-database",
+  "name": "UPC Database API",
+  "provider": "UPC Database",
+  "category": "shopping",
+  "description": "Look up retail products by UPC or EAN barcode, search items, and query currency or Bitcoin rates.",
+  "summary": "Look up UPC and EAN barcodes and product details.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 lookups, 25 searches, 25 currency / day",
+  "terms": "Free account with no credit card includes 100 product lookups, 25 searches, and 25 currency requests per day, resetting nightly with throttling. Exceeding limits stops requests until the next daily cycle with no overage billing; product submissions and QR generation do not count against quotas. Commercial terms are not explicitly stated.",
+  "docs": "https://upcdatabase.org/api",
+  "source": "https://upcdatabase.org/api-pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /product/{id}",
+    "POST /product/{id}",
+    "GET /search",
+    "GET /currency/latest",
+    "GET /bitcoin/latest",
+    "GET /qr/{base64text}",
+    "GET /account"
+  ],
+  "tags": [
+    "upc",
+    "ean",
+    "barcode",
+    "products",
+    "retail"
+  ]
+}

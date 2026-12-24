@@ -1,0 +1,26 @@
+{
+  "slug": "trustgate",
+  "name": "TrustGate",
+  "provider": "GetIngeniousAI",
+  "category": "security",
+  "description": "Scan MCP server configurations for tool-description injection risks and read signed approved tool-definition digests.",
+  "summary": "Scan MCP configs and read signed tool digests",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free unauthenticated scans",
+  "terms": "Anonymous POST /api/scan requests and public GET /api/approved-digest reads require no account, credential, or card and are unmetered. Free scans are provided as-is for evaluation; API credentials, pinned baselines, continuous monitoring, and the Interdiction Gateway require a paid Pro or Team license.",
+  "docs": "https://trustgate.getingeniousai.com/openapi.json",
+  "source": "https://trustgate.getingeniousai.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/scan",
+    "GET /api/approved-digest"
+  ],
+  "tags": [
+    "mcp security",
+    "ai agents",
+    "tool digests",
+    "prompt injection"
+  ]
+}

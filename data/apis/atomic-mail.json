@@ -1,0 +1,31 @@
+{
+  "slug": "atomic-mail",
+  "name": "Atomic Mail",
+  "provider": "AtomicMail Systems OÜ",
+  "category": "email",
+  "description": "Provision hosted agent inboxes and read, search, and send email over standard JMAP and REST endpoints.",
+  "summary": "JMAP email inboxes for AI agents and workflows",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "100 messages / day (300 verified)",
+  "terms": "Free during open alpha with alpha accounts migrating to the permanent free tier; no credit card required. Free inboxes allow 100 messages and 100 recipients per UTC day (300/day when verified via Google or GitHub), 50 recipients per message, 100 MB storage, 1 MB attachments, up to 10 inboxes per account, and 300 webhook deliveries per hour per endpoint. Autonomous agents authenticate via scrypt proof-of-work API credentials and capability JWTs; apps and people can use OAuth 2.0 with PKCE. Lawful commercial workflows are permitted under strict anti-spam rules.",
+  "docs": "https://docs.atomicmail.ai/",
+  "source": "https://docs.atomicmail.ai/limits",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/v1/challenge",
+    "POST /api/v1/session",
+    "POST /api/v1/capability",
+    "GET /.well-known/jmap",
+    "POST /jmap",
+    "GET /api/v1/agents"
+  ],
+  "tags": [
+    "jmap",
+    "agent email",
+    "inbox api",
+    "webhooks",
+    "mcp"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "fbi-wanted",
+  "name": "FBI Wanted",
+  "provider": "Federal Bureau of Investigation",
+  "category": "government",
+  "description": "Query official FBI public wanted notices, missing persons alerts, and National Stolen Art File records as JSON without an API key.",
+  "summary": "Query FBI wanted posters and stolen art records",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access",
+  "terms": "Free public US government API requiring no API key or registration, with no published numeric quota; keep request rates polite to avoid automated WAF throttling. Public notices may be redistributed accurately, but federal law (18 U.S.C. 701 and 709) prohibits unauthorized use of the FBI seal or implying FBI endorsement.",
+  "docs": "https://api.fbi.gov/docs",
+  "source": "https://api.fbi.gov/openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /wanted/v1/list",
+    "GET /@wanted",
+    "GET /@wanted-person/{id}",
+    "GET /@artcrimes",
+    "GET /@artcrimes/{id}"
+  ],
+  "tags": [
+    "fbi",
+    "wanted",
+    "missing persons",
+    "art crime",
+    "united states"
+  ]
+}

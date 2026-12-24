@@ -1,0 +1,29 @@
+{
+  "slug": "have-i-been-pwned",
+  "name": "Have I Been Pwned",
+  "provider": "Have I Been Pwned",
+  "category": "security",
+  "description": "Retrieve public data-breach incident catalog records and compromised data-class definitions without an API key.",
+  "summary": "Public data-breach catalog and data classes",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public breach catalog",
+  "terms": "The unauthenticated breach catalog and data-class endpoints require no API key or card, enable CORS, and are permitted for commercial and third-party products with visible CC BY 4.0 attribution linking to haveibeenpwned.com (building a substantially similar breach service is prohibited). The separate Pwned Passwords k-anonymity API at api.pwnedpasswords.com is also free with no rate limit or attribution requirement. Email, domain, paste, and stealer-log lookups require a paid subscription.",
+  "docs": "https://haveibeenpwned.com/API/v3",
+  "source": "https://haveibeenpwned.com/TermsOfUse",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v3/breaches",
+    "GET /api/v3/breach/{name}",
+    "GET /api/v3/latestbreach",
+    "GET /api/v3/dataclasses",
+    "GET /api/v3/dataclasses/descriptions"
+  ],
+  "tags": [
+    "data breaches",
+    "security advisories",
+    "breach catalog",
+    "incident metadata"
+  ]
+}

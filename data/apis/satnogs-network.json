@@ -1,0 +1,33 @@
+{
+  "slug": "satnogs-network",
+  "name": "SatNOGS Network",
+  "provider": "Libre Space Foundation",
+  "category": "science",
+  "description": "Query open satellite radio observations, scheduled ground-station jobs, station metadata, and transmitter statistics from the global SatNOGS network.",
+  "summary": "Open satellite observations and ground stations",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free open access (rate-limited)",
+  "terms": "Read-only access is free and open without an API key; all API data are distributed under CC BY-SA 4.0, which allows commercial reuse with attribution and share-alike licensing. Default codebase rate limits throttle unauthenticated observation reads to 60 requests per hour (240 per hour with a free account token) and unauthenticated station reads to 256 per hour; posting observation data or reading station configurations requires authentication.",
+  "docs": "https://docs.satnogs.org/projects/satnogs-network/en/stable/api.html",
+  "source": "https://docs.satnogs.org/projects/satnogs-network/en/stable/api.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/observations/",
+    "GET /api/observations/{id}/",
+    "GET /api/jobs/",
+    "GET /api/jobs/{id}/",
+    "GET /api/stations/",
+    "GET /api/stations/{id}/",
+    "GET /api/transmitters/",
+    "GET /api/transmitters/{transmitter_uuid}"
+  ],
+  "tags": [
+    "satellites",
+    "space",
+    "radio",
+    "telemetry",
+    "open science"
+  ]
+}

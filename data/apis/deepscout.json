@@ -1,0 +1,28 @@
+{
+  "slug": "deepscout",
+  "name": "DeepScout",
+  "provider": "DeepScout",
+  "category": "shopping",
+  "description": "Analyze e-commerce store catalogs and extract structured product, price, stock, and EAN sample data.",
+  "summary": "E-commerce shop analysis and sample product data",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "10 shop analyses / month",
+  "terms": "No-card self-service accounts receive 10 free website setup and analysis jobs each month (UTC reset), each producing a free JSONL sample of 20% of products up to 1,000 items, plus one free matching sample per project and a one-time €10 credit. Extra analyses (€0.50), full catalog scrapes, URL scrapes, and full matching use prepaid EUR credit only and return HTTP 402 without funds (no auto-billing). Intended for business and self-employed use only; unauthorized redistribution or resale of extracted data is prohibited.",
+  "docs": "https://docs.deepscout.ai/api",
+  "source": "https://deepscout.ai/en/dev/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/projects",
+    "POST /v1/jobs/setup",
+    "GET /v1/jobs/setup/{job_id}",
+    "GET /v1/samples/{website_id}"
+  ],
+  "tags": [
+    "ecommerce",
+    "product scraping",
+    "price monitoring",
+    "catalog matching"
+  ]
+}

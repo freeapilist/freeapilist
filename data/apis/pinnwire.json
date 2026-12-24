@@ -1,0 +1,35 @@
+{
+  "slug": "pinnwire",
+  "name": "PinnWire",
+  "provider": "PinnWire",
+  "category": "sports",
+  "description": "Retrieve Pinnacle live and prematch odds, props, specials and recent dropping-odds alerts with no-vig fair prices.",
+  "summary": "Pinnacle odds, line drops and no-vig prices",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Personal $0 plan (labeled Trial) is free forever with no credit card and no expiry: 100 REST requests/day and 20 req/min across all 13 sports, live and prematch odds, props/specials and the ~3-hour drops buffer. A shared public demo credential also exists (10 req/min, 50 req/day globally, REST only). Over-limit calls return HTTP 429 with Retry-After and no overage charges. SSE drop streams and raw WebSocket require paid plans. Footer states PinnWire is not for commercial use, is for personal use only, and odds may not be stored or resold. Independent data service, 18+ only, not affiliated with Pinnacle.",
+  "docs": "https://pinnwire.com/docs.html",
+  "source": "https://pinnwire.com/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /kit/v1/markets",
+    "GET /kit/v1/details",
+    "GET /kit/v1/prematch/fixtures",
+    "GET /kit/v1/prematch/markets",
+    "GET /kit/v1/prematch/lines",
+    "GET /api/drops",
+    "GET /v1/health",
+    "GET /ping"
+  ],
+  "tags": [
+    "pinnacle",
+    "sports odds",
+    "dropping odds",
+    "no-vig",
+    "mcp"
+  ]
+}

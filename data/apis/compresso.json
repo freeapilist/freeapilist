@@ -1,0 +1,30 @@
+{
+  "slug": "compresso",
+  "name": "Compresso",
+  "provider": "Compresso",
+  "category": "art-design",
+  "description": "Compress PNG, JPEG and WebP images without visible quality loss in a single HTTPS request.",
+  "summary": "Visually lossless PNG, JPEG and WebP compression",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Free accounts get 100 compressions per UTC day with email sign-in and no credit card. Excess calls return 429 until 00:00 UTC. Supports PNG, JPEG and WebP up to 16 MB and 16 MP, server-side only, at up to 60 requests per minute, 1 in-flight plus 1 waiting, and 500 compressions per day per IP. Shared daily capacity can return 503.",
+  "docs": "https://compresso.space/developers",
+  "source": "https://compresso.space/developers",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/compress",
+    "GET /v1/usage",
+    "GET /v1/openapi.json"
+  ],
+  "tags": [
+    "image compression",
+    "image optimization",
+    "png",
+    "jpeg",
+    "webp"
+  ]
+}

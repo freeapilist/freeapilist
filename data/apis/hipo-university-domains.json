@@ -1,0 +1,25 @@
+{
+  "slug": "hipo-university-domains",
+  "name": "University Domains List API",
+  "provider": "Hipo",
+  "category": "open-data",
+  "description": "Search universities worldwide by name or country to retrieve their official domains and websites.",
+  "summary": "Search world university names and email domains.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free hosted search for small projects",
+  "terms": "Free keyless access is sponsored by Hipo for small projects under the MIT license, with no stated numeric quota. The hosted endpoint runs over plain HTTP only (port 443 refuses connections); self-host the API or download the GitHub JSON dataset for large or HTTPS workloads.",
+  "docs": "https://github.com/Hipo/university-domains-list-api",
+  "source": "https://github.com/Hipo/university-domains-list",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /search"
+  ],
+  "tags": [
+    "universities",
+    "education",
+    "domains",
+    "higher education"
+  ]
+}

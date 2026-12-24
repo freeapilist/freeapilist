@@ -1,0 +1,28 @@
+{
+  "slug": "path-of-exile",
+  "name": "Path of Exile",
+  "provider": "Grinding Gear Games",
+  "category": "games",
+  "description": "Retrieve hourly Path of Exile 1 and Path of Exile 2 Currency Exchange market digests across PC, Xbox, and Sony realms via Grinding Gear Games' public CDN API.",
+  "summary": "Fetch Path of Exile 1 and 2 currency market digests",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free public CDN; OAuth paused",
+  "terms": "The public Currency Exchange CDN API (web.poecdn.com) is free and keyless with historical hourly digests and no fixed numeric quota; OAuth 2.1 endpoints (api.pathofexile.com) for profiles, characters, leagues, and stashes remain unavailable to new developers while app registrations are paused. Grinding Gear Games forbids using its IP to generate commercial revenue, enforces dynamic rate limits, and requires a visible non-affiliation disclaimer.",
+  "docs": "https://www.pathofexile.com/developer/docs/reference",
+  "source": "https://www.pathofexile.com/developer/docs",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/currency-exchange",
+    "GET /api/currency-exchange/{id}",
+    "GET /api/currency-exchange/{realm}",
+    "GET /api/currency-exchange/{realm}/{id}"
+  ],
+  "tags": [
+    "path of exile",
+    "poe2",
+    "game economy",
+    "currency exchange"
+  ]
+}

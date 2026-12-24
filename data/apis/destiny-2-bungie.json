@@ -1,0 +1,30 @@
+{
+  "slug": "destiny-2-bungie",
+  "name": "Destiny 2 API",
+  "provider": "Bungie",
+  "category": "games",
+  "description": "Query Destiny 2 static game manifests, item definitions, player profiles, character progression, and clan data through the Bungie.Net Platform API.",
+  "summary": "Destiny 2 manifests, profiles, and clan data",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free API key; up to 10 apps (throttled)",
+  "terms": "Free X-API-Key issued on application registration at Bungie.net (up to 10 apps per account, no credit card or paid API tiers). OAuth 2.0 is required for private inventory and write actions. Bungie enforces dynamic server throttling with no custom rate-limit increases. Governed by Bungie.net Terms of Use and IP guidelines; verify commercial rules before monetizing.",
+  "docs": "https://bungie-net.github.io/multi/index.html",
+  "source": "https://github.com/Bungie-net/api/wiki/Bungie.net-Application-Portal",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /Platform/Destiny2/Manifest/",
+    "GET /Platform/Destiny2/Manifest/{entityType}/{hashIdentifier}/",
+    "POST /Platform/Destiny2/SearchDestinyPlayerByBungieName/{membershipType}/",
+    "GET /Platform/Destiny2/{membershipType}/Profile/{destinyMembershipId}/",
+    "GET /Platform/Destiny2/{membershipType}/Profile/{destinyMembershipId}/Character/{characterId}/"
+  ],
+  "tags": [
+    "destiny",
+    "destiny 2",
+    "bungie",
+    "game data",
+    "gaming"
+  ]
+}

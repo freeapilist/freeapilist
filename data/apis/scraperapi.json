@@ -1,0 +1,27 @@
+{
+  "slug": "scraperapi",
+  "name": "ScraperAPI",
+  "provider": "ScraperAPI",
+  "category": "development",
+  "description": "Fetch authorized public web pages as HTML, Markdown, or parsed JSON with managed proxies and retries.",
+  "summary": "Fetch authorized pages as HTML, Markdown, or JSON",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 credits / month",
+  "terms": "New accounts start with a 7-day 5,000-credit trial and continue on the permanent Free Plan with 1,000 API credits per month and 5 concurrent threads, no credit card required. Unused credits do not roll over, pay-as-you-go is unavailable on Free, and requests pause when credits run out. Credit cost varies by domain and parameters.",
+  "docs": "https://docs.scraperapi.com/synchronous-apis/using-the-api-endpoint",
+  "source": "https://www.scraperapi.com/pricing/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /",
+    "POST /jobs",
+    "GET /account/urlcost"
+  ],
+  "tags": [
+    "web scraping",
+    "html extraction",
+    "markdown",
+    "structured data"
+  ]
+}

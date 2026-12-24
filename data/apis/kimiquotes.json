@@ -1,0 +1,29 @@
+{
+  "slug": "kimiquotes",
+  "name": "KimiQuotes API",
+  "provider": "Alex Raskin",
+  "category": "entertainment",
+  "description": "Fetch random, yearly, unstamped, or ID-addressed team radio and interview quotes from Formula 1 driver Kimi Raikkonen.",
+  "summary": "Kimi Raikkonen F1 team radio & interview quotes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public JSON API",
+  "terms": "Free keyless JSON API hosted on Cloudflare Pages (deployed from the MIT-licensed KimiQuotes project originally created by Seth Morenos) with no published request quota. Some team radio quotes contain strong language; check audience suitability and quotation rights before commercial use.",
+  "docs": "https://kimiquotes.pages.dev/docs",
+  "source": "https://github.com/alexraskin/kimiquotes",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/quote",
+    "GET /api/quote/{id}",
+    "GET /api/quotes",
+    "GET /api/quotes/{year}",
+    "GET /api/quotes/unstamped"
+  ],
+  "tags": [
+    "quotes",
+    "formula 1",
+    "motorsport",
+    "humor"
+  ]
+}

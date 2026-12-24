@@ -1,0 +1,32 @@
+{
+  "slug": "nasa-ads",
+  "name": "NASA ADS",
+  "provider": "Smithsonian Astrophysical Observatory",
+  "category": "science",
+  "description": "Search astrophysics, astronomy and physics literature, citation metrics and bibliographic exports from NASA ADS.",
+  "summary": "Astrophysics paper search, metrics and citations.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "terms": "Free registration grants a personal Bearer token (sent in the Authorization header) with 5,000 regular requests per day resetting at midnight UTC (bigquery is limited to about 100/day; increases may be requested by email). Redistribution, mass downloads, and commercial reuse of publisher-copyrighted abstracts are restricted, and specific publishers prohibit AI training.",
+  "docs": "https://ui.adsabs.harvard.edu/help/api/api-docs.html",
+  "source": "https://ui.adsabs.harvard.edu/help/policies/rate-limits",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/search/query",
+    "POST /v1/search/bigquery",
+    "POST /v1/metrics",
+    "GET /v1/export/bibtex/{bibcode}",
+    "POST /v1/export/bibtex"
+  ],
+  "tags": [
+    "astronomy",
+    "astrophysics",
+    "citations",
+    "research papers",
+    "bibliography"
+  ]
+}

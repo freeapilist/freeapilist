@@ -1,0 +1,32 @@
+{
+  "slug": "stoat",
+  "name": "Stoat",
+  "provider": "Revolt Platforms Ltd",
+  "category": "social",
+  "description": "Build chat bots and integrations for servers, channels, and messages on Stoat (formerly Revolt).",
+  "summary": "Open-source hosted chat & bot REST API (ex-Revolt)",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "10 seconds"
+  },
+  "terms": "Stoat is a free, donation-funded open-source hosted chat platform with no API fees (up to 5 bots per standard account). Node metadata at GET / needs no auth; bot and user routes use an X-Bot-Token or X-Session-Token header. Fixed-window 10-second rate-limit buckets allow 20 requests on default and user routes, 15 on channels, 10 on bots and message sends, and 5 on servers, with HTTP 429 retry_after responses.",
+  "docs": "https://developers.stoat.chat/",
+  "source": "https://developers.stoat.chat/developers/api/ratelimits",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /",
+    "GET /users/@me",
+    "GET /bots/@me",
+    "GET /channels/{target}/messages",
+    "POST /channels/{target}/messages"
+  ],
+  "tags": [
+    "chat",
+    "revolt",
+    "bots",
+    "messaging",
+    "open source"
+  ]
+}

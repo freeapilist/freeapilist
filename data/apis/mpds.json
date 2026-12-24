@@ -1,0 +1,28 @@
+{
+  "slug": "mpds",
+  "name": "Materials Platform for Data Science",
+  "provider": "Materials Platform for Data Science OÜ",
+  "category": "science",
+  "description": "Retrieve open crystalline structures, physical properties and phase diagrams from the PAULING FILE inorganic materials database.",
+  "summary": "Open inorganic materials and phase diagram data.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free open data subsets",
+  "terms": "Logging into a free MPDS account grants an API key (sent in the Key request header) to retrieve open CC BY 4.0 subsets (ML, ab initio, and 3D phase diagrams) at no cost under an automatically renewing annual license, with HTTP 429 rate throttling. OPTIMADE metadata and structure routes are also publicly reachable. Proprietary PAULING FILE data requires a paid SLA, and sublicensing or third-party service-bureau use of the API is prohibited.",
+  "docs": "https://mpds.io/developer/",
+  "source": "https://mpds.io/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v0/download/facet",
+    "GET /v1/info",
+    "GET /v1/structures"
+  ],
+  "tags": [
+    "materials science",
+    "chemistry",
+    "crystallography",
+    "optimade",
+    "inorganic compounds"
+  ]
+}

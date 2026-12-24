@@ -1,0 +1,27 @@
+{
+  "slug": "receitaws",
+  "name": "ReceitaWS",
+  "provider": "LEADS2B",
+  "category": "government",
+  "description": "Look up cached Brazilian company registration details, CNAE business activities, legal status, and headquarters information by CNPJ.",
+  "summary": "Cached Brazilian CNPJ company lookups (3/min)",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 3,
+    "period": "minute"
+  },
+  "terms": "Free keyless Public API allows up to 3 requests per minute (HTTP 429 above limit) with no account or credit card required. Returns cached CNPJ records only (HTTP 504 if uncached). Terms limit returned data to the user's own benefit and prohibit commercializing or reselling it; real-time lookups and commercial access require a paid plan.",
+  "docs": "https://developers.receitaws.com.br/",
+  "source": "https://receitaws.com.br/terms.pdf",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/cnpj/{cnpj}"
+  ],
+  "tags": [
+    "brazil",
+    "cnpj",
+    "companies",
+    "registry"
+  ]
+}

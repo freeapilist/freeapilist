@@ -1,0 +1,30 @@
+{
+  "slug": "mygene-info",
+  "name": "MyGene.info",
+  "provider": "The Scripps Research Institute",
+  "category": "science",
+  "description": "Query and retrieve weekly updated gene annotations across thousands of species by symbol, Ensembl ID or Entrez gene ID.",
+  "summary": "Gene query and annotation lookups across species.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access",
+  "terms": "Free public access with no API key or registration required; no fixed numeric rate limit is published, and batch queries are supported via POST (up to 1,000 hits per query term and 100,000 per batch request). Underlying third-party data sources retain their own copyright and reuse terms.",
+  "docs": "https://docs.mygene.info/en/latest/",
+  "source": "https://mygene.info/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v3/query",
+    "POST /v3/query",
+    "GET /v3/gene/{id}",
+    "POST /v3/gene",
+    "GET /v3/metadata"
+  ],
+  "tags": [
+    "genomics",
+    "genetics",
+    "bioinformatics",
+    "biology",
+    "annotations"
+  ]
+}

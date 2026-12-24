@@ -1,0 +1,25 @@
+{
+  "slug": "bedrijfsdata-bag",
+  "name": "Bedrijfsdata BAG API",
+  "provider": "Bedrijfsdata.nl",
+  "category": "geolocation",
+  "description": "Look up Dutch street addresses, municipalities, coordinates and building details by postal code and house number.",
+  "summary": "Free Dutch postcode and BAG address API",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access (no SLA)",
+  "terms": "Provided free over HTTPS without an API key at free.bedrijfsdata.nl (the successor host redirected from postcodedata.nl). Offered as is without uptime guarantee, SLA or support, at your own risk; Bedrijfsdata.nl may modify or discontinue unpaid access and monitors endpoints for misuse.",
+  "docs": "https://www.bedrijfsdata.nl/bedrijfsdata-apis/bag-api/",
+  "source": "https://www.bedrijfsdata.nl/bedrijfsdata-apis/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1.1/bag"
+  ],
+  "tags": [
+    "netherlands",
+    "dutch postcodes",
+    "bag addresses",
+    "geocoding"
+  ]
+}

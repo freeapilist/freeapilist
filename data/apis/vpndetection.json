@@ -1,0 +1,30 @@
+{
+  "slug": "vpndetection",
+  "name": "VPNDetection",
+  "provider": "VPNDetection",
+  "category": "security",
+  "description": "Classify IPv4 and IPv6 addresses for VPN, Tor, privacy relay, anycast, country, ASN, and reverse DNS metadata.",
+  "summary": "Detect VPN, Tor, and relay IP addresses",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 50000,
+    "period": "month"
+  },
+  "terms": "The free plan includes 50,000 single-IP lookups per month with no credit card required; calls past the quota return HTTP 429 until reset with no overage billing. Free responses include VPN, Tor, relay, anycast, bogon, country, ASN, and hostname fields (batch calls and proxy or hosting flags require paid plans). Commercial use is allowed, but outputs may not be resold, redistributed, used in a competing IP service, or used to profile individuals.",
+  "docs": "https://docs.vpndetection.io/api",
+  "source": "https://vpndetection.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /{ip}",
+    "GET /myip",
+    "GET /api/v1/entitlement",
+    "GET /api/v1/database/list"
+  ],
+  "tags": [
+    "vpn detection",
+    "ip intelligence",
+    "tor detection",
+    "network security"
+  ]
+}

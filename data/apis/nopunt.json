@@ -1,0 +1,39 @@
+{
+  "slug": "nopunt",
+  "name": "NoPunt",
+  "provider": "NoPunt",
+  "category": "sports",
+  "description": "Read weekly and historical NFL picks with final scores, EPA power rankings, player stat leaders and win-probability feeds.",
+  "summary": "Free NFL picks, EPA rankings, stats and scores",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Public JSON endpoints (no auth, open CORS, 60 req/min shown in docs) and the read-only MCP endpoint at POST /api/mcp are free for personal, research and non-commercial use; commercial use in a paid product requires written permission. Credit nopunt.com with a link back; underlying nflverse data requires CC BY 4.0 attribution. Do not scrape outside documented endpoints, resell data standalone, or redistribute odds/lines as a feed or dataset. 21+ only; Pro endpoints (/api/fantasy.json, /api/player-props.json and CSV exports) require a paid subscription.",
+  "docs": "https://www.nopunt.com/docs",
+  "source": "https://www.nopunt.com/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/picks.json",
+    "GET /api/picks/{season}/{week}.json",
+    "GET /api/stats.json",
+    "GET /api/teams.json",
+    "GET /api/team/{abbr}",
+    "GET /api/power-rankings.json",
+    "GET /api/players.json",
+    "GET /api/nextgen.json",
+    "GET /api/advanced-stats.json",
+    "GET /api/playoff-odds.json",
+    "GET /api/live-wp.json",
+    "GET /api/health"
+  ],
+  "tags": [
+    "nfl",
+    "american football",
+    "predictions",
+    "analytics",
+    "scores"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "db-openboards",
+  "name": "DB OpenBoards",
+  "provider": "Deutsche Bahn",
+  "category": "transport",
+  "description": "Retrieve planned and real-time arrival and departure boards for German passenger rail stations operated by DB InfraGO.",
+  "summary": "Live German rail arrivals and departures",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "Free DB API Marketplace plan (24/7 operation, no SLA/service hours, 10 requests per second; no paid card required). Subject to DB API Marketplace terms and Web-Bahnhofstafel (WBT) terms, whose section IV prohibits commercial reproduction or redistribution without prior written consent (separate OSM contributor note applies). Replaces the legacy Timetables API.",
+  "docs": "https://developer-docs.deutschebahn.com/doku/apis/Open-API-Baustein-OpenBoards-14071662",
+  "source": "https://developers.deutschebahn.com/db-api-marketplace/apis/product/open-boards",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /arrivals",
+    "POST /departures"
+  ],
+  "tags": [
+    "germany",
+    "rail",
+    "timetables",
+    "deutsche bahn",
+    "public transport"
+  ]
+}

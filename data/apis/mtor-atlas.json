@@ -1,0 +1,35 @@
+{
+  "slug": "mtor-atlas",
+  "name": "Oliver's mTOR Atlas",
+  "provider": "Oliver's mTOR Atlas",
+  "category": "science",
+  "description": "Read curated mTOR signaling studies, molecular entities, evidence-graded pathway relations, and open research questions as static JSON.",
+  "summary": "Curated mTOR pathway studies and relations",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public access (fair use)",
+  "terms": "Free public read-only static JSON access with no API key or account. Data and text are licensed under CC BY 4.0, allowing commercial reuse with attribution to Oliver's mTOR Atlas. Subject to fair-use traffic limits; download bulk exports for heavy automated analysis. Informational research corpus only, not medical advice.",
+  "docs": "https://mtor-atlas.org/api/",
+  "source": "https://mtor-atlas.org/terms/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/meta.json",
+    "GET /api/v1/studies.json",
+    "GET /api/v1/studies/{sid}.json",
+    "GET /api/v1/entities.json",
+    "GET /api/v1/entities/{id}.json",
+    "GET /api/v1/relations.json",
+    "GET /api/v1/relations/{id}.json",
+    "GET /api/v1/questions.json",
+    "GET /api/v1/authors.json",
+    "GET /api/v1/search-index.json"
+  ],
+  "tags": [
+    "biology",
+    "mtor",
+    "pathways",
+    "research",
+    "open science"
+  ]
+}

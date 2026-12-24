@@ -1,0 +1,25 @@
+{
+  "slug": "cloudflare-trace",
+  "name": "Cloudflare Trace",
+  "provider": "Cloudflare",
+  "category": "development",
+  "description": "Inspect client IP address, country code, Cloudflare edge data center, HTTP protocol, and TLS details from Cloudflare's trace endpoint.",
+  "summary": "Caller IP, edge PoP, and TLS trace metadata",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public keyless diagnostic endpoint",
+  "terms": "Public keyless endpoint managed by Cloudflare on Cloudflare-proxied domains (including one.one.one.one). Cloudflare documents /cdn-cgi/trace for connection troubleshooting with no published rate limit or commercial API SLA, and response fields may change without notice.",
+  "docs": "https://developers.cloudflare.com/fundamentals/reference/cdn-cgi-endpoint/",
+  "source": "https://developers.cloudflare.com/fundamentals/reference/cdn-cgi-endpoint/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /cdn-cgi/trace"
+  ],
+  "tags": [
+    "diagnostics",
+    "ip lookup",
+    "tls",
+    "cloudflare"
+  ]
+}
