@@ -1,4 +1,4 @@
-import { matches, type SearchRow } from "./directory"
+import { bestFirst, matches, parseSearch, type SearchRow } from "./directory"
 export function initDirectory(
   saved: () => string[],
   read: (key: string) => string | null,
@@ -48,11 +48,12 @@ export function initDirectory(
     }
     const active = !!(filter.q || filter.auth || filter.commercial || min || known.checked)
     for (const promotion of promotions) promotion.hidden = active
-    const visible = selected.filter(
-      (r) => (!known.checked || r.row.quota) && matches(r.row, filter),
+    const query = parseSearch(filter.q)
+    let visible = selected.filter(
+      (r) => (!known.checked || r.row.quota) && matches(r.row, filter, query.required),
     )
-    if (sort.value !== "reviewed")
-      visible.sort((a, b) => (sort.value === "az" ? 1 : -1) * a.name.localeCompare(b.name, "en"))
+    if (sort.value === "reviewed") visible = bestFirst(visible, query)
+    else visible.sort((a, b) => (sort.value === "az" ? 1 : -1) * a.name.localeCompare(b.name, "en"))
     const batch = visible.slice(0, size)
     for (const { el } of rows) el.hidden = true
     for (const { el } of batch) el.hidden = false
