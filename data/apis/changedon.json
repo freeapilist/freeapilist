@@ -1,0 +1,29 @@
+{
+  "slug": "changedon",
+  "name": "ChangedOn",
+  "provider": "ChangedOn",
+  "category": "open-data",
+  "description": "Find which rows were added, changed or removed in a public register, and on which day.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "Calls are counted per IP address, up to 1,000 an hour and 3,000 a day, with 100 rows per call. Whole-table files are limited to 30 an hour and 60 a day. Each source keeps the license of its publisher, and bulk copies of the change history need a written agreement.",
+  "docs": "https://changedon.com/agents/",
+  "source": "https://changedon.com/legal/",
+  "reviewed": "2026-12-24",
+  "endpoints": [
+    "GET /api/v1/search_changes",
+    "GET /api/v1/list_sources",
+    "GET /api/v1/check_value_presence"
+  ],
+  "tags": [
+    "public registers",
+    "change history",
+    "open data",
+    "regulators"
+  ],
+  "summary": "Daily changes in public registers."
+}
