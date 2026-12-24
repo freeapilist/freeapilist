@@ -1,14 +1,14 @@
 {
   "category": "development",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "auth": "oauth",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
   "slug": "firebase-firestore",
   "name": "Cloud Firestore",
   "provider": "Google",
   "description": "Read and update documents in a Firebase project’s cloud database.",
-  "terms": "Firebase’s Spark plan needs no payment details. One database per project gets 1 GiB of storage. Daily limits are 50,000 reads, 20,000 writes and 20,000 deletes.",
+  "terms": "Firebase’s Spark plan needs no payment details. One database per project gets 1 GiB of storage. Daily limits are 50,000 reads, 20,000 writes and 20,000 deletes. Business use in your own app is allowed, but you may not resell Firestore or split projects to get around the limits.",
   "docs": "https://firebase.google.com/docs/firestore/reference/rest/v1/projects.databases.documents/get",
   "source": "https://firebase.google.com/docs/firestore/quotas",
   "endpoints": [

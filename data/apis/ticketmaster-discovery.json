@@ -10,10 +10,10 @@
     "limit": 5000,
     "period": "day"
   },
-  "terms": "The default daily limit is 5,000 calls. The FAQ lists two calls per second and the Discovery guide lists five. Start with two and check your key’s limits. Revenue-generating uses need separate permission.",
+  "terms": "New developer accounts are only for businesses and organizations. Ticketmaster reviews each request and does not approve personal email addresses or personal, school or hobby projects. The default limit is 5,000 calls a day. The FAQ lists two calls per second and the Discovery guide lists five, so start with two. Uses that earn money need separate permission.",
   "docs": "https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/",
   "source": "https://developer.ticketmaster.com/support/faq/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /discovery/v2/events.json",
     "GET /discovery/v2/venues.json",

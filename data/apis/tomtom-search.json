@@ -5,15 +5,15 @@
   "category": "geolocation",
   "description": "Find addresses, landmarks and businesses using a partially typed search.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": {
     "limit": 2500,
     "period": "month"
   },
-  "terms": "The standard Search API includes 2,500 monthly requests. TomTom prices its newer Places Search endpoints separately, each with its own allowance.",
+  "terms": "The free plan includes 2,500 Search API requests a month and needs no payment card. After that, requests stop until the next month unless you add prepaid credit. TomTom’s terms allow free use only for internal evaluation and testing, although its FAQ says that you may build commercial apps. Ask TomTom before you launch a commercial app. For new projects TomTom recommends its Places Search API, which has its own free limits.",
   "docs": "https://docs.tomtom.com/search-api/documentation/search-service/fuzzy-search",
   "source": "https://docs.tomtom.com/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /search/2/search/{query}.json"
   ],

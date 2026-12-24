@@ -1,7 +1,7 @@
 {
   "category": "productivity",
-  "reviewed": "2026-12-11",
-  "auth": "oauth",
+  "reviewed": "2026-12-24",
+  "auth": "key",
   "commercial": "unknown",
   "quota": {
     "limit": 180,
@@ -11,7 +11,7 @@
   "name": "Notion API",
   "provider": "Notion",
   "description": "Read page properties and connect applications to a Notion workspace.",
-  "terms": "Free workspaces allow 180 requests per minute per connection. A separate workspace limit applies across connections. Access is limited by the granted permissions.",
+  "terms": "Free workspaces allow 180 requests per minute per connection. A separate workspace limit applies across connections. A free workspace also has a limit for new blocks. With two or more members it is 1,000 blocks in total. With one member it is 5,000 if the workspace was created on or after 23 November 2026, and older ones have no limit. Deleting blocks does not give them back. Three days after the limit is reached, an internal connection can still read and edit, but it can no longer add content. Calls with a personal access token are not affected. Access is limited by the granted permissions.",
   "docs": "https://developers.notion.com/reference/retrieve-a-page",
   "source": "https://developers.notion.com/reference/request-limits",
   "endpoints": [

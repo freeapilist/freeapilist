@@ -5,13 +5,13 @@
   "category": "authentication",
   "description": "Add hosted sign-in to an app and discover its OpenID Connect settings.",
   "auth": "account",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": null,
   "allowance": "25,000 monthly active users",
-  "terms": "An Auth0 account includes 25,000 monthly active users at no charge. The standard domain needs no payment card. Custom domains require card verification. Higher usage requires choosing a paid plan.",
+  "terms": "The Free plan includes 25,000 monthly active users and needs no payment card. Custom domains require card verification. Okta’s contract treats the Free plan like a trial for evaluation. Okta can change or end it at any time, and you may not resell it. Auth0 removes free tenants that stay inactive for 150 days. Higher usage requires choosing a paid plan.",
   "docs": "https://auth0.com/docs/get-started/applications/configure-applications-with-oidc-discovery",
   "source": "https://auth0.com/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /.well-known/openid-configuration"
   ],

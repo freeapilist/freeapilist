@@ -1,14 +1,14 @@
 {
   "category": "cryptocurrency",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": null,
   "slug": "kraken-market-data",
   "name": "Kraken Market Data",
   "provider": "Kraken",
   "description": "Get current crypto prices, order book depth and recent market activity.",
-  "terms": "Public REST market data needs no Kraken account. Kraken recommends at most one request per second. Limits are tracked by IP, and also by currency pair for trades and candles.",
+  "terms": "Public REST market data needs no Kraken account. Kraken recommends at most one request per second. Limits are tracked by IP, and also by currency pair for trades and candles. Commercial use of the data needs prior permission from Kraken.",
   "docs": "https://support.kraken.com/articles/360000919986-public-endpoint-examples-you-can-try-them-directly-in-a-web-browser-",
   "source": "https://support.kraken.com/articles/360000919986-public-endpoint-examples-you-can-try-them-directly-in-a-web-browser-",
   "endpoints": [

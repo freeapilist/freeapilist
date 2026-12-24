@@ -7,13 +7,13 @@
   "auth": "key",
   "commercial": "unknown",
   "quota": {
-    "limit": 60,
-    "period": "minute"
+    "limit": 250,
+    "period": "month"
   },
-  "terms": "A free key includes 250 checks each month across email and phone validation. The rate limit applies per key. Email checks cover syntax and provider signals without contacting the mailbox. Extra credits are prepaid.",
+  "terms": "A free key includes 250 checks each month across email and phone validation, with up to 60 requests per minute per key. Email checks cover syntax and provider signals without contacting the mailbox. Extra credits are prepaid.",
   "docs": "https://contactlint.com/docs",
   "source": "https://contactlint.com/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "POST /v1/email/validate"
   ],

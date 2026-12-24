@@ -5,13 +5,13 @@
   "category": "government",
   "description": "Search Irish public sector datasets by topic, publisher or keyword.",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
   "allowance": "Keyless metadata search",
-  "terms": "The open discovery API exposes metadata and links to resources. Use result limits and follow each publisher’s license for the actual files.",
+  "terms": "The open discovery API exposes metadata and links to resources. The standard license (CC BY 4.0) allows commercial reuse with credit, but some datasets differ. Use result limits and follow each publisher’s license for the actual files.",
   "docs": "https://data.gov.ie/pages/developers",
   "source": "https://data.gov.ie/api/3/action/package_search?rows=1",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/3/action/package_search",
     "GET /api/3/action/tag_list"

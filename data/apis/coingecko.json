@@ -4,16 +4,16 @@
   "provider": "CoinGecko",
   "category": "finance",
   "description": "Check cryptocurrency prices in multiple currencies by coin ID or symbol.",
-  "auth": "key",
+  "auth": "none",
   "commercial": "restricted",
   "quota": {
-    "limit": 10000,
-    "period": "month"
+    "limit": 5,
+    "period": "minute"
   },
-  "terms": "The free Demo plan requires attribution and permits 100 calls per minute. Commercial licensing starts on paid plans.",
-  "docs": "https://docs.coingecko.com/demo/reference/simple-price",
+  "terms": "Calls work without a key or account, at about five per minute per IP address. This limit changes with server load. Calls without a key are meant for tests, not for production. A free Demo key allows 10,000 calls per month and 100 per minute. Show attribution to CoinGecko. Commercial licensing starts on paid plans.",
+  "docs": "https://docs.coingecko.com/docs/keyless-public-api",
   "source": "https://www.coingecko.com/en/api/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/v3/simple/price"
   ],

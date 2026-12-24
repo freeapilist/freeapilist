@@ -5,13 +5,13 @@
   "category": "government",
   "description": "Find municipal datasets, descriptions and resource links for Gdańsk.",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
   "allowance": "Public city catalog",
-  "terms": "Anonymous search is available through the city’s CKAN portal. Check the reuse terms attached to each resource. The portal gives no fixed request quota.",
+  "terms": "Anonymous search is available through the city’s CKAN portal. The city allows free reuse if you name the source and the date you got the data, unless a dataset says otherwise. The portal gives no fixed request quota.",
   "docs": "https://ckan.multimediagdansk.pl/en",
   "source": "https://ckan.multimediagdansk.pl/api/3/action/package_search?rows=0",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/3/action/package_search"
   ],

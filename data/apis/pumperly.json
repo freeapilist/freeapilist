@@ -3,17 +3,19 @@
   "name": "Pumperly",
   "provider": "Pumperly",
   "category": "transport",
-  "description": "Read country totals for the fuel stations and price observations in Pumperly.",
+  "description": "Find fuel stations with their latest prices and read totals by country.",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": null,
-  "allowance": "Free station statistics",
-  "terms": "The public instance serves aggregate GET requests without login. Cache responses. Some other examples require a self-hosted service.",
+  "allowance": "Free station and price data",
+  "terms": "The public instance answers GET requests without login. Cache responses. Commercial redistribution of the data needs permission. Automated scraping and bulk downloads are not allowed, and some source data is for non-commercial use only. Some other examples require a self-hosted service.",
   "docs": "https://geiserx.github.io/Pumperly/reference/api/",
   "source": "https://pumperly.com/api/stats",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
-    "GET /api/stats"
+    "GET /api/stats",
+    "GET /api/stations/nearest",
+    "GET /api/stations"
   ],
   "tags": [
     "fuel",

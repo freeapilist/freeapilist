@@ -5,15 +5,15 @@
   "category": "geolocation",
   "description": "Search public venues and business locations by name and category.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": {
     "limit": 500,
     "period": "month"
   },
-  "terms": "The first 500 Places Pro calls each month are free. Premium fields and other endpoint classes use separate rates. Higher volumes are metered, so check field selection and billing before scaling.",
+  "terms": "The first 500 Places Pro calls each month are free. You may use the data in your own apps and websites, also commercially, but you must credit Foursquare. Do not cache results, except place IDs and photo IDs. Premium fields and other endpoint classes use separate rates. Higher volumes are metered, so check field selection and billing before scaling.",
   "docs": "https://docs.foursquare.com/fsq-developers-places/reference/place-search",
   "source": "https://foursquare.com/pricing/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /places/search"
   ],

@@ -1,4 +1,4 @@
-# FreeAPIList — 1,600+ Free APIs and Public APIs
+# FreeAPIList — 1,900+ Free APIs and Public APIs
 
 **[Browse free APIs at freeapilist.dev](https://freeapilist.dev/)** · [All categories](https://freeapilist.dev/categories/) · [Project ideas](https://freeapilist.dev/collections/) · [JSON catalog](https://freeapilist.dev/api/v1/apis.json) · [Submit an API](https://freeapilist.dev/submit/) · [Discussions](https://github.com/freeapilist/freeapilist/discussions)
 

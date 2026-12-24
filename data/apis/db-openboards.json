@@ -11,7 +11,7 @@
     "limit": 10,
     "period": "second"
   },
-  "terms": "Free DB API Marketplace plan (24/7 operation, no SLA/service hours, 10 requests per second; no paid card required). Subject to DB API Marketplace terms and Web-Bahnhofstafel (WBT) terms, whose section IV prohibits commercial reproduction or redistribution without prior written consent (separate OSM contributor note applies). Replaces the legacy Timetables API.",
+  "terms": "Free DB API Marketplace plan with 10 requests per second and no payment card. It runs around the clock, without guaranteed service. Subject to the DB API Marketplace terms and the Web-Bahnhofstafel (WBT) terms, whose section IV prohibits commercial reproduction or redistribution without prior written consent. A separate note covers data from OpenStreetMap contributors. Replaces the legacy Timetables API.",
   "docs": "https://developer-docs.deutschebahn.com/doku/apis/Open-API-Baustein-OpenBoards-14071662",
   "source": "https://developers.deutschebahn.com/db-api-marketplace/apis/product/open-boards",
   "reviewed": "2026-12-19",

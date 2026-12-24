@@ -1,17 +1,17 @@
 {
   "category": "food",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": {
-    "limit": 50,
-    "period": "hour"
+    "limit": 300,
+    "period": "day"
   },
   "slug": "racion",
   "name": "Racion",
   "provider": "Racion",
   "description": "Browse recipes, ingredient lists and grocery prices in Russian.",
-  "terms": "Public reads allow 50 requests per hour and 300 per day without a key. Modifying recipes or plans requires additional access.",
+  "terms": "Reading recipes and building plans works without a key for 50 requests per hour and 300 per day per IP. Only writing recipes needs a key, which the provider gives to its administrators. You may build a product on the API, but recipes and photos are licensed for personal, noncommercial use and the collection may not be published again.",
   "docs": "https://racion.app/developers",
   "source": "https://racion.app/developers",
   "endpoints": [

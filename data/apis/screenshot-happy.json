@@ -8,10 +8,10 @@
   "commercial": "unknown",
   "quota": null,
   "allowance": "200 screenshots / month",
-  "terms": "The free key allows ten requests per minute and 200 screenshots per month. Three monitored pages can be checked every six hours. Hitting a limit returns HTTP 429.",
+  "terms": "The free key allows ten requests per minute and 200 screenshots per month. All users together share 300 requests a day and two captures at a time. Three monitored pages can be checked every six hours. Hitting a limit returns HTTP 429.",
   "docs": "https://screenshot-api-production-ffd7.up.railway.app/docs",
   "source": "https://screenshot-api-production-ffd7.up.railway.app/docs",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /screenshot"
   ],

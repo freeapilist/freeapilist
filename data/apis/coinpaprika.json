@@ -10,10 +10,10 @@
     "limit": 20000,
     "period": "month"
   },
-  "terms": "Personal projects can use the public ticker endpoint without registration. The free allowance covers 20,000 calls each month.",
+  "terms": "Personal use only. No account or key is needed. The free plan allows 20,000 calls per month per IP address and 10 requests per second. It covers 2,000 assets and one year of daily prices. Show a “Powered by CoinPaprika” credit. Commercial use starts with a paid plan.",
   "docs": "https://docs.coinpaprika.com/",
   "source": "https://coinpaprika.com/api",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v1/tickers/{coin_id}"
   ],

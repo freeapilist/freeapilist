@@ -5,12 +5,12 @@
   "category": "ai",
   "description": "Generate text or analyze images and documents with Gemini models.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": null,
-  "terms": "The free tier covers input and output tokens on selected models. Request and token limits vary by model and project. Google may use free-tier content to improve its products.",
+  "terms": "The free tier covers input and output tokens on selected models. Request and token limits vary by model and project, and AI Studio shows yours. Business use is allowed, but an app with users in the EEA, Switzerland or the UK must use the paid tier. Google may use free-tier content to improve its products, so do not send personal or confidential data. Some projects must pass a check with a phone first.",
   "docs": "https://aistudio.google.com/api-reference/generate-content",
   "source": "https://aistudio.google.com/docs/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "POST /v1beta/models/{model}:generateContent",
     "POST /v1beta/models/{model}:streamGenerateContent"

@@ -10,10 +10,10 @@
     "limit": 5000,
     "period": "day"
   },
-  "terms": "The standard developer allowance is 5,000 calls per consumer key each day with a further cap of 1,000 per hour. Public tag searches accept an application key. Use a consistent user agent.",
+  "terms": "The standard developer allowance is 5,000 calls per consumer key each day with a further cap of 1,000 per hour. Public tag searches accept an application key. Use the same user agent for all requests. You may show posts inside your own app, and each post must name its blog, and its source if one is given. Do not store posts longer than three days. The license agreement forbids repackaging or reselling Tumblr content, including through your own API.",
   "docs": "https://github.com/tumblr/docs/blob/master/api.md",
   "source": "https://help.tumblr.com/knowledge-base/developer-resources/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v2/tagged"
   ],

@@ -1,18 +1,20 @@
 {
   "category": "art-design",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "auth": "none",
   "commercial": "allowed",
-  "quota": null,
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
   "slug": "paint-color-hq",
   "name": "Paint Color HQ",
   "provider": "Paint Color HQ",
   "description": "Find close paint matches across brands from a six-digit hex color.",
   "summary": "Cross-brand paint matching.",
-  "allowance": "10 matches per lookup",
-  "terms": "The open endpoint returns ten paint matches without a key. Display a visible link to Paint Color HQ on each page showing the results, including commercial applications. Expanded results require a paid plan.",
+  "terms": "The open endpoint returns ten paint matches without a key. Fair use is up to 1,000 requests a month, MCP calls included, so write to Paint Color HQ first if you need more. Commercial use is fine. Public pages that show the results need a visible, followed credit link to Paint Color HQ. Tools that stay behind a login need no credit. Paid RapidAPI plans return up to 50 matches and need no credit link.",
   "docs": "https://www.paintcolorhq.com/api",
-  "source": "https://www.paintcolorhq.com/blog/paint-color-matching-api",
+  "source": "https://www.paintcolorhq.com/terms",
   "endpoints": [
     "GET /api/color-match"
   ],

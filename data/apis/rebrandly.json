@@ -1,14 +1,15 @@
 {
   "category": "development",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
+  "allowance": "10 links per month",
   "slug": "rebrandly",
   "name": "Rebrandly",
   "provider": "Rebrandly",
   "description": "Manage short links and QR codes in a registered workspace.",
-  "terms": "The free account includes ten links and ten QR codes per month. Use an API key for the workspace. The link allowance counts creations even if links are later removed.",
+  "terms": "The free account includes ten links and ten QR codes per month. Use an API key for the workspace. The link allowance counts creations even if links are later removed. The pricing page lists 100 API calls a minute for the Free plan.",
   "docs": "https://developers.rebrandly.com/docs/get-started",
   "source": "https://www.rebrandly.com/pricing",
   "endpoints": [
@@ -19,6 +20,5 @@
     "short links",
     "qr codes",
     "branded urls"
-  ],
-  "allowance": "10 links per month"
+  ]
 }

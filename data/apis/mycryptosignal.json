@@ -5,15 +5,15 @@
   "category": "cryptocurrency",
   "description": "Fetch tracked cryptocurrency prices and published market news by category.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": {
     "limit": 15000,
     "period": "month"
   },
-  "terms": "The no-card free plan has additional limits of 60 requests per minute and 1,000 per day. Send the key in a request header. A redistribution license is listed on Enterprise.",
+  "terms": "The no-card free plan has additional limits of 60 requests per minute and 1,000 per day. Send the key in a request header. Show a visible credit with a link to mycryptosignal.com. Resale, redistribution and commercial use of the data need a written agreement.",
   "docs": "https://mycryptosignal.com/api/",
   "source": "https://mycryptosignal.com/api/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/prices",
     "GET /api/news"

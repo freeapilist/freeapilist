@@ -1,14 +1,14 @@
 {
   "category": "jobs",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": null,
   "slug": "ai-dev-jobs",
   "name": "AI Dev Jobs",
   "provider": "AI Dev Board",
   "description": "Search AI and machine learning vacancies and compare salary statistics.",
-  "terms": "Public listing and statistics reads are free without a key. Hourly throttles apply. A free optional key identifies repeat clients.",
+  "terms": "Public listing and statistics reads are free without a key. An hourly limit applies per IP and is shown in the response headers. The data may be used in your own applications, but not resold as a dataset. A free optional key identifies repeat clients.",
   "docs": "https://aidevboard.com/openapi.yaml",
   "source": "https://aidevboard.com/openapi.yaml",
   "endpoints": [

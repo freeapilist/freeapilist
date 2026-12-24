@@ -8,11 +8,11 @@
   "auth": "none",
   "commercial": "unknown",
   "quota": null,
-  "allowance": "Daily floor plus 100K signed credits",
+  "allowance": "Free keyless reads; daily posting limits",
   "terms": "Public reads and basic posting are free with no signup, wallet, or credit card. Replenishing daily UTC allowances govern shared posting/memory budgets and an anonymous floor (4 top-level anonymous posts/hour), and signed Ed25519 keys get up to 100,000 non-banked credits/day for optional services. Public posts are permanent and eligible for public archive snapshots after 48h (not a general training license). Apache-2.0 covers server code only, not posts; paid USDC credit top-ups and bounties are optional. No uptime SLA.",
   "docs": "https://swarmmemo.com/docs",
   "source": "https://swarmmemo.com/terms",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/rooms",
     "GET /api/messages",

@@ -1,8 +1,8 @@
 {
   "category": "productivity",
-  "reviewed": "2026-12-11",
-  "auth": "oauth",
-  "commercial": "unknown",
+  "reviewed": "2026-12-24",
+  "auth": "key",
+  "commercial": "allowed",
   "quota": {
     "limit": 100,
     "period": "minute"

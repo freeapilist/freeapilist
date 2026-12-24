@@ -8,10 +8,10 @@
   "commercial": "unknown",
   "quota": null,
   "allowance": "5 GB shared Microsoft storage",
-  "terms": "A free personal Microsoft account includes 5 GB shared across OneDrive and other Microsoft services. Listing a folder uses delegated Files.Read permission. Microsoft Graph can throttle calls.",
+  "terms": "A free personal Microsoft account includes 5 GB shared across OneDrive and other Microsoft services. You must register an app in a Microsoft Entra tenant. Without a tenant you need a free Azure account, which asks for a phone number and a credit or debit card to check your identity. Listing a folder uses delegated Files.Read permission. Microsoft Graph can throttle calls.",
   "docs": "https://learn.microsoft.com/en-us/graph/api/driveitem-list-children?view=graph-rest-1.0",
   "source": "https://support.microsoft.com/en-us/onedrive/microsoft-storage-faqs",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v1.0/me/drive/items/{item-id}/children"
   ],

@@ -5,16 +5,14 @@
   "category": "development",
   "description": "Audit websites against 60 AI crawlers, validate robots.txt and JSON-LD schema, check content parity, and verify AI access permissions with signed receipts.",
   "summary": "AI crawler readiness and permission audit API",
-  "auth": "key",
+  "auth": "none",
   "commercial": "allowed",
-  "quota": {
-    "limit": 50,
-    "period": "month"
-  },
-  "terms": "Free plan ($0/month, no credit card required) includes 50 readiness checks per month and 1 API key sent in the x-api-key header, covering audit, permission, and file generator endpoints. Core audit endpoints and up to 25 permission checks per day per network also work anonymously without a key.",
+  "quota": null,
+  "allowance": "Audits keyless; 50 / month with a free key",
+  "terms": "The audit endpoints work without a key, with a rate limit that the provider does not publish as a number. Permission checks are free for now, 25 per day per network without a key. A free key (no credit card required, sent in the x-api-key header) adds the file generators, lifts the limit on permission checks and includes 50 readiness checks per month.",
   "docs": "https://www.crawlreadiness.com/mcp",
   "source": "https://www.crawlreadiness.com/pricing",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/check",
     "GET /api/permission",

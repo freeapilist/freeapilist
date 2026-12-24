@@ -118,4 +118,37 @@ export const collections = [
       },
     ],
   },
+  {
+    slug: "reddit-api-alternatives",
+    name: "Reddit API alternatives",
+    description:
+      "Read public discussions without a key. Reddit takes no new API apps, and its public API ends in March 2027.",
+    steps: [
+      {
+        slug: "lemmy",
+        label: "Follow communities",
+        text: "Lemmy works most like Reddit. Choose a server, list its communities, then read the active posts and their comments. Each server has its own rules and limits, so check them before you fetch often.",
+      },
+      {
+        slug: "hacker-news",
+        label: "Read whole comment threads",
+        text: "Start with the top story IDs. Each item names its replies in the kids field, so you can follow a thread down. Keep the items you have already read.",
+      },
+      {
+        slug: "stack-exchange",
+        label: "Find questions by tag",
+        text: "Choose a site such as Stack Overflow and pass a tag. Without a key, one IP address gets 300 requests a day. Wait when a response contains a backoff value.",
+      },
+      {
+        slug: "bluesky",
+        label: "Watch public feeds",
+        text: "Use the public host to read feeds, accounts and the replies to a post. Searching for posts needs a sign-in, so follow a few good feeds instead.",
+      },
+      {
+        slug: "dev-community",
+        label: "Add developer articles",
+        text: "List articles by tag, then use the article ID to read the comments. Send the Forem v1 Accept header to get the current response format.",
+      },
+    ],
+  },
 ]

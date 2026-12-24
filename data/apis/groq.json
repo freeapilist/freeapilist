@@ -5,12 +5,12 @@
   "category": "ai",
   "description": "Run chat models and transcribe audio through an OpenAI-compatible API.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
-  "terms": "The Free plan sets separate limits for each model across your organization. Request, token and audio allowances can run out independently. Check the console for your exact limits.",
+  "terms": "The Free plan allows 100 requests per day and 10 per minute for each model. One model allows only three per minute. Token and audio limits apply too, and your whole organization shares them. Check the console for your exact limits.",
   "docs": "https://console.groq.com/docs/api-reference",
   "source": "https://console.groq.com/docs/rate-limits",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "POST /openai/v1/chat/completions",
     "POST /openai/v1/audio/transcriptions"
@@ -21,5 +21,5 @@
     "whisper",
     "chat"
   ],
-  "allowance": "Model-specific limits"
+  "allowance": "100 requests / day per model"
 }

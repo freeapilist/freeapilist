@@ -10,10 +10,10 @@
     "limit": 10,
     "period": "minute"
   },
-  "terms": "The permanent free plan covers 12 competitions. Scores and schedules are delayed. Use an API token and check the coverage guide before choosing a competition.",
+  "terms": "The permanent free plan covers 12 competitions. Scores and schedules are delayed. Each key is for one app or website. Show the credit “Football data provided by the Football-Data.org API” in your app or on your site.",
   "docs": "https://www.football-data.org/documentation/quickstart",
   "source": "https://www.football-data.org/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /v4/competitions",
     "GET /v4/competitions/{code}/matches"

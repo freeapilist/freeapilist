@@ -5,15 +5,15 @@
   "category": "transport",
   "description": "Look up the registered dimensions and technical attributes of a freight container.",
   "auth": "account",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": {
     "limit": 5000,
     "period": "month"
   },
-  "terms": "A registered account receives API access. Consumer limits include 5,000 queries monthly, up to 300 per BIC code daily and 30 per second. Each query covers one container.",
+  "terms": "A registered account receives API access. Consumer limits include 5,000 queries monthly, up to 300 per BIC code daily and 30 per second. Each query covers one container. Use is limited to your own business. Reselling the data and keeping copies of it are not allowed.",
   "docs": "https://docs.bic-boxtech.org/guides/api/api-documentation",
   "source": "https://docs.bic-boxtech.org/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/v2.0/container/{containerNumber}"
   ],

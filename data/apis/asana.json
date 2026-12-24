@@ -1,8 +1,8 @@
 {
   "category": "productivity",
-  "reviewed": "2026-12-11",
-  "auth": "oauth",
-  "commercial": "unknown",
+  "reviewed": "2026-12-24",
+  "auth": "key",
+  "commercial": "allowed",
   "quota": {
     "limit": 150,
     "period": "minute"
@@ -11,7 +11,7 @@
   "name": "Asana API",
   "provider": "Asana",
   "description": "Read project lists and organize tasks in an Asana workspace.",
-  "terms": "The Personal plan is free for up to two users. Free workspaces allow 150 requests a minute per authorization token. Some operations have additional limits.",
+  "terms": "The Personal plan is free for up to two users. Free workspaces allow 150 requests a minute per authorization token. Task search needs a paid plan. Use a personal access token for your own scripts and OAuth for apps with several users. You may charge for your own app, but not for access to the Asana API itself.",
   "docs": "https://developers.asana.com/reference/getprojects",
   "source": "https://developers.asana.com/docs/rate-limits",
   "endpoints": [

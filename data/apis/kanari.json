@@ -5,13 +5,13 @@
   "category": "environment",
   "description": "Explore worldwide wildfire clusters reported by satellite feeds.",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
   "allowance": "Poll at most once a minute",
-  "terms": "Public reads require no key. Credit kanari.io with a link when sharing data. Cache responses and poll at most once per minute. Data refreshes every two to five minutes. This service is not an official emergency warning channel.",
+  "terms": "Public reads require no key. The data is licensed under CC BY 4.0, so credit kanari.io with a link when sharing it. Cache responses and poll at most once per minute. Data refreshes every two to five minutes. This service is not an official emergency warning channel.",
   "docs": "https://kanari.io/en/api",
   "source": "https://kanari.io/en/api",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/events"
   ],

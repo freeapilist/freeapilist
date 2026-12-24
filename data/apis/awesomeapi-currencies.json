@@ -4,16 +4,14 @@
   "provider": "AwesomeAPI",
   "category": "finance",
   "description": "Read Brazilian real exchange rates and compare selected currency pairs in a single request.",
-  "auth": "key",
+  "auth": "none",
   "commercial": "unknown",
-  "quota": {
-    "limit": 100000,
-    "period": "month"
-  },
-  "terms": "A free API key covers up to 100,000 uncached requests a month. Keyless queries can return cached quotes and have different limits. The displayed quota applies to the keyed service.",
+  "quota": null,
+  "allowance": "Keyless, cached answers; fresh with a free key",
+  "terms": "Works without a key, but the answers come from a cache. The docs say one minute, but an answer can be much older, so check its create_date. A free API key covers up to 100,000 uncached requests a month.",
   "docs": "https://docs.awesomeapi.com.br/api-de-moedas",
   "source": "https://docs.awesomeapi.com.br/instrucoes-api-key",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /json/last/{pairs}"
   ],

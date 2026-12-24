@@ -10,10 +10,10 @@
     "limit": 100,
     "period": "month"
   },
-  "terms": "For personal projects and prototypes. No payment card is needed. The Free feature table lists HTTP only, despite an HTTPS example. Confirm encrypted access before sending a key or sensitive data. Production use requires an upgrade.",
+  "terms": "For personal projects and prototypes. No payment card is needed. After 100 requests in a month, calls return an error and nothing is billed. The FAQ, price table and docs say that HTTPS works on every plan, but the free API page still lists HTTP only. Test HTTPS before you send sensitive data. Commercial and production use need a paid plan.",
   "docs": "https://docs.apilayer.com/ipstack/docs/quickstart-guide",
   "source": "https://ipstack.com/free-ip-api/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /{ip}"
   ],

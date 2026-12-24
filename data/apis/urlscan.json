@@ -4,14 +4,14 @@
   "provider": "urlscan.io",
   "category": "security",
   "description": "Monitor the API allowance remaining for your team’s website safety checks.",
-  "auth": "key",
-  "commercial": "unknown",
+  "auth": "none",
+  "commercial": "restricted",
   "quota": null,
   "allowance": "Free quotas vary by action",
-  "terms": "The free API has separate limits per action. Read the account quota to see usage and remaining calls. Submissions can be public, so keep private links out of the service. Commercial terms are separate.",
+  "terms": "The API works without a key, with small quotas per IP address, for example 500 searches per day. A free account key gives higher ones. Each action has its own limits, and the quota endpoint shows usage and remaining calls. Submissions can be public, so keep private links out of the service. The FAQ says that companies may use it for their daily security work, although the older terms of service allow only personal use unless urlscan approves more. Ask urlscan first if you need large volumes or want to use its data in a product you sell.",
   "docs": "https://docs.urlscan.io/apis/urlscan-openapi/generic/getquotas",
   "source": "https://urlscan.io/pricing/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-24",
   "endpoints": [
     "GET /api/v1/quotas"
   ],

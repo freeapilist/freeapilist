@@ -1,14 +1,14 @@
 {
   "category": "productivity",
-  "reviewed": "2026-12-11",
-  "auth": "oauth",
+  "reviewed": "2026-12-24",
+  "auth": "key",
   "commercial": "unknown",
   "quota": null,
   "slug": "todoist",
   "name": "Todoist API",
   "provider": "Todoist",
   "description": "Manage tasks and personal projects from your own app or scripts.",
-  "terms": "The free Beginner plan includes five personal projects. Use a personal token for your own account or OAuth to connect other users.",
+  "terms": "The free Beginner plan includes five personal projects and five team projects. The Sync API allows 1,000 partial and 100 full sync requests per user every 15 minutes. Use a personal token for your own account or OAuth to connect other users.",
   "docs": "https://developer.todoist.com/",
   "source": "https://www.todoist.com/pricing",
   "endpoints": [
