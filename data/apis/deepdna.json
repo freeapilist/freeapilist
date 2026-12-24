@@ -1,0 +1,29 @@
+{
+  "slug": "deepdna",
+  "name": "DeepDNA",
+  "provider": "DeepDNA",
+  "category": "health",
+  "description": "Look up curated pharmacogenomics records for genes, dbSNP variants, and drug-gene interactions with primary clinical guideline citations.",
+  "summary": "Pharmacogenomics genes, variants and drug pairs",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access, no stated limit",
+  "terms": "Free public REST API and MCP server with no account, API key, or fee and no published request quota. Responses are educational information only (not medical advice or clinical decision support); apps must preserve cited sources and response disclaimers, send no personal or genetic data, and not resell or republish the dataset.",
+  "docs": "https://deepdna.ai/docs/",
+  "source": "https://deepdna.ai/terms/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/genes",
+    "GET /api/v1/genes/{symbol}",
+    "GET /api/v1/variants/{rsid}",
+    "GET /api/v1/pgx/{gene}",
+    "GET /api/v1/pgx/{gene}/{drug}"
+  ],
+  "tags": [
+    "pharmacogenomics",
+    "genetics",
+    "variants",
+    "drug interactions"
+  ]
+}

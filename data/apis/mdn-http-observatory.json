@@ -1,0 +1,26 @@
+{
+  "slug": "mdn-http-observatory",
+  "name": "MDN HTTP Observatory",
+  "provider": "Mozilla",
+  "category": "security",
+  "description": "Audit website HTTP security headers and retrieve an Observatory grade and test summary for CI or site monitoring.",
+  "summary": "Grade website HTTP security headers in JSON",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1 fresh scan per host / minute",
+  "terms": "Free public v2 API with no key, account, or credit card required. Fresh scans are limited to one per host per minute; requests within the 60-second cooldown return cached results. Scan history per domain is public, so only scan authorized public hosts.",
+  "docs": "https://github.com/mdn/mdn-http-observatory",
+  "source": "https://developer.mozilla.org/en-US/observatory/docs/faq",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/v2/scan"
+  ],
+  "tags": [
+    "http headers",
+    "website security",
+    "security grading",
+    "csp",
+    "hsts"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "black-history-api",
+  "name": "Black History API",
+  "provider": "ParteeLabs",
+  "category": "open-data",
+  "description": "Search curated Black history facts, fetch random verified entries, and query people or tag metadata.",
+  "summary": "Curated Black history facts and timeline metadata.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Free self-service signup issues an API key passed via the x-api-key request header with no credit card required and no paid tiers published. Search returns up to 20 facts per call; the provider may enforce unstated rate limits to maintain service quality. Attribution is encouraged but not required, and reselling, redistributing, or sublicensing API access is prohibited.",
+  "docs": "https://www.blackhistoryapi.io/docs",
+  "source": "https://www.blackhistoryapi.io/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v2/fact/random",
+    "GET /v2/fact/search",
+    "GET /v2/metadata/all",
+    "GET /v2/metadata/search",
+    "GET /v2/hc"
+  ],
+  "tags": [
+    "black history",
+    "historical facts",
+    "education",
+    "open data"
+  ]
+}

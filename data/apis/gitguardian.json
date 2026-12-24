@@ -1,0 +1,31 @@
+{
+  "slug": "gitguardian",
+  "name": "GitGuardian",
+  "provider": "GitGuardian",
+  "category": "security",
+  "description": "Scan text documents for hardcoded secrets and review workspace secret incidents.",
+  "summary": "Detect hardcoded secrets in text and repos",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The free Starter plan requires no credit card and provides 10,000 scanning calls per rolling 30-day month across the workspace (one call per /v1/scan or up to 20 documents per /v1/multiscan) at 50 requests per minute per personal access token. Excess requests return HTTP 429 and service accounts require a paid plan. Covers teams up to 25 developers; check SaaS terms for commercial redistribution.",
+  "docs": "https://api.gitguardian.com/docs",
+  "source": "https://docs.gitguardian.com/api-docs/usage-and-quotas",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/scan",
+    "POST /v1/multiscan",
+    "GET /v1/quotas",
+    "GET /v1/incidents/secrets",
+    "GET /v1/health"
+  ],
+  "tags": [
+    "secrets detection",
+    "code security",
+    "credential scanning",
+    "devsecops"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "lapis-cov-spectrum",
+  "name": "LAPIS (CoV-Spectrum Open)",
+  "provider": "ETH Zurich / GenSpectrum",
+  "category": "health",
+  "description": "Query, filter, aggregate, and download open INSDC SARS-CoV-2 viral genome sequences, metadata, and mutation distributions.",
+  "summary": "Open SARS-CoV-2 genome sequences and mutations",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open public access, no stated limit",
+  "terms": "Free public REST API hosted by ETH Zurich with no API key or account required and no published request quota. Serves open SARS-CoV-2 sequencing data from INSDC (GenBank, ENA, DDBJ) and RKI (GISAID removed Dec 2025). Acknowledge GenBank/ENA data contributors and cite Chen et al. (BMC Bioinformatics 2023) in scientific work; server software is AGPL-3.0.",
+  "docs": "https://lapis.cov-spectrum.org/open/v2/swagger-ui/index.html",
+  "source": "https://github.com/GenSpectrum/LAPIS",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /open/v2/sample/info",
+    "GET /open/v2/sample/aggregated",
+    "GET /open/v2/sample/details",
+    "GET /open/v2/sample/nucleotideMutations",
+    "GET /open/v2/sample/aminoAcidMutations",
+    "GET /open/v2/sample/alignedNucleotideSequences",
+    "GET /open/v2/sample/referenceGenome"
+  ],
+  "tags": [
+    "genomics",
+    "sars-cov-2",
+    "epidemiology",
+    "sequences"
+  ]
+}

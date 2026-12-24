@@ -1,0 +1,28 @@
+{
+  "slug": "hybrid-analysis",
+  "name": "Hybrid Analysis",
+  "provider": "Hybrid Analysis",
+  "category": "security",
+  "description": "Look up existing file-hash threat scores, verdicts, and sandbox analysis summaries without uploading files.",
+  "summary": "Check file-hash verdicts and analysis summaries",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free restricted key; limits in header",
+  "terms": "Free registered accounts issue a restricted Public API key with no credit card for read-only database and hash lookups; exact rate limits appear in the account dashboard and the Api-Limits response header (vetted accounts unlock up to 600 calls per minute). Terms restrict use to internal business security or legitimate research and prohibit commercial products or third-party advisory services. Any submitted artifacts are shared publicly.",
+  "docs": "https://hybrid-analysis.com/docs/api/v2",
+  "source": "https://hybrid-analysis.com/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v2/search/hash",
+    "GET /api/v2/overview/{sha256}/summary",
+    "GET /api/v2/report/{id}/summary",
+    "GET /api/v2/key/current"
+  ],
+  "tags": [
+    "file reputation",
+    "file hash",
+    "threat intelligence",
+    "sandbox reports"
+  ]
+}

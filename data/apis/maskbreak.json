@@ -1,0 +1,31 @@
+{
+  "slug": "maskbreak",
+  "name": "Maskbreak",
+  "provider": "Sentinel Edge Networks",
+  "category": "security",
+  "description": "Detect VPNs, proxies, Tor exits, headless bots, and fake browsers on signup, login, and checkout flows or look up IP reputation.",
+  "summary": "Fraud, bot, VPN, proxy & IP reputation detection",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "Free plan (€0/month, no credit card, no time limit) includes 10,000 visitor checks/month on /v1/evaluate and 300,000 IP lookups/month on /v1/lookup/{ip} with all detection features and no hourly limit. Allowances reset on the 1st of each month at 00:00 UTC; excess calls return HTTP 429 with no automatic overage fees. Intended for business and professional production use (age 18+); resale or building a competing service is prohibited.",
+  "docs": "https://maskbreak.com/api",
+  "source": "https://maskbreak.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/evaluate",
+    "GET /v1/lookup/{ip}",
+    "GET /v1/usage",
+    "GET /v1/evaluate/sample",
+    "GET /api/status"
+  ],
+  "tags": [
+    "fraud detection",
+    "bot detection",
+    "vpn detection",
+    "ip reputation"
+  ]
+}

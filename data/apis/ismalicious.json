@@ -1,0 +1,34 @@
+{
+  "slug": "ismalicious",
+  "name": "isMalicious",
+  "provider": "isMalicious",
+  "category": "security",
+  "description": "Check IP addresses, domains, URLs, file hashes, packages, and CVE/EPSS intelligence against an aggregated multi-source threat database.",
+  "summary": "Threat intel lookups for IPs, domains, URLs & CVEs",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 250,
+    "period": "month"
+  },
+  "terms": "Permanent Free tier requires no credit card and includes 250 API requests/month (60/min burst; bulk checks count per entity, up to 10/batch on Free) plus 1,000 monthly email/prompt-injection scans and keyless public stats and CVE-EPSS routes. Quotas reset on the 1st of each month (UTC); excess calls return HTTP 429 with no extra charges. Licensed for internal business security and fraud-prevention use; reselling or building a competing database is prohibited.",
+  "docs": "https://ismalicious.com/api-docs",
+  "source": "https://ismalicious.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /check",
+    "GET /check/reputation",
+    "GET /check/location",
+    "GET /check/whois",
+    "GET /check/vulnerabilities",
+    "POST /bulk/check",
+    "GET /stats",
+    "GET /cve/stats/epss"
+  ],
+  "tags": [
+    "threat intelligence",
+    "ip reputation",
+    "domain reputation",
+    "cve"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "iplogs",
+  "name": "IPLogs",
+  "provider": "DigitalDtech LLC",
+  "category": "security",
+  "description": "Detect VPNs, proxies, Tor exits, privacy relays, verified crawlers, and hosting networks for IPv4 and IPv6 addresses.",
+  "summary": "Free VPN, proxy, Tor, and datacenter IP detection",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "2,000 live checks & 500K lookups / day",
+  "terms": "No key or signup required for 500,000 stored lookups/day (50/s) and 2,000 live VPN checks/day (60/min), resetting at 00:00 UTC; past the live limit, checks fall back to stored-data mode with no charges. Optional free key raises limits to 1M lookups and 4,000 live checks/day with no card. Commercial product use is allowed (no API resale); geo and ASN fields use DB-IP under CC BY 4.0.",
+  "docs": "https://iplogs.com/docs",
+  "source": "https://iplogs.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/check",
+    "GET /v1/check/{ip}",
+    "GET /v1/lookup/{ip}",
+    "POST /v1/bulk-check",
+    "GET /v1/summary/{ip}",
+    "GET /v1/ip"
+  ],
+  "tags": [
+    "vpn detection",
+    "proxy detection",
+    "tor detection",
+    "ip intelligence"
+  ]
+}
