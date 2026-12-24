@@ -1,0 +1,34 @@
+{
+  "slug": "best-tempmail",
+  "name": "Best Temp Mail",
+  "provider": "Best-TempMail",
+  "category": "email",
+  "description": "Create temporary email addresses and poll, long-poll, or stream incoming verification messages for automated QA and CI tests.",
+  "summary": "Keyless disposable inboxes for QA and CI tests",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 150,
+    "period": "hour"
+  },
+  "terms": "Free forever with no signup, API key, or credit card. Includes 150 requests/hour (burst 100 per 10 seconds), 3 inbox creations/day per IP, 2-hour inbox lifetime, up to 5 concurrent waits, polling, long-poll wait, and WebSocket delivery; excess requests return HTTP 429. Commercial use, webhooks, OTP extraction, custom domains, SMTP capture, and attachments require a paid plan. Keyless inboxes are public to anyone knowing the address; do not use for sensitive mail.",
+  "docs": "https://best-tempmail.com/api",
+  "source": "https://best-tempmail.com/api/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/domains",
+    "GET /v1/health",
+    "POST /v1/inboxes",
+    "GET /v1/inboxes/{address}/messages",
+    "GET /v1/inboxes/{address}/wait",
+    "GET /v1/inboxes/{address}/messages/{id}",
+    "DELETE /v1/inboxes/{address}"
+  ],
+  "tags": [
+    "disposable email",
+    "email testing",
+    "qa",
+    "ci",
+    "websocket"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "ip99",
+  "name": "IP99",
+  "provider": "ThreatHunter Technologies",
+  "category": "geolocation",
+  "description": "Look up IPv4 and IPv6 geolocation, ASN, network usage type and evidence-based proxy or VPN risk signals.",
+  "summary": "IP geolocation, ASN and risk signals",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "Keyless lookups allow 500 requests per day per client IP and 60 per minute, resetting at 00:00 Asia/Shanghai. Signing in raises the free limit to 5,000 requests per day and 300 per minute. Excess requests return HTTP 429 and are never billed. Database reconstruction, key resale, rate-limit evasion and automating the free tier at scale are prohibited; do not use risk scores as the sole basis for adverse decisions about a person.",
+  "docs": "https://ip99.com/api",
+  "source": "https://ip99.com/en/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/ip/{ip}"
+  ],
+  "tags": [
+    "ip geolocation",
+    "ip risk",
+    "asn",
+    "proxy detection"
+  ]
+}

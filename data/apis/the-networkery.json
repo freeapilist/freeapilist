@@ -1,0 +1,32 @@
+{
+  "slug": "the-networkery",
+  "name": "The Networkery",
+  "provider": "The Networkery",
+  "category": "development",
+  "description": "Run DNS, DNSSEC, TLS, email authentication, routing and subnet checks with structured findings and remediation advice.",
+  "summary": "Network, DNS, TLS and email diagnostics JSON API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "No API key, account or credit card is required for diagnostic and calculator endpoints; reading captured requests from POST /api/v1/webhooks bins uses the bin's secret bearer token. Rate limit is 60 requests per minute per IP (HTTP 429 with Retry-After above that) and automated callers should send an identifying User-Agent. Active checks may only target systems you own, run or are authorized to test. Report datasets and /api/v1/dns-resolvers are licensed under CC BY 4.0, while individual tool responses carry no license and retain upstream registry terms.",
+  "docs": "https://thenetworkery.com/api",
+  "source": "https://thenetworkery.com/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/",
+    "GET /api/v1/subnet-calculator",
+    "GET /api/v1/dns-lookup",
+    "GET /api/v1/email-auth",
+    "GET /api/v1/ssl-check",
+    "GET /api/v1/dns-resolvers"
+  ],
+  "tags": [
+    "dns",
+    "tls",
+    "email-security",
+    "network-diagnostics"
+  ]
+}

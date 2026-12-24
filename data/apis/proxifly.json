@@ -1,0 +1,28 @@
+{
+  "slug": "proxifly",
+  "name": "Proxifly",
+  "provider": "ITW Creative Works",
+  "category": "development",
+  "description": "Fetch filtered lists of verified public proxy servers and look up your public IP geolocation.",
+  "summary": "Public proxy listings and IP geolocation lookup",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Keyless public GET requests work with rate limits; an optional free Basic account provides 100 monthly credits (1 credit per API request) with no credit card required, resetting each billing cycle without rollover. Basic covers HTTP proxies across 10 countries without auto-rotation, while paid plans unlock HTTPS/SOCKS protocols and 100+ countries. Commercial use, resale, or redistribution requires written permission per the Terms of Service.",
+  "docs": "https://proxifly.dev/docs",
+  "source": "https://proxifly.dev/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /proxy",
+    "GET /ip"
+  ],
+  "tags": [
+    "proxies",
+    "ip lookup",
+    "networking",
+    "geolocation"
+  ]
+}

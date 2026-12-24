@@ -1,0 +1,33 @@
+{
+  "slug": "recreation-information-database",
+  "name": "Recreation Information Database (RIDB)",
+  "provider": "Recreation.gov",
+  "category": "open-data",
+  "description": "Search U.S. federal recreation areas, campgrounds, campsites, facilities, permits, tours, events and outdoor activities.",
+  "summary": "Federal parks, campgrounds and outdoor data",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 50,
+    "period": "second"
+  },
+  "terms": "Free account registration on ridb.recreation.gov provides an API key sent in the apikey request header with no credit card required. Official OpenAPI documentation sets endpoint rate limits at 50 requests per second, though the operator reserves the right to restrict or charge for excessive high-frequency calls. Recreation.gov encourages businesses and public websites to use the federal recreation data for free and link back as the data source, while the RIDB API Access Agreement prohibits sharing your key, sublicensing the API, building a substitute API, or implying U.S. Government endorsement.",
+  "docs": "https://ridb.recreation.gov/docs",
+  "source": "https://www.recreation.gov/use-our-data",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/recareas",
+    "GET /api/v1/facilities",
+    "GET /api/v1/campsites",
+    "GET /api/v1/activities",
+    "GET /api/v1/organizations",
+    "GET /api/v1/events"
+  ],
+  "tags": [
+    "recreation",
+    "camping",
+    "national parks",
+    "united states",
+    "public lands"
+  ]
+}

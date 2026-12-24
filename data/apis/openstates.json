@@ -1,0 +1,33 @@
+{
+  "slug": "openstates",
+  "name": "Open States",
+  "provider": "Plural Policy",
+  "category": "government",
+  "description": "Query US state, DC, and Puerto Rico bills, legislators, votes, committees, and legislative events.",
+  "summary": "US state bills, legislators, votes and committees",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 250,
+    "period": "day"
+  },
+  "terms": "Free self-serve API keys via Google or GitHub signup at open.pluralpolicy.com require no credit card or contract and allow 250 requests per day (10 per minute) on the default v3 tier for research, journalism, student, and civic use. Excess calls return HTTP 429. Commercial products require a separate commercial API license; no attribution is required.",
+  "docs": "https://docs.openstates.org/api-v3/",
+  "source": "https://pluralpolicy.com/tools",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /jurisdictions",
+    "GET /people",
+    "GET /people.geo",
+    "GET /bills",
+    "GET /committees",
+    "GET /events"
+  ],
+  "tags": [
+    "us legislation",
+    "state bills",
+    "legislators",
+    "committees",
+    "civic data"
+  ]
+}

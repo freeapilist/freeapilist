@@ -1,0 +1,39 @@
+{
+  "slug": "ipv4-fr",
+  "name": "ipv4 Network Tools",
+  "provider": "ipv4.fr",
+  "category": "development",
+  "description": "Inspect DNS records, SSL/TLS certificates, HTTP headers, WHOIS, IP geolocation, DNSBL blacklists, open ports, and CIDR subnets.",
+  "summary": "DNS, SSL, WHOIS, IP, and network diagnostic API",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "Free API keys (registered by email, no credit card) allow 25 requests per day and 1 URL monitor, returning HTTP 429 when exceeded with no automatic overage charges. Anonymous access allows 20 requests per day per IP on /api/v1/my-ip and /api/v1/domain-score/{domain}. Bulk endpoints and AI domain audits require paid plans or x402 payments. Only inspect domains and systems you are authorized to test; commercial license terms are not explicitly stated.",
+  "docs": "https://ipv4.fr/docs.html",
+  "source": "https://ipv4.fr/legal.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/my-ip",
+    "GET /api/v1/ip/{ip}",
+    "GET /api/v1/dns/{domain}",
+    "GET /api/v1/ssl/{host}",
+    "GET /api/v1/port/{host}/{port}",
+    "GET /api/v1/headers",
+    "GET /api/v1/whois/{domain}",
+    "GET /api/v1/geo/{ip}",
+    "GET /api/v1/email/{email}",
+    "GET /api/v1/blacklist/{ip}",
+    "GET /api/v1/subnet/{ip}/{prefix}",
+    "GET /api/v1/domain-score/{domain}"
+  ],
+  "tags": [
+    "dns",
+    "ssl",
+    "whois",
+    "network diagnostics",
+    "ip lookup"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "finage",
+  "name": "Finage Market Data API",
+  "provider": "Finage Ltd",
+  "category": "finance",
+  "description": "Fetch historical market aggregates, previous-close prices, currency conversions, symbol lists, and financial news across stocks, forex, and crypto.",
+  "summary": "Market data, FX conversion, and financial news",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The $0 Free API Plan (API00) requires no credit card and provides 1,000 requests per month covering historical data, daily change, currency conversion, and free-tier financial news; paid market feeds separately offer a 3-day trial. Terms of Use grant a personal, non-commercial license and prohibit redistribution or commercial use without written consent.",
+  "docs": "https://finage.co.uk/docs",
+  "source": "https://finage.co.uk/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /convert/forex/{from}/{to}/{amount}",
+    "GET /agg/forex/prev-close/{symbol}",
+    "GET /agg/stock/prev-close/{symbol}",
+    "GET /agg/stock/{symbol}/{multiply}/{time}/{from}/{to}",
+    "GET /agg/forex/{symbol}/{multiply}/{time}/{from}/{to}",
+    "GET /news/market/{symbol}",
+    "GET /news/forex/{symbol}",
+    "GET /news/cryptocurrency/{symbol}",
+    "GET /marketstatus",
+    "GET /symbol-list/{type}"
+  ],
+  "tags": [
+    "stocks",
+    "forex",
+    "currency conversion",
+    "financial news",
+    "market data"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "sendfinery",
+  "name": "Sendfinery",
+  "provider": "Sendfinery",
+  "category": "email",
+  "description": "Check domain SPF, DKIM, DMARC, MX and DNS records and analyze raw email headers.",
+  "summary": "SPF, DKIM, DMARC, MX and email header checks",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "20 runs per tool per day",
+  "terms": "Includes 20 free runs of each diagnostic tool per day without an API key (30 requests per minute per IP) or with a free account key (60 requests per minute, 1 watched domain, no credit card). Rejected or failed calls cost nothing, and requests past the free allowance return HTTP 402 with no overage charges.",
+  "docs": "https://sendfinery.com/docs",
+  "source": "https://sendfinery.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/domaincheck/check",
+    "POST /v1/spf/check",
+    "POST /v1/dkim/check",
+    "POST /v1/dmarc/check",
+    "POST /v1/mx/lookup",
+    "POST /v1/dns/lookup",
+    "POST /v1/headers/analyze",
+    "GET /v1/me"
+  ],
+  "tags": [
+    "dns",
+    "spf",
+    "dkim",
+    "dmarc",
+    "email headers"
+  ]
+}

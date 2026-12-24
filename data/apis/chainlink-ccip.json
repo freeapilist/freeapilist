@@ -1,0 +1,30 @@
+{
+  "slug": "chainlink-ccip",
+  "name": "Chainlink CCIP",
+  "provider": "Chainlink",
+  "category": "blockchain",
+  "description": "Query supported chains, cross-chain lanes, token metadata, lane latency, and message delivery status across Chainlink CCIP.",
+  "summary": "Cross-chain networks, lanes, tokens, and messages.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public cross-chain read endpoints",
+  "terms": "Core read endpoints on api.ccip.chain.link/v2 for chains, lanes, lane latency, tokens, verifiers, and message lookups require no API key or signup. Analytics and intent endpoints require an x-api-key header, and Chainlink Data Streams requires a separate paid subscription. Numeric public rate limits are not published.",
+  "docs": "https://docs.chain.link/ccip/tools/api/",
+  "source": "https://docs.chain.link/ccip/tools/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/chains",
+    "GET /v2/lanes",
+    "GET /v2/lanes/latency",
+    "GET /v2/tokens",
+    "GET /v2/messages",
+    "GET /v2/messages/{messageId}"
+  ],
+  "tags": [
+    "cross-chain",
+    "interoperability",
+    "ccip",
+    "bridge messages"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "steamgpt",
+  "name": "SteamGPT",
+  "provider": "SteamGPT",
+  "category": "games",
+  "description": "Convert SteamID formats and retrieve public Steam player summaries, ban records, FACEIT stats and public friend lists in JSON, Markdown or plain text.",
+  "summary": "Public Steam profiles, bans, FACEIT and SteamID API",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Free read-only public Steam and FACEIT gaming data with no API key, accounts, cookies, or paid tiers. Anonymous access allows 120 requests per minute per IP (HTTP 429 on limit); an optional free self-service Bearer token via POST /oauth/token raises the limit to 600 per minute per IP. Cite SteamGPT (steamgpt.net) when publishing data. Reselling the service, scraping, harassment, doxxing, cheating tools, and automated decisions with legal effect are prohibited, and use must comply with Steam and FACEIT terms.",
+  "docs": "https://steamgpt.net/docs.md",
+  "source": "https://steamgpt.net/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /converter/{id}",
+    "GET /identity/{id}",
+    "GET /profile/{id}",
+    "GET /bans/{id}",
+    "GET /faceit/{id}",
+    "GET /summary/{id}",
+    "GET /friends/{id}",
+    "GET /compare/{id1}/{id2}",
+    "GET /batch/{ids}",
+    "POST /batch"
+  ],
+  "tags": [
+    "steam",
+    "steamid",
+    "gaming",
+    "faceit",
+    "player profiles"
+  ]
+}

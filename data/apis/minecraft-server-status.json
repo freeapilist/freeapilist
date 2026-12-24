@@ -1,0 +1,29 @@
+{
+  "slug": "minecraft-server-status",
+  "name": "Minecraft Server Status",
+  "provider": "Anders G. Jørgensen",
+  "category": "games",
+  "description": "Check live online status, MOTD, player counts, versions, and icons for Minecraft Java and Bedrock servers.",
+  "summary": "Check Minecraft Java and Bedrock server status",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access; 5-min cache",
+  "terms": "Free, ad-free, donation-supported public API with no API key, signup, or paid tiers. Responses are cached for 5 minutes with no stated numeric quota. A descriptive non-empty User-Agent header is required (requests without one return HTTP 403). Commercial use is not explicitly addressed.",
+  "docs": "https://api.mcsrvstat.us/",
+  "source": "https://api.mcsrvstat.us/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /3/{address}",
+    "GET /bedrock/3/{address}",
+    "GET /simple/{address}",
+    "GET /bedrock/simple/{address}",
+    "GET /icon/{address}"
+  ],
+  "tags": [
+    "minecraft",
+    "game servers",
+    "server status",
+    "gaming"
+  ]
+}

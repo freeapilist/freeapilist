@@ -1,0 +1,28 @@
+{
+  "slug": "nameocean-whois",
+  "name": "NameOcean WHOIS",
+  "provider": "NameOcean",
+  "category": "development",
+  "description": "Look up WHOIS and RDAP registration records, nameservers, status codes and expiry dates for any domain in normalized JSON.",
+  "summary": "Domain WHOIS and RDAP lookups in normalized JSON",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Free with a NameOcean account and no credit card, minimum spend or registered domain required. Requires two-step login to generate a scoped API key (domains:read). Rate limited to 120 requests per minute per account with 1-hour response caching; read-only keys cannot incur paid charges.",
+  "docs": "https://www.nameocean.net/developers/api/",
+  "source": "https://www.nameocean.net/article/whois-api-domain-lookup-json-rdap/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/whois/{name}"
+  ],
+  "tags": [
+    "whois",
+    "rdap",
+    "domains",
+    "dns",
+    "registration"
+  ]
+}

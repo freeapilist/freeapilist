@@ -1,0 +1,33 @@
+{
+  "slug": "ena-browser",
+  "name": "ENA Browser API",
+  "provider": "EMBL-EBI",
+  "category": "science",
+  "description": "Retrieve public nucleotide sequences, genomic assemblies, annotations, and metadata in FASTA, EMBL, XML, GFF3, and JSON formats.",
+  "summary": "Retrieve public nucleotide sequences and metadata",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "second"
+  },
+  "terms": "Free public open-science access with no API key required, rate-limited at 50 requests per second (HTTP 429 on excess). EMBL-EBI imposes no additional restrictions beyond original data owners (public INSDC records are open access), expects scientific attribution, and enforces fair-use blocks on disruptive traffic.",
+  "docs": "https://www.ebi.ac.uk/ena/browser/api/swagger-ui/index.html",
+  "source": "https://ena-docs.readthedocs.io/en/latest/retrieval/programmatic-access.html",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /ena/browser/api/summary/{accession}",
+    "GET /ena/browser/api/fasta/{accession}",
+    "GET /ena/browser/api/xml/{accession}",
+    "GET /ena/browser/api/embl/{accession}",
+    "GET /ena/browser/api/gff3/{accession}",
+    "GET /ena/browser/api/xml/textsearch",
+    "POST /ena/browser/api/fasta"
+  ],
+  "tags": [
+    "bioinformatics",
+    "genomics",
+    "nucleotide sequences",
+    "open science"
+  ]
+}

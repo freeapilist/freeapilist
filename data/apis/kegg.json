@@ -1,0 +1,33 @@
+{
+  "slug": "kegg",
+  "name": "KEGG",
+  "provider": "Kanehisa Laboratories",
+  "category": "science",
+  "description": "Look up biological pathways, genes, compounds, diseases and cross-database links from the KEGG database.",
+  "summary": "Pathways, genes, compounds and biological links.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 3,
+    "period": "second"
+  },
+  "terms": "Free keyless REST access at rest.kegg.jp is restricted strictly to academic use by academic users and limited to 3 requests per second (excess requests are blocked). Academic service providers and all non-academic or commercial uses require a paid license.",
+  "docs": "https://www.kegg.jp/kegg/rest/keggapi.html",
+  "source": "https://www.kegg.jp/kegg/rest/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /info/{database}",
+    "GET /list/{database}",
+    "GET /find/{database}/{query}",
+    "GET /get/{dbentries}",
+    "GET /conv/{target_db}/{source_db}",
+    "GET /link/{target_db}/{source_db}"
+  ],
+  "tags": [
+    "bioinformatics",
+    "genetics",
+    "pathways",
+    "biology",
+    "chemistry"
+  ]
+}

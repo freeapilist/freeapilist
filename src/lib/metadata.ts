@@ -39,3 +39,11 @@ export function categoryMetadata(category: (typeof categories)[number], items: A
   }
   return { title: total + " " + title, description: `${category.summary} ${availability}` }
 }
+
+/** Small categories ask visitors for more listings. */
+export function helpWanted(count: number) {
+  if (count >= 10) return ""
+  if (count === 0) return "Help wanted: no APIs here yet. Do you know one?"
+  const total = count === 1 ? "1 API" : count + " APIs"
+  return `Help wanted: only ${total} here so far. Do you know another one?`
+}

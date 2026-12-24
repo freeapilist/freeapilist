@@ -1,0 +1,35 @@
+{
+  "slug": "wargaming-net",
+  "name": "Wargaming.net Public API",
+  "provider": "Wargaming",
+  "category": "games",
+  "description": "Retrieve player statistics, clan records, server status, and vehicle or ship encyclopedias for Wargaming titles including World of Tanks and World of Warships.",
+  "summary": "Player stats, clans, and Wargaming encyclopedias",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "Free open access requires a Wargaming.net account and registered application_id (up to 10 apps; demo access ended). Standalone apps are rate-limited to 10 requests/second per IP and server apps to 20 requests/second across up to 5 authorized IPs, with limit increases available via support. Commercial exploitation of API data and non-Wargaming ads require prior written consent; attribution and support links are mandatory.",
+  "docs": "https://developers.wargaming.net/documentation/guide/getting-started/",
+  "source": "https://developers.wargaming.net/documentation/guide/principles/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /wot/account/list/",
+    "GET /wot/account/info/",
+    "GET /wot/encyclopedia/vehicles/",
+    "GET /wot/clans/list/",
+    "GET /wows/account/list/",
+    "GET /wows/encyclopedia/ships/",
+    "GET /wgn/servers/info/"
+  ],
+  "tags": [
+    "games",
+    "world of tanks",
+    "world of warships",
+    "player stats",
+    "clans",
+    "encyclopedia"
+  ]
+}

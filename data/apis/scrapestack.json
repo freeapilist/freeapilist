@@ -1,0 +1,27 @@
+{
+  "slug": "scrapestack",
+  "name": "scrapestack",
+  "provider": "APILayer",
+  "category": "development",
+  "description": "Fetch raw HTML from public web pages through a REST endpoint for testing and non-commercial scraping.",
+  "summary": "Fetch HTML from public web pages via REST",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The permanent free plan includes 100 requests per month for non-commercial use with HTTPS encryption and standard proxies. No credit card is required and APILayer lists no overage charges on Free. Commercial use, concurrent requests, and JavaScript rendering require a paid plan.",
+  "docs": "https://apilayer.com/products/scrapestack/",
+  "source": "https://apilayer.com/products/scrapestack/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /scrapestack/scrape"
+  ],
+  "tags": [
+    "web scraping",
+    "html extraction",
+    "http proxy",
+    "page fetching"
+  ]
+}

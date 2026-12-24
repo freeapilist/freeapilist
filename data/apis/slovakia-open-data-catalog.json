@@ -1,0 +1,26 @@
+{
+  "slug": "slovakia-open-data-catalog",
+  "name": "Slovakia National Open Data Catalog",
+  "provider": "Government of Slovakia",
+  "category": "government",
+  "description": "Query Slovakia's National Open Data Catalog (NKOD) for DCAT-AP dataset metadata, publishers, and distributions via public SPARQL.",
+  "summary": "Slovakia DCAT-AP open data SPARQL catalog",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public SPARQL queries",
+  "terms": "Public GET and POST SPARQL queries at /api/sparql require no API key and have no published fixed request quota; keep queries bounded with LIMIT. Reuse and commercial rights are specified per dataset distribution in DCAT-AP-SK metadata.",
+  "docs": "https://data.slovensko.sk/sparql",
+  "source": "https://slovak-egov.atlassian.net/wiki/spaces/opendata/pages/20056044/Podpora+pre+data.slovensko.sk",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/sparql",
+    "POST /api/sparql"
+  ],
+  "tags": [
+    "Slovakia",
+    "SPARQL",
+    "linked data",
+    "DCAT"
+  ]
+}

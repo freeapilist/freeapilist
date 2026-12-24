@@ -1,0 +1,27 @@
+{
+  "slug": "first-epss",
+  "name": "EPSS",
+  "provider": "FIRST",
+  "category": "security",
+  "description": "Query daily Exploit Prediction Scoring System probability scores, percentiles, and 30-day histories for public CVEs to prioritize vulnerability remediation.",
+  "summary": "Daily CVE exploitation probability scores.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "minute"
+  },
+  "terms": "Free public access with no registration or credentials required. Public endpoints are rate-limited to 1,000 requests per minute and intended for on-demand CVE lookups rather than bulk mirroring (FIRST recommends the daily CSV download for full dataset syncs). Attribution is requested when EPSS data is used in publications or products, and usage is subject to FIRST Services Terms of Use.",
+  "docs": "https://api.first.org/epss/",
+  "source": "https://www.first.org/epss/data",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /data/v1/epss"
+  ],
+  "tags": [
+    "cve",
+    "vulnerability management",
+    "epss",
+    "risk scoring"
+  ]
+}

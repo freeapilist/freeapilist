@@ -1,0 +1,30 @@
+{
+  "slug": "rwanda-locations",
+  "name": "Rwanda Locations",
+  "provider": "Victor Karangwa",
+  "category": "geolocation",
+  "description": "Retrieve Rwanda's administrative hierarchy including provinces, districts, sectors, cells and villages.",
+  "summary": "Rwanda provinces, districts and villages",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Unlimited free RapidAPI BASIC plan",
+  "terms": "Hosted on RapidAPI under a single free BASIC plan ($0/month, unlimited monthly requests, no overage pricing or paid tiers). Requires a RapidAPI account and API key to call rwanda.p.rapidapi.com. No explicit commercial license terms are published on the listing.",
+  "docs": "https://rapidapi.com/victorkarangwa4/api/rwanda",
+  "source": "https://rapidapi.com/victorkarangwa4/api/rwanda/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /",
+    "GET /provinces",
+    "GET /districts",
+    "GET /sectors",
+    "GET /cells",
+    "GET /villages"
+  ],
+  "tags": [
+    "rwanda",
+    "administrative divisions",
+    "provinces",
+    "locations"
+  ]
+}

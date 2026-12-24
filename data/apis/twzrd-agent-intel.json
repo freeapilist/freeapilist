@@ -1,0 +1,30 @@
+{
+  "slug": "twzrd-agent-intel",
+  "name": "TWZRD Agent Intel",
+  "provider": "TWZRD",
+  "category": "blockchain",
+  "description": "Browse discovered x402 payment resources, inspect Solana and Base seller wash-trading signals, and run pre-spend counterparty risk checks.",
+  "summary": "x402 resource directory and seller risk checks.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free resource catalog and preflight",
+  "terms": "Discovery catalog, x402 directory, merchant risk cards, preflight advisory checks, and V7 receipt verification endpoints cost 0 USDC and require no API key or signup. Deeper score-only (/v1/intel/quick) and signed V7 trust receipts (/v1/intel/trust) are paid per call over x402 in USDC. Public numeric rate limits are not specified.",
+  "docs": "https://intel.twzrd.xyz/openapi.json",
+  "source": "https://intel.twzrd.xyz/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/intel/resources",
+    "GET /v1/intel/x402-directory",
+    "GET /v1/intel/sellers",
+    "GET /v1/intel/merchant_card/{wallet}",
+    "POST /v1/intel/preflight",
+    "POST /v1/receipts/verify"
+  ],
+  "tags": [
+    "x402",
+    "solana",
+    "counterparty risk",
+    "agent payments"
+  ]
+}

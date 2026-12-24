@@ -1,0 +1,35 @@
+{
+  "slug": "whatpulse",
+  "name": "WhatPulse Web API",
+  "provider": "WhatPulse",
+  "category": "productivity",
+  "description": "Retrieve WhatPulse user profiles, computer stats, pulses, hourly time-series metrics, teams, leagues, and website statistics via REST JSON.",
+  "summary": "Computing stats, pulses, teams, and leagues",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "day"
+  },
+  "terms": "Free WhatPulse account (no card required) allows 60 requests/min and 10,000 requests/day per account (daily cap resets at midnight UTC and takes effect Jan 1, 2027; 60 req/min with no daily cap until then). Supports personal Bearer API keys and OAuth 2.0 apps (separate limits following the authorizing user's plan). Exceeding limits returns HTTP 429 with Retry-After; no overage billing. Respects user privacy settings. Separate commercial offerings exist for organizations and aggregated data.",
+  "docs": "https://whatpulse.org/help/api/web/intro",
+  "source": "https://whatpulse.org/premium",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/users",
+    "GET /api/v1/users/{id}",
+    "GET /api/v1/users/{id}/computers",
+    "GET /api/v1/users/{id}/pulses",
+    "GET /api/v1/users/{id}/time-series",
+    "GET /api/v1/teams",
+    "GET /api/v1/teams/{team_id}",
+    "GET /api/v1/websites/{domain}"
+  ],
+  "tags": [
+    "productivity",
+    "time tracking",
+    "computer stats",
+    "keystrokes",
+    "analytics"
+  ]
+}

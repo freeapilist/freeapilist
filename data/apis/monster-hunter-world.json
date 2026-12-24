@@ -1,0 +1,37 @@
+{
+  "slug": "monster-hunter-world",
+  "name": "Monster Hunter World API",
+  "provider": "MHW-DB",
+  "category": "games",
+  "description": "Query Monster Hunter World monsters, weapons, armor, skills, items, ailments, and quest events with JSON search and localization.",
+  "summary": "Query Monster Hunter World items, gear and monsters",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free keyless public access",
+  "terms": "Free, keyless public community API with no stated numeric quota and source code under AGPL-3.0. Supports optional language prefixes (fr, de, zh, zh-Hant) and query filtering. Project is in maintenance mode with no new updates, though the maintainer states there are no plans to discontinue it until a replacement is ready. Unofficial community data; check Capcom IP rules for commercial use.",
+  "docs": "https://docs.mhw-db.com/",
+  "source": "https://github.com/LartTyler/MHWDB-API",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /ailments",
+    "GET /ailments/{id}",
+    "GET /armor",
+    "GET /armor/sets",
+    "GET /charms",
+    "GET /decorations",
+    "GET /events",
+    "GET /items",
+    "GET /locations",
+    "GET /monsters",
+    "GET /motion-values",
+    "GET /skills",
+    "GET /weapons"
+  ],
+  "tags": [
+    "monster hunter",
+    "video games",
+    "game database",
+    "rpg"
+  ]
+}

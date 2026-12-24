@@ -1,0 +1,27 @@
+{
+  "slug": "crisp-point-fda-recalls",
+  "name": "FDA Recalls API",
+  "provider": "Crisp Point Studio",
+  "category": "health",
+  "description": "Retrieve recent US FDA food, drug, medical device, and product recall notices as JSON with optional keyword search filtering.",
+  "summary": "Real-time US FDA product and food recall feed",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Free Basic plan on RapidAPI allows 100 requests per month as a hard limit (1,000 requests/hour rate limit). Requires a RapidAPI account and key; RapidAPI's platform bandwidth allowance includes 10,240 MB/month free ($0.001/MB overage), and RapidAPI may require a credit card on plans with platform overage fees. Subject to RapidAPI terms and FDA data terms.",
+  "docs": "https://github.com/CrispPointStudio/fda-recalls-api",
+  "source": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-fda-product-food-recalls/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/recalls"
+  ],
+  "tags": [
+    "fda recalls",
+    "food safety",
+    "drug recalls",
+    "product recalls"
+  ]
+}

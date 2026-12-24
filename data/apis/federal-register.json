@@ -1,0 +1,32 @@
+{
+  "slug": "federal-register",
+  "name": "Federal Register",
+  "provider": "Office of the Federal Register",
+  "category": "government",
+  "description": "Search and retrieve published US Federal Register documents, public inspection filings, daily issues, and federal agency metadata as JSON or CSV without an API key.",
+  "summary": "Search US federal rules, notices and agencies",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access, 2,000 hits/query",
+  "terms": "No API key required; returns JSON or CSV with CORS and JSONP support. Search pagination covers the first 2,000 results per query (use date-range filters for larger pulls). Republishers may not use official NARA or OFR logos or seals, and XML renditions are informational rather than official legal editions.",
+  "docs": "https://www.federalregister.gov/developers/documentation/api/v1",
+  "source": "https://www.federalregister.gov/reader-aids/developer-resources/rest-api",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/documents.json",
+    "GET /api/v1/documents/{document_number}.json",
+    "GET /api/v1/documents/facets/{facet}",
+    "GET /api/v1/public-inspection-documents/current.json",
+    "GET /api/v1/agencies",
+    "GET /api/v1/agencies/{slug}",
+    "GET /api/v1/issues/{publication_date}.json"
+  ],
+  "tags": [
+    "federal register",
+    "regulations",
+    "legislation",
+    "united states",
+    "government"
+  ]
+}

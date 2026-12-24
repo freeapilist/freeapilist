@@ -1,0 +1,33 @@
+{
+  "slug": "peptide-library",
+  "name": "Peptide Library",
+  "provider": "Superfime LLC",
+  "category": "health",
+  "description": "Retrieve structured peptide research profiles, FDA and WADA regulatory statuses, cited clinical studies, and research trend statistics.",
+  "summary": "Query peptide research profiles and cited studies",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 300,
+    "period": "minute"
+  },
+  "terms": "Keyless public access covers research, regulatory-status, and study endpoints at roughly 300 requests per minute per IP. Optional free developer keys unlock vendor, product, and price endpoints at 5,000 requests per month (UTC 1st reset) and 60 per minute with no card and hard 429 limits (nothing auto-billed). Restricted to research, education, and personal projects; requires attribution ('Data from Peptide Library'), excludes dosing or medical advice, and caps caching at 24 hours for research and 1 hour for prices.",
+  "docs": "https://peptidelibrary.app/developers/docs",
+  "source": "https://peptidelibrary.app/developers/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/peptides",
+    "GET /v1/peptides/{slug}",
+    "GET /v1/regulatory-status/{slug}",
+    "GET /v1/studies",
+    "GET /v1/categories",
+    "GET /v1/search"
+  ],
+  "tags": [
+    "peptides",
+    "biomedical research",
+    "clinical studies",
+    "regulatory status",
+    "pharmacology"
+  ]
+}

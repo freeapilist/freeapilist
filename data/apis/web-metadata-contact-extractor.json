@@ -1,0 +1,38 @@
+{
+  "slug": "web-metadata-contact-extractor",
+  "name": "Web Metadata & Contact Extractor",
+  "provider": "JosejuX",
+  "category": "development",
+  "description": "Extract OpenGraph metadata, SEO audits, tech stack signals, security headers, Schema.org data, public contacts, and Markdown from URLs.",
+  "summary": "URL metadata, SEO, tech stack & Markdown API",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The public RapidAPI BASIC plan is $0 per month with a hard limit of 1,000 requests per month, $0 overages, and no credit card required. Paid RapidAPI plans use soft limits with per-request overages. A RapidAPI account is required; review RapidAPI marketplace terms before subscribing.",
+  "docs": "https://github.com/JosejuX/rapidapi-metadata-extractor",
+  "source": "https://rapidapi.com/josejuanjocoding/api/web-metadata-and-contact-extractor/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/extract",
+    "GET /api/v1/link-preview",
+    "GET /api/v1/contacts",
+    "GET /api/v1/tech-stack",
+    "GET /api/v1/schema",
+    "GET /api/v1/security",
+    "GET /api/v1/seo-audit",
+    "GET /api/v1/markdown",
+    "GET /api/v1/links",
+    "GET /api/v1/domain",
+    "POST /api/v1/batch"
+  ],
+  "tags": [
+    "web metadata",
+    "open graph",
+    "seo audit",
+    "tech stack",
+    "markdown"
+  ]
+}

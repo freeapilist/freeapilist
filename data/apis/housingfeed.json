@@ -1,0 +1,28 @@
+{
+  "slug": "housingfeed",
+  "name": "HousingFeed",
+  "provider": "HousingFeed",
+  "category": "open-data",
+  "description": "Search live US and Canada rental listing samples by city, state, rent, bedrooms, and bounding box via a keyless JSON endpoint.",
+  "summary": "Keyless US and Canada rental listing samples",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "30 req / 10 min (10 listings/call)",
+  "terms": "Ongoing free keyless access to GET /api/v1/sample (and free MCP tools at /mcp) with open CORS, capped at 10 listings per call and about 30 requests per 10 minutes per IP (HTTP 429 with Retry-After above limit; no card or account required). For preview, evaluation, and internal use only; publicly displaying listings to end users requires a paid Display Feed licence ($99+/month), and raw feed resale or ML model training is prohibited.",
+  "docs": "https://housingfeed.com/docs/rental-listings-search",
+  "source": "https://housingfeed.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/sample",
+    "GET /api/sample"
+  ],
+  "tags": [
+    "real-estate",
+    "rentals",
+    "housing",
+    "us",
+    "open-data",
+    "mcp"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "hackerone",
+  "name": "HackerOne Hacker API",
+  "provider": "HackerOne",
+  "category": "security",
+  "description": "Browse bug bounty programs, structured scopes, weaknesses, and publicly disclosed vulnerability reports.",
+  "summary": "Query bug bounty programs, scopes and hacktivity",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 600,
+    "period": "minute"
+  },
+  "terms": "Free registered researcher accounts generate a personal API token in account settings and authenticate via HTTP Basic Auth with no credit card (organization Customer API requires a paid or eligible Community Edition plan). Read requests are capped at 600 per minute (50 per minute for structured scopes) and writes at 25 per 20 seconds, returning HTTP 429 when exceeded. Community Member and General Terms restrict use to authorized security research and prohibit unauthorized third-party commercial use.",
+  "docs": "https://api.hackerone.com/hacker-resources/",
+  "source": "https://api.hackerone.com/getting-started-hacker-api/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/hackers/hacktivity",
+    "GET /v1/hackers/programs",
+    "GET /v1/hackers/programs/{handle}",
+    "GET /v1/hackers/programs/{handle}/structured_scopes",
+    "GET /v1/hackers/programs/{handle}/weaknesses"
+  ],
+  "tags": [
+    "bug bounty",
+    "vulnerability disclosure",
+    "hacktivity",
+    "security programs"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "ncbi-e-utilities",
+  "name": "NCBI E-utilities",
+  "provider": "US National Library of Medicine",
+  "category": "science",
+  "description": "Search, link and retrieve records across PubMed, PMC, Gene, Protein, Taxonomy and other NCBI Entrez databases.",
+  "summary": "PubMed, PMC, Gene and Entrez database queries.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3,
+    "period": "second"
+  },
+  "terms": "Free public U.S. government API with no key needed up to 3 requests per second per IP; an optional free My NCBI API key raises the limit to 10 requests per second. U.S. government content is public domain, while third-party articles, abstracts, and submitted datasets may carry copyright or IP restrictions.",
+  "docs": "https://www.ncbi.nlm.nih.gov/home/develop/api/",
+  "source": "https://ncbiinsights.ncbi.nlm.nih.gov/2017/11/02/new-api-keys-for-the-e-utilities/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /entrez/eutils/einfo.fcgi",
+    "GET /entrez/eutils/esearch.fcgi",
+    "GET /entrez/eutils/esummary.fcgi",
+    "GET /entrez/eutils/efetch.fcgi",
+    "GET /entrez/eutils/elink.fcgi",
+    "GET /entrez/eutils/espell.fcgi"
+  ],
+  "tags": [
+    "pubmed",
+    "biomedical",
+    "genomics",
+    "research papers",
+    "biology"
+  ]
+}

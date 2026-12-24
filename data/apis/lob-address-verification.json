@@ -1,0 +1,29 @@
+{
+  "slug": "lob-address-verification",
+  "name": "Lob Address Verification",
+  "provider": "Lob",
+  "category": "data-validation",
+  "description": "Validate, standardize, autocomplete and look up USPS-deliverable US postal addresses and ZIP codes.",
+  "summary": "Verify and standardize US postal addresses",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "month"
+  },
+  "terms": "Developer edition ($0/month) includes 300 live US verification requests per month with no payment method required; calls to /v1/us_verifications past 300 return HTTP 403 until a payment method is added ($0.05 per additional US verification). US autocomplete is included and ZIP lookups count toward US verification usage; international verifications and print/mail are not free. Rate limit is 300 calls per 5 seconds; Free Access Subscriptions carry no SLA and reselling the service is prohibited.",
+  "docs": "https://docs.lob.com/",
+  "source": "https://help.lob.com/address-verification/ready-to-start-av/av-pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /v1/us_verifications",
+    "POST /v1/us_autocompletions",
+    "POST /v1/us_zip_lookups"
+  ],
+  "tags": [
+    "address verification",
+    "usps",
+    "postal",
+    "autocomplete"
+  ]
+}

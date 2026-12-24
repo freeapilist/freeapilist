@@ -1,0 +1,28 @@
+{
+  "slug": "reed-jobseeker",
+  "name": "Reed Jobseeker API",
+  "provider": "Reed.co.uk",
+  "category": "jobs",
+  "description": "Search UK job listings and retrieve full vacancy details from Reed.co.uk by keyword, location, salary, and contract type.",
+  "summary": "Search UK job listings and details on Reed.co.uk",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2000,
+    "period": "hour"
+  },
+  "terms": "Self-service Jobseeker API keys require only a name and email (no payment method or recruiter account) and authenticate via HTTP Basic auth with the key as username and an empty password. Reed's fair-usage policy sets a default rolling limit of 2,000 Job Search requests per hour per key (up to 100 results per search call), returning 429 when exceeded with no overage billing. Recruiter and job-posting APIs are separate; review Reed.co.uk policies for commercial reuse.",
+  "docs": "https://www.reed.co.uk/developers/Jobseeker",
+  "source": "https://www.reed.co.uk/api/documentation/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/1.0/search",
+    "GET /api/1.0/jobs/{jobId}"
+  ],
+  "tags": [
+    "uk jobs",
+    "job search",
+    "vacancies",
+    "salaries"
+  ]
+}

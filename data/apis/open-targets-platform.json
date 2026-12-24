@@ -1,0 +1,27 @@
+{
+  "slug": "open-targets-platform",
+  "name": "Open Targets Platform",
+  "provider": "Open Targets",
+  "category": "health",
+  "description": "Query therapeutic drug targets, disease associations, genetic variants, drugs, and clinical evidence via GraphQL.",
+  "summary": "Query drug targets, diseases, and genetics data",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public GraphQL API",
+  "terms": "Free keyless GraphQL API updated quarterly under CC0 1.0 public domain dedication for academic and commercial use (citation requested; Apache 2.0 codebase). Enforces query depth and complexity limits and targets single-entity or short-list lookups; use bulk Parquet downloads or BigQuery for full exports.",
+  "docs": "https://platform-docs.opentargets.org/data-access/graphql-api",
+  "source": "https://platform-docs.opentargets.org/licence",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /graphql",
+    "GET /graphql/schema"
+  ],
+  "tags": [
+    "drug targets",
+    "genetics",
+    "diseases",
+    "graphql",
+    "bioinformatics"
+  ]
+}
