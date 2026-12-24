@@ -1,0 +1,36 @@
+{
+  "slug": "mail-tm",
+  "name": "Mail.tm",
+  "provider": "Mail.tm",
+  "category": "email",
+  "description": "Create disposable email addresses and read received test messages via REST endpoints or Mercure server-sent events.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 8,
+    "period": "second"
+  },
+  "terms": "Completely free with no API key, no signup, and no paid tiers, limited to 8 queries per second per IP address. Domain listing and account creation require no credentials; reading messages uses a Bearer token obtained programmatically from POST /token for the temporary address. Visible attribution linking back to mail.tm is required, and reselling paid API wrappers or mirroring/proxying the API is prohibited.",
+  "docs": "https://docs.mail.tm/",
+  "source": "https://docs.mail.tm/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /domains",
+    "POST /accounts",
+    "POST /token",
+    "GET /me",
+    "GET /messages",
+    "GET /messages/{id}",
+    "PATCH /messages/{id}",
+    "DELETE /messages/{id}",
+    "GET /sources/{id}"
+  ],
+  "tags": [
+    "disposable email",
+    "temp mail",
+    "email testing",
+    "test inbox",
+    "qa"
+  ],
+  "summary": "Disposable inboxes with live message events"
+}

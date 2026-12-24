@@ -1,0 +1,31 @@
+{
+  "slug": "crawlbrulee",
+  "name": "crawlbrulee",
+  "provider": "SC YLEMBYTES SRL",
+  "category": "development",
+  "description": "Extract page content, map site links, render browser pages, and capture screenshots synchronously or asynchronously through a credit-based web scraping API.",
+  "summary": "EU web scraping, site mapping, and screenshots",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "750 credits / month",
+  "terms": "Free plan (€0/month, no credit card required) provides 750 recurring monthly credits and 2 concurrent requests (50 sync and 100 async requests/minute; 10/minute for typing actions). HTTP scrape/map costs 1 credit, browser scrape 3, screenshot 5 (advanced proxy ×5); cached hits and failed scrapes cost 0 credits. Exhausted credits return HTTP 429 with no overage charges. Terms designate the free tier for evaluating and building, one free organization per legal entity.",
+  "docs": "https://crawlbrulee.com/docs/api-reference.html",
+  "source": "https://crawlbrulee.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/scrape",
+    "POST /api/map",
+    "POST /api/scrape/async",
+    "GET /api/scrape/status/{job_id}",
+    "GET /api/scrape/result/{job_id}",
+    "GET /api/usage",
+    "GET /api/whoami"
+  ],
+  "tags": [
+    "web scraping",
+    "site mapping",
+    "screenshots",
+    "html extraction"
+  ]
+}

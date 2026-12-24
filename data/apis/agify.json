@@ -1,0 +1,24 @@
+{
+  "slug": "agify",
+  "name": "Agify.io",
+  "provider": "Demografix",
+  "category": "development",
+  "description": "Estimate statistical age distributions and sample counts from first-name frequency data.",
+  "summary": "Estimate average age from first-name statistics",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "1,000 names / month",
+  "terms": "Free accounts include 1,000 names per month across Agify, Genderize and Nationalize without a credit card. Each name in a batch of up to 100 counts separately; requests past the limit return HTTP 429 with no overage fees. Lawful commercial integration is allowed, but building competing services, reselling raw predictions, unlawful discrimination, or presenting statistical estimates as verified individual facts is prohibited.",
+  "docs": "https://agify.io/documentation/api/reference",
+  "source": "https://agify.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "name statistics",
+    "age estimation",
+    "demographics"
+  ]
+}

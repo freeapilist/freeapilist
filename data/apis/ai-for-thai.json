@@ -1,0 +1,34 @@
+{
+  "slug": "ai-for-thai",
+  "name": "AI For Thai",
+  "provider": "NECTEC",
+  "category": "ai",
+  "description": "Tokenize, tag, translate, and analyze Thai text, speech, and images through NECTEC's Thai AI platform.",
+  "summary": "Thai NLP, translation, speech, and vision AI APIs",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free per-minute, daily & monthly quotas",
+  "terms": "Free limited service with recurring per-user minute, day, and month quotas plus system-wide per-second limits (exact per-service numbers are shown after free registration, with no payment card required; pass the issued key in the Apikey header). Restricted to study, testing, and prototyping; commercial use requires a separate agreement with NECTEC.",
+  "docs": "https://github.com/AIforThai/aiforthai",
+  "source": "https://v1.aiforthai.in.th/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /longan/tokenize",
+    "POST /longan/senttoken",
+    "POST /longan/tagger",
+    "POST /longan/tokentagger",
+    "POST /tner",
+    "POST /tagsuggestion",
+    "POST /textcleansing",
+    "POST /xiaofan-en-th/en2th",
+    "POST /xiaofan-en-th/th2en"
+  ],
+  "tags": [
+    "thai nlp",
+    "tokenization",
+    "translation",
+    "named entity recognition",
+    "machine learning"
+  ]
+}

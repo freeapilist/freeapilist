@@ -1,0 +1,27 @@
+{
+  "slug": "citedby",
+  "name": "CitedBy AI Crawler Access API",
+  "provider": "CitedBy",
+  "category": "development",
+  "description": "Check whether major AI and search crawlers are allowed by robots.txt and server responses on a public domain.",
+  "summary": "AI and search crawler access checks for domains.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 30,
+    "period": "hour"
+  },
+  "terms": "Public JSON access requires no API key or account and allows 30 requests per hour per IP address, including up to 12 sites per hour not checked in the past 6 hours (cached results do not count toward the 12-site cap). Commercial use in your own product is allowed, with a link to CitedBy required when displaying results to others.",
+  "docs": "https://citedby.eu/ai-access-api",
+  "source": "https://citedby.eu/ai-access-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/ai-access"
+  ],
+  "tags": [
+    "robots.txt",
+    "ai crawlers",
+    "seo",
+    "web crawlers"
+  ]
+}

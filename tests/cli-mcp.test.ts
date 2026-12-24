@@ -1,12 +1,18 @@
 import assert from "node:assert/strict"
 import { spawn } from "node:child_process"
-import { mkdtempSync, rmSync } from "node:fs"
+import { mkdtempSync, readFileSync, readdirSync, rmSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { join } from "node:path"
 import { test } from "node:test"
 import { runCli } from "../packages/freeapilist/cli.mjs"
-import { loadCatalog, searchCatalog, summarizeCategories } from "../packages/freeapilist/lib.mjs"
+import {
+  loadCatalog,
+  parseSearch,
+  searchCatalog,
+  summarizeCategories,
+} from "../packages/freeapilist/lib.mjs"
 import { handleMcpRequest } from "../packages/freeapilist/mcp.mjs"
+import { parseSearch as parseWebsiteSearch } from "../src/lib/directory.ts"
 
 const sampleCatalog = [
   {
@@ -89,6 +95,57 @@ test("searchCatalog filters by query, category, keyless access, commercial polic
     noKey: 1,
     commercialAllowed: 1,
   })
+})
+
+test("words such as free and API do not hide results in the command line or MCP server", async () => {
+  const slugs = (query: string) =>
+    searchCatalog(sampleCatalog, { query }).items.map(({ slug }: { slug: string }) => slug)
+  assert.deepEqual(slugs("weather"), ["open-meteo", "weatherapi"])
+  assert.deepEqual(slugs("best free weather for a list"), ["open-meteo", "weatherapi"])
+  assert.deepEqual(slugs("free currency api"), ["frankfurter"])
+  assert.equal(slugs("free apis").length, sampleCatalog.length)
+  assert.deepEqual(slugs("weather api"), ["weatherapi", "open-meteo"])
+  assert.deepEqual(slugs("GET /v1/latest"), ["frankfurter"])
+  assert.deepEqual(slugs("GET /api/v1/latest"), [])
+  assert.deepEqual(slugs("free gitlab api"), [])
+
+  const out: string[] = []
+  const deps = {
+    stdout: (line: string) => out.push(line),
+    catalogOptions: { catalog: sampleCatalog },
+  }
+  assert.equal(await runCli(["search", "free", "weather", "api", "--json"], deps), 0)
+  assert.equal(JSON.parse(out[0]).total, 2)
+
+  const call = await handleMcpRequest(
+    {
+      jsonrpc: "2.0",
+      id: 1,
+      method: "tools/call",
+      params: { name: "search_free_apis", arguments: { query: "free open meteo api" } },
+    },
+    deps.catalogOptions,
+  )
+  assert.ok(call?.result && "content" in call.result)
+  assert.equal(JSON.parse(call.result.content[0].text).results[0].slug, "open-meteo")
+})
+
+test("the website and the command line read a search the same way", () => {
+  const typed = [
+    "",
+    "  Best free APIs for sports? ",
+    "a an and api apis best by for free from in list of on open or public the to with",
+    "GET /api/v1/list",
+    "Open-Meteo",
+    "free api",
+  ]
+  for (const file of readdirSync("data/apis").filter((name) => name.endsWith(".json"))) {
+    const { name } = JSON.parse(readFileSync("data/apis/" + file, "utf8"))
+    // Single words show a difference between the two word lists.
+    typed.push(name, ...name.split(" ").map((word: string) => word + " data"))
+  }
+  for (const query of new Set(typed))
+    assert.deepEqual(parseSearch(query), parseWebsiteSearch(query), query)
 })
 
 test("loadCatalog caches responses and falls back to cached data during offline errors", async () => {

@@ -1,0 +1,27 @@
+{
+  "slug": "scrapeninja",
+  "name": "ScrapeNinja",
+  "provider": "ScrapeNinja",
+  "category": "development",
+  "description": "Fetch authorized public web pages with Chrome TLS fingerprinting or headless browser rendering and optional extractors.",
+  "summary": "Fetch pages with Chrome TLS or browser rendering",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100/mo on APIRoad; 500+50/mo on RapidAPI",
+  "terms": "Free $0/month hard-limited plans are available via APIRoad (100 monthly billing points, 30 req/min; /scrape-js and /v2/scrape-js cost 7 points and extractors add 1 to 2 points) or RapidAPI (500 non-JS and 50 JS requests/month, 20 req/min, $0 overage). Marketplace account and header key required.",
+  "docs": "https://scrapeninja.net/docs/",
+  "source": "https://apiroad.net/marketplace/apis/scrapeninja",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /scrape",
+    "POST /scrape-js",
+    "POST /v2/scrape-js"
+  ],
+  "tags": [
+    "web scraping",
+    "headless browser",
+    "html extraction",
+    "markdown"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "smally",
+  "name": "Smally",
+  "provider": "Larsen Utvikling",
+  "category": "art-design",
+  "description": "Compress, resize, crop, and convert AVIF, WebP, JPEG, PNG, and GIF images with explicit byte reporting.",
+  "summary": "Compress, resize, crop, and convert web images",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The Free API plan is $0 forever and includes 500 successful single-image operations per month with a hard quota stop and no accidental overages. Failed and canceled requests do not count toward quota. Images are capped at 40 MB and 50 megapixels and expire after 2 hours; users retain all rights to processed images.",
+  "docs": "https://smally.app/developers",
+  "source": "https://smally.app/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/v1/images/compress",
+    "POST /api/v1/images/resize",
+    "POST /api/v1/images/crop",
+    "POST /api/v1/images/convert",
+    "GET /api/v1/usage"
+  ],
+  "tags": [
+    "image compression",
+    "image resizing",
+    "format conversion",
+    "webp"
+  ]
+}
