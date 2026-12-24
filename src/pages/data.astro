@@ -1,0 +1,137 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Link from "../components/Link.astro"
+import { apis, repo } from "../lib/catalog"
+
+const downloadPath = "/api/v1/apis.json"
+const canonicalUrl = new URL("/data/", Astro.site).href
+const downloadUrl = new URL(downloadPath, Astro.site).href
+
+const fields = [
+  {
+    name: "auth",
+    meaning: "Simplest supported free access method: none, key, oauth, header, or account.",
+  },
+  {
+    name: "quota",
+    meaning:
+      "Documented request limit and time period (for example, 60 per hour), or null when no single count applies.",
+  },
+  {
+    name: "allowance",
+    meaning: "Optional short label for nonstandard limits or confirmed uncapped free access.",
+  },
+  {
+    name: "commercial",
+    meaning:
+      "Whether commercial use is allowed, restricted, or unknown under the provider's terms.",
+  },
+  {
+    name: "terms",
+    meaning:
+      "Summary of the free scope, quotas, attribution rules, and any card or payment restrictions.",
+  },
+  {
+    name: "source",
+    meaning:
+      "Public HTTPS link to the provider's documentation or pricing evidence for free access.",
+  },
+  {
+    name: "reviewed",
+    meaning: "UTC date in YYYY-MM-DD format when the evidence was last verified.",
+  },
+]
+
+const datasetSchema = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  name: "FreeAPIList Directory",
+  description: `Structured JSON catalog of ${apis.length} reviewed APIs with free access, including authentication requirements, request quotas, commercial terms, and official documentation links.`,
+  url: canonicalUrl,
+  license: "https://opensource.org/licenses/MIT",
+  isAccessibleForFree: true,
+  creator: {
+    "@type": "Organization",
+    name: "FreeAPIList",
+    url: Astro.site?.href,
+  },
+  distribution: [
+    {
+      "@type": "DataDownload",
+      encodingFormat: "application/json",
+      contentUrl: downloadUrl,
+    },
+  ],
+}
+---
+
+<Layout
+  title="JSON data"
+  description={`Download the FreeAPIList catalog of ${apis.length} free APIs as a single MIT-licensed JSON file, with no API key required.`}
+  breadcrumbs={[{ name: "Data" }]}
+>
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify(datasetSchema).replaceAll("<", "\\u003c")}
+  />
+  <h1>JSON catalog</h1>
+  <p class="lede">
+    The full directory of {apis.length} reviewed APIs is available as one static JSON file with no
+    API key required. It is published under the MIT license, so you can use it freely in your own
+    apps, scripts, and research projects.
+  </p>
+
+  <div class="data-actions">
+    <a class="btn primary" href={downloadPath} download="apis.json">
+      Download JSON file
+    </a>
+    <Link class="btn" href={repo + "/tree/main/data/apis"}>
+      Browse data/apis on GitHub
+    </Link>
+  </div>
+
+  <section class="timeline">
+    <h2 class="section-title">Key fields in each entry</h2>
+    <dl class="field-list">
+      {fields.map((field) => (
+        <div class="field-row">
+          <dt>
+            <code>{field.name}</code>
+          </dt>
+          <dd>{field.meaning}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+</Layout>
+
+<style>
+  .data-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0 0 28px;
+  }
+  .field-list {
+    margin: 0;
+    display: grid;
+    gap: 12px;
+    max-width: 760px;
+  }
+  .field-row {
+    display: grid;
+    gap: 4px;
+    padding: 12px 14px;
+    border: 1px solid var(--edge);
+    border-radius: var(--radius);
+    background: var(--surface, white);
+  }
+  .field-row dt {
+    font-weight: 600;
+  }
+  .field-row dd {
+    margin: 0;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+</style>
