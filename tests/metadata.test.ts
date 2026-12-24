@@ -1,7 +1,7 @@
 import assert from "node:assert/strict"
 import { readFileSync, readdirSync } from "node:fs"
 import { test } from "node:test"
-import { apiMetadata, categoryMetadata } from "../src/lib/metadata.ts"
+import { apiMetadata, categoryMetadata, helpWanted } from "../src/lib/metadata.ts"
 import { categories, product } from "../src/lib/schema.ts"
 
 const rows = readdirSync("data/apis")
@@ -72,4 +72,12 @@ test("category counts match the no-key filter without promising keyless access e
   assert.match(categoryMetadata(category, [none, header]).description, /All 2 public APIs/)
   assert.doesNotMatch(categoryMetadata(category, [key, key]).description, /without|no API key/)
   assert.doesNotMatch(categoryMetadata(category, []).title, /^0 /)
+})
+
+test("only categories with fewer than ten listings ask for help", () => {
+  assert.match(helpWanted(0), /^Help wanted: no APIs here yet\./)
+  assert.match(helpWanted(1), /^Help wanted: only 1 API here so far\./)
+  assert.match(helpWanted(9), /^Help wanted: only 9 APIs here so far\./)
+  assert.equal(helpWanted(10), "")
+  assert.equal(helpWanted(1000), "")
 })
