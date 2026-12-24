@@ -8,7 +8,7 @@
   "commercial": "allowed",
   "quota": null,
   "allowance": "100 running hours a month on a 1 GB VM",
-  "terms": "One free VM per person after a GitHub sign-in (account at least 30 days old), no card: 1 GB RAM, 10 GB disk and 100 running hours a month, counted only while it runs. It sleeps after 15 idle minutes and wakes on an API call, SSH or web request. CPU and network speed are limited and port 25 is closed. When the hours are used up it sleeps until the 1st of the next month (UTC) unless a card is added, which makes it a paid 1 GB VM at up to $2 a month. Free VMs unused for 30 days are deleted.",
+  "terms": "Free places are limited. When they are full, as on 2026-12-24, new sign-ups join a waiting list. One free VM per person after a GitHub sign-in (account at least 30 days old), no card: 1 GB RAM, 10 GB disk and 100 running hours a month, counted only while it runs. It sleeps after 15 idle minutes and wakes on an API call, SSH or web request. CPU and network speed are limited and port 25 is closed. When the hours are used up it sleeps until the 1st of the next month (UTC) unless a card is added, which makes it a paid 1 GB VM at up to $2 a month. Free VMs unused for 30 days are deleted.",
   "docs": "https://pc.place/docs/agents.md",
   "source": "https://pc.place/free",
   "reviewed": "2026-12-24",
