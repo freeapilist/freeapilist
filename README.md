@@ -118,7 +118,7 @@ APIs qualify if they offer ongoing free access or a recurring free allowance. Ti
 
 Free plans can have rate limits, attribution requirements, commercial restrictions or overage fees. Check the provider’s current terms before using an API in production. We don’t continuously monitor uptime or response quality.
 
-[Suggest an API or submit a correction](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Review private candidates](docs/imports.md) · [Release checklist](docs/launch.md)
+[Suggest an API or submit a correction](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Review private candidates](docs/imports.md)
 
 ### Add a badge to your project
 
@@ -140,7 +140,7 @@ npm run test:e2e
 npm run preview
 ```
 
-Open the **Directory checks** summary on a pull request for the catalog diff, evidence, warnings and test outcomes. See [contributor checks](CONTRIBUTING.md#check-your-changes) and the [release and rollback guide](docs/launch.md#release-verification-and-rollback).
+Open the **Directory checks** summary on a pull request for the catalog diff, evidence, warnings and test outcomes. See [contributor checks](CONTRIBUTING.md#check-your-changes).
 
 The build creates static HTML and a read-only JSON export at `/api/v1/apis.json`. It checks catalog coverage, matching filenames, canonical URLs, breadcrumbs, robots directives, internal links and sitemap membership. CI also exercises the browser flows. For a separate, offline million-row import test, run `python3 scripts/scale.py`. This uses synthetic input inside a temporary folder.
 
@@ -152,7 +152,7 @@ The website works without payment credentials. A Cloudflare Worker verifies PayP
 
 `npm run test:sponsor-build` runs three isolated builds against a local test service. It checks approved, pending and expired bookings, disables paid content during outages, and scans public output for leaked credentials and payment references. Two simulated outages produce expected warnings.
 
-Start with the [sponsorship launch steps](docs/launch.md#5-enable-sponsorships). See the [approved design and requirements](docs/homepage-sponsorships-prd.md), [PayPal Worker setup](workers/sponsor-webhook/README.md) and [review and deployment guide](docs/sponsor-automation.md).
+See the [PayPal Worker setup](workers/sponsor-webhook/README.md).
 
 ## Architecture
 
