@@ -1,9 +1,10 @@
 ---
+import { Plus } from "@lucide/astro"
 import Layout from "../../layouts/Layout.astro"
 import CategorySponsor from "../../components/CategorySponsor.astro"
 import Directory from "../../components/Directory.astro"
 import { apis, categories } from "../../lib/catalog"
-import { categoryMetadata } from "../../lib/metadata"
+import { categoryMetadata, helpWanted } from "../../lib/metadata"
 export function getStaticPaths() {
   return categories.map((category) => ({ params: { slug: category.slug }, props: { category } }))
 }
@@ -11,6 +12,7 @@ const { category } = Astro.props
 const title = category.name + " APIs"
 const items = apis.filter((api) => api.category === category.slug)
 const metadata = categoryMetadata(category, items)
+const help = helpWanted(items.length)
 ---
 
 <Layout
@@ -21,8 +23,19 @@ const metadata = categoryMetadata(category, items)
   <div class="page-intro">
     <h1>{title}</h1>
     <p class="lede">{category.summary}</p>
+    {help && <p class="help">{help}</p>}
+    <a class="btn" href={"/submit/?category=" + category.slug + "#builder"}>
+      <Plus size={18} />
+      Add an API to this category
+    </a>
   </div>
   <Directory mode="category" items={items}>
     <CategorySponsor slot="promotion" category={category} />
   </Directory>
 </Layout>
+
+<style>
+  .help {
+    margin-bottom: 16px;
+  }
+</style>

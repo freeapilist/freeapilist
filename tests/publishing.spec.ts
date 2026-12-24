@@ -15,6 +15,14 @@ test.describe("static navigation", () => {
     await expect(page.locator("code").first()).toContainText("GET /v1/forecast")
   })
 
+  test("a category page leads to the submission page without JavaScript", async ({ page }) => {
+    await page.goto("/category/weather/")
+    await page.getByRole("link", { name: "Add an API to this category" }).click()
+    await expect(page).toHaveURL("/submit/?category=weather#builder")
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Submit a free API")
+    await expect(page.locator("#builder summary")).toBeVisible()
+  })
+
   test("@smoke missing API deep links return an actual 404", async ({ page }) => {
     const response = await page.goto("/api/_missing_listing_/")
     expect(response?.status()).toBe(404)

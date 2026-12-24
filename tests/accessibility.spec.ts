@@ -36,6 +36,10 @@ test("tablet category supports keyboard navigation and accessible filters", asyn
   await expect(page.getByRole("link", { name: "Skip to content" })).toBeFocused()
   await page.keyboard.press("Enter")
   await expect(page.getByRole("main")).toBeFocused()
+  for (const name of ["Directory", "All categories", "Add an API to this category"]) {
+    await page.keyboard.press(tab)
+    await expect(page.getByRole("main").getByRole("link", { name, exact: true })).toBeFocused()
+  }
   await page.keyboard.press("Control+k")
   await expect(page.getByRole("searchbox")).toBeFocused()
   await page.keyboard.press(tab)
