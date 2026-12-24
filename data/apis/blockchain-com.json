@@ -1,0 +1,32 @@
+{
+  "slug": "blockchain-com",
+  "name": "Blockchain.com Explorer API",
+  "provider": "Blockchain.com",
+  "category": "blockchain",
+  "description": "Query Bitcoin and Ethereum address balances, transactions, and on-chain explorer data.",
+  "summary": "Bitcoin and Ethereum address and tx explorer data",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "day"
+  },
+  "terms": "The published Free plan offers 300 requests per day at 3 requests per second for Bitcoin and Ethereum address and transaction endpoints with no credit card required. Requests also work without an API key under default IP rate limits, and excess calls are throttled rather than billed. Charts, extra chains, higher tiers, and x402 pay-per-request routes are paid.",
+  "docs": "https://www.blockchain.com/explorer/docs",
+  "source": "https://www.blockchain.com/explorer/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /explorer-gateway-kt/btc/address",
+    "POST /explorer-gateway-kt/btc/address/transactions",
+    "POST /explorer-gateway-kt/btc/transaction",
+    "POST /explorer-gateway-kt/eth/address",
+    "POST /explorer-gateway-kt/eth/transaction"
+  ],
+  "tags": [
+    "Bitcoin",
+    "Ethereum",
+    "block explorer",
+    "transactions",
+    "addresses"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "qr-api",
+  "name": "qr-api",
+  "provider": "qr-api",
+  "category": "development",
+  "description": "Generate customized PNG, JPEG, or WEBP QR code images with optional embedded logos.",
+  "summary": "QR code images with colors and embedded logos",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "The Free tier provides 50 requests per day at $0/month with an email-linked X-API-Key header and no password or credit card required. It is hosted on an IP-derived sslip.io address with no published commercial terms and unverified email-based key recovery.",
+  "docs": "https://qr-api.62-238-102-93.sslip.io/docs",
+  "source": "https://qr-api.62-238-102-93.sslip.io/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /qr",
+    "POST /qr/logo",
+    "GET /me"
+  ],
+  "tags": [
+    "qr code",
+    "image generation",
+    "logo embedding",
+    "png"
+  ]
+}

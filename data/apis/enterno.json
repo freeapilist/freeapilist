@@ -1,0 +1,32 @@
+{
+  "slug": "enterno",
+  "name": "Enterno API",
+  "provider": "Enterno.io",
+  "category": "development",
+  "description": "Inspect HTTP headers, DNS records, TLS certificates, WHOIS data, redirect chains, and IP details over HTTP.",
+  "summary": "Keyless DNS, SSL, WHOIS, and HTTP diagnostic API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Keyless open API; 200/day free key",
+  "terms": "Nineteen read-only diagnostic endpoints under /api/open/ work without a key or account (CORS-enabled, 60-second cache, IP rate-limited). An optional free Scout account (no credit card; reverts automatically after a 14-day Navigator trial) adds keyed REST API v4 access with 200 requests per day, 60 requests per minute, and 10 uptime monitors. Authorized targets only.",
+  "docs": "https://enterno.io/en/api-docs",
+  "source": "https://enterno.io/en/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/open/headers",
+    "GET /api/open/dns",
+    "GET /api/open/ssl",
+    "GET /api/open/whois",
+    "GET /api/open/ip",
+    "GET /api/open/http-status",
+    "GET /api/open/redirects"
+  ],
+  "tags": [
+    "dns",
+    "ssl",
+    "http headers",
+    "whois",
+    "website monitoring"
+  ]
+}

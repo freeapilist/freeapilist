@@ -1,0 +1,29 @@
+{
+  "slug": "filestack",
+  "name": "Filestack",
+  "provider": "Filestack",
+  "category": "cloud-storage",
+  "description": "Upload, store, transform, and deliver user files and media through HTTP endpoints and managed cloud storage.",
+  "summary": "Upload, transform, and deliver files via CDN",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "500 uploads, 1,000 transforms, 1 GB / mo",
+  "terms": "Permanent free plan requires no credit card and includes 500 monthly uploads, 1,000 transformations, 1 GB bandwidth, 1 GB storage, 1 workflow, and a 20 MB max file size. Per Service Terms Section 3.3, free-plan accounts are not charged overage fees and may be blocked until the next monthly billing cycle. Commercial use inside your own revenue-generating app is permitted; standalone resale is prohibited and an API key is limited to one domain or mobile app without written permission.",
+  "docs": "https://www.filestack.com/docs/api/file/",
+  "source": "https://www.filestack.com/pricing/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/store/S3",
+    "GET /api/file/{handle}",
+    "POST /api/file/{handle}",
+    "DELETE /api/file/{handle}"
+  ],
+  "tags": [
+    "file uploads",
+    "cloud storage",
+    "image transformations",
+    "cdn",
+    "media"
+  ]
+}

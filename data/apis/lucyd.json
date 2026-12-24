@@ -1,0 +1,30 @@
+{
+  "slug": "lucyd",
+  "name": "Lucyd",
+  "provider": "Lucyd",
+  "category": "cryptocurrency",
+  "description": "Query Bitcoin Up or Down prediction markets, live fills, trader stats and historical order books on Lucyd's Sepolia testnet.",
+  "summary": "Bitcoin prediction markets, trades and order books",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No key; CC BY 4.0 public data",
+  "terms": "Public REST, WebSocket, CSV, and Parquet datasets on Ethereum Sepolia testnet require no API key or signup and list no fixed request cap (up to 1,000 JSON rows or 20,000 CSV rows per call). Data is shared under CC BY 4.0, allowing commercial use with credit to Lucyd. Order placement on the CLOB requires EIP-712 wallet authentication and trading excludes US and sanctioned jurisdictions.",
+  "docs": "https://lucyd.trade/api-docs",
+  "source": "https://lucyd.trade/data",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /markets",
+    "GET /markets/{address}",
+    "GET /trades",
+    "GET /positions",
+    "GET /traders",
+    "GET /health"
+  ],
+  "tags": [
+    "prediction markets",
+    "Bitcoin",
+    "order book",
+    "Sepolia testnet"
+  ]
+}

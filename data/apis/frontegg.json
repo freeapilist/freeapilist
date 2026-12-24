@@ -1,0 +1,27 @@
+{
+  "slug": "frontegg",
+  "name": "Frontegg",
+  "provider": "Frontegg",
+  "category": "authentication",
+  "description": "Authenticate users, issue vendor tokens and manage multi-tenant organizations and SSO connections.",
+  "summary": "Customer authentication, SSO and tenant management.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "7,500 monthly active users",
+  "terms": "Pay as you go is $0 per month for up to 7,500 monthly active users and five enterprise SSO or SCIM connections, with unlimited organizations and one custom domain. No credit card is required to start. General API limits start at 100 requests per minute per IP on the entry tier, and exceeding plan limits requires paid billing.",
+  "docs": "https://developers.frontegg.com/ciam/api/overview",
+  "source": "https://frontegg.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /auth/vendor",
+    "GET /identity/resources/users/v3/me",
+    "GET /tenants/resources/tenants/v2"
+  ],
+  "tags": [
+    "ciam",
+    "sso",
+    "scim",
+    "multi-tenant"
+  ]
+}
