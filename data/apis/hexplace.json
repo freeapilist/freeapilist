@@ -1,0 +1,34 @@
+{
+  "slug": "hexplace",
+  "name": "hexplace",
+  "provider": "hexplace",
+  "category": "open-data",
+  "description": "Fetch open climate normals, housing costs, walkable amenities, transport access, natural hazards, and rankings for towns across Europe.",
+  "summary": "European town climate, housing, and amenity data",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free keyless access",
+  "terms": "Free keyless JSON API with open CORS and no registration required. Licensed under CC BY 4.0 requiring attribution and a link to the matching hexplace page (values sourced from OpenStreetMap remain under ODbL). No published numeric request cap; use responsibly.",
+  "docs": "https://hexplace.org/api/v1/openapi.json",
+  "source": "https://hexplace.org/llms.txt",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/",
+    "GET /api/v1/search",
+    "GET /api/v1/{country}/towns",
+    "GET /api/v1/{country}/towns/{slug}",
+    "GET /api/v1/{country}/towns/{slug}/months/{mm}",
+    "GET /api/v1/{country}/rankings",
+    "GET /api/v1/{country}/rankings/{id}",
+    "GET /api/v1/{country}/where/{mm}"
+  ],
+  "tags": [
+    "europe",
+    "towns",
+    "climate",
+    "housing",
+    "open-data",
+    "cc-by-4.0"
+  ]
+}

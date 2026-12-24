@@ -1,0 +1,32 @@
+{
+  "slug": "ducks-unlimited-open-data",
+  "name": "Ducks Unlimited Open Data Portal",
+  "provider": "Ducks Unlimited",
+  "category": "open-data",
+  "description": "Search Ducks Unlimited conservation GIS datasets, wetland inventories, and chapter locations via OGC API Records and ArcGIS REST endpoints.",
+  "summary": "Wetlands, conservation GIS, and chapter datasets",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Unmetered public OGC & REST access",
+  "terms": "Public read-only access with no API key required across the OGC API Records catalog, DCAT data.json feed, and linked ArcGIS FeatureServer layers (up to 1,000–2,000 records per feature query). Most spatial datasets—including DU University Chapters, DU Regions, and Minnesota Restorable Wetlands—are licensed under CC BY-NC 4.0 (Attribution-NonCommercial); check per-dataset license metadata before reuse.",
+  "docs": "https://gis.ducks.org/api/search/definition/",
+  "source": "https://gis.ducks.org/data.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/search/v1",
+    "GET /api/search/v1/collections",
+    "GET /api/search/v1/collections/{collectionId}/items",
+    "GET /api/search/v1/collections/{collectionId}/items/{itemId}",
+    "GET /api/search/v1/rest/services/collections/{collectionId}/geoservice/FeatureServer/{layerIndex}/query",
+    "GET /data.json"
+  ],
+  "tags": [
+    "gis",
+    "open data",
+    "wetlands",
+    "conservation",
+    "arcgis",
+    "ogc"
+  ]
+}

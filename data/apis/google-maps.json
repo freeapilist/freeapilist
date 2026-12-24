@@ -1,0 +1,30 @@
+{
+  "slug": "google-maps",
+  "name": "Google Maps",
+  "provider": "Google",
+  "category": "geolocation",
+  "description": "Prototype geocoding, reverse geocoding, place search, route calculation and map rendering using a no-billing Google Maps Demo Key.",
+  "summary": "Geocoding, places and routes via Maps Demo Key.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 requests / day per supported API",
+  "terms": "The no-cost Maps Demo Key requires a personal Google Account (Workspace accounts excluded) with no credit card or Cloud Billing setup, and provides 100 requests per day to each supported API (Geocoding API v4, Places API (New), Compute Routes, Weather API and Maps JavaScript API). Usage pauses automatically at the daily cap with zero risk of charges. Strictly for evaluation and prototyping; production use requires upgrading to a billing-enabled Cloud project where pay-as-you-go charges apply after monthly free usage caps.",
+  "docs": "https://developers.google.com/maps/demo-key",
+  "source": "https://developers.google.com/maps/demo-key",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v4/geocode/address",
+    "GET /v4/geocode/location",
+    "POST /v4/geocode/destinations",
+    "POST /v1/places:searchText",
+    "POST /directions/v2:computeRoutes"
+  ],
+  "tags": [
+    "geocoding",
+    "maps",
+    "places",
+    "routing",
+    "reverse geocoding"
+  ]
+}

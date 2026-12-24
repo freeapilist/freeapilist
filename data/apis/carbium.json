@@ -1,0 +1,27 @@
+{
+  "slug": "carbium",
+  "name": "Carbium",
+  "provider": "Carbium",
+  "category": "blockchain",
+  "description": "Read Solana network metadata, token liquidity prices, and DEX swap route quotes over JSON-RPC.",
+  "summary": "Solana metadata, token prices, and DEX quotes.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Keyless requests to services.carbium.sh allow 30 calls per minute per IP across 12 read and quote methods (getEpochInfo, getSlot, getBlockHeight, getVersion, getLatestBlockhash, isBlockhashValid, getGenesisHash, getHealth, health, prices, quote, and swap) without signup or credits. A free account key unlocks 10 calls per second on the credit-free Quote plane, whereas general keyed RPC methods only include a one-time 500,000-credit signup grant. Commercial apps are allowed, but reselling raw data as a standalone feed is prohibited.",
+  "docs": "https://carbium.sh/docs/endpoints",
+  "source": "https://carbium.sh/docs/auth",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /"
+  ],
+  "tags": [
+    "solana",
+    "json-rpc",
+    "dex quotes",
+    "token prices"
+  ]
+}

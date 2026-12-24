@@ -1,0 +1,29 @@
+{
+  "slug": "dropmail",
+  "name": "DropMail",
+  "provider": "DropMail.me",
+  "category": "email",
+  "description": "Create disposable email sessions, list domains, and receive incoming messages and extracted verification codes over GraphQL or WebSockets.",
+  "summary": "Disposable inboxes over GraphQL and WebSockets",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free renewable tokens, sliding limits",
+  "terms": "Free donation-supported API with no account signup or credit card. Generate renewable API tokens directly on the docs page (1-hour and 1-day tokens need no CAPTCHA; 7/30/90-day tokens require a CAPTCHA) or use OAuth 2.1 for multi-user apps, passed in the URL or Bearer header. Sliding-window rate limits apply per token and return RATE_LIMIT_EXCEEDED rather than billing overages. Commercial usage terms are not specified.",
+  "docs": "https://dropmail.me/api/",
+  "source": "https://dropmail.me/api/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/graphql/-",
+    "GET /api/graphql/-",
+    "POST /api/oauth/token",
+    "POST /api/mcp"
+  ],
+  "tags": [
+    "disposable email",
+    "graphql",
+    "email testing",
+    "websocket",
+    "mcp"
+  ]
+}

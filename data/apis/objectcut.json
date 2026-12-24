@@ -1,0 +1,27 @@
+{
+  "slug": "objectcut",
+  "name": "ObjectCut",
+  "provider": "ObjectCut",
+  "category": "art-design",
+  "description": "Remove image backgrounds or foregrounds automatically from a public URL or base64 image.",
+  "summary": "Remove image backgrounds or foregrounds via AI",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "The free BASIC plan on RapidAPI includes 50 requests per month as a hard limit ($0 overage; requests stop at the quota) and 1 request per second. Access requires a RapidAPI account and key, and RapidAPI may require a payment card on file for freemium subscriptions.",
+  "docs": "https://objectcut.com/",
+  "source": "https://rapidapi.com/objectcut.api/api/background-removal/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /remove"
+  ],
+  "tags": [
+    "background removal",
+    "image segmentation",
+    "cutouts",
+    "photography"
+  ]
+}

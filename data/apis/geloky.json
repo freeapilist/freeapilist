@@ -1,0 +1,37 @@
+{
+  "slug": "geloky",
+  "name": "Geloky Geocoding",
+  "provider": "Geloky",
+  "category": "geolocation",
+  "description": "Geocode addresses, reverse geocode coordinates, calculate distances and routes, and look up US ZIP codes, counties and cities.",
+  "summary": "Forward, reverse, batch geocoding and distances.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 lookups & 1,000 requests / month",
+  "terms": "The free Basic plan on RapidAPI provides 100 monthly lookups and 1,000 monthly requests with hard limits and $0 overages; weighted lookup rules apply by endpoint and options (for example, 1 per address, 3 per road distance, +1 for extra columns or cleaning). Subscribe with a RapidAPI key and check RapidAPI marketplace billing requirements first. Direct access on geloky.com uses a separate prepaid wallet.",
+  "docs": "https://rapidapi.com/samsandr1996-4VrhG4ruory/api/geocoding-forward-and-reverse",
+  "source": "https://rapidapi.com/samsandr1996-4VrhG4ruory/api/geocoding-forward-and-reverse/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /geocode",
+    "GET /reverse-geocode",
+    "POST /geocode-batch",
+    "POST /reverse-geocode-batch",
+    "GET /distance",
+    "GET /route",
+    "POST /distance-matrix",
+    "POST /nearest-location",
+    "GET /zip-radius",
+    "GET /zip-lookup",
+    "GET /county-lookup",
+    "GET /city-lookup"
+  ],
+  "tags": [
+    "geocoding",
+    "reverse geocoding",
+    "distance matrix",
+    "routing",
+    "zip codes"
+  ]
+}

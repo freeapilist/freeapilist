@@ -1,0 +1,29 @@
+{
+  "slug": "ipkit",
+  "name": "IPKit",
+  "provider": "IPKit",
+  "category": "geolocation",
+  "description": "Look up the caller's IP or any public IPv4 or IPv6 address for geolocation, ASN, routing and security metadata.",
+  "summary": "Edge JSON IP geolocation, ASN and security",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "minute"
+  },
+  "terms": "Callers need no API key or signup and get 300 requests per 60 seconds per connecting client IP with open CORS headers; excess calls return HTTP 429 with a 60-second Retry-After. Private and reserved IP ranges return HTTP 400. There is no published SLA or explicit commercial license, so keep traffic reasonable and check rights before production use.",
+  "docs": "https://ipkit.dev/docs",
+  "source": "https://ipkit.dev/docs",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/my-ip",
+    "GET /api/ip/{ip}",
+    "GET /{ip}"
+  ],
+  "tags": [
+    "ip geolocation",
+    "asn",
+    "ipv6",
+    "ip lookup"
+  ]
+}

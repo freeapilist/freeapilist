@@ -1,0 +1,31 @@
+{
+  "slug": "longevity-world-cup",
+  "name": "Longevity World Cup Public API",
+  "provider": "Longevity World Cup",
+  "category": "health",
+  "description": "Retrieve public Longevity World Cup competition leaderboards, athlete biomarker submissions, and events, or calculate Pheno Age and Bortz Age scores.",
+  "summary": "Biological age calculators and leaderboard data",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access, no stated limit",
+  "terms": "Free public JSON API with no authentication, HTTPS, open CORS, and no stated request quota. Serves public competition data voluntarily submitted by participating athletes alongside stateless Pheno Age and Bortz Age calculators. Open-source platform codebase is MIT-licensed; respect robots.txt exclusions for private submission and account routes.",
+  "docs": "https://longevityworldcup.com/swagger/index.html",
+  "source": "https://longevityworldcup.com/swagger/v1/swagger.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/data/athletes",
+    "GET /api/data/divisions",
+    "GET /api/data/flags",
+    "GET /api/events",
+    "POST /api/data/pheno-age",
+    "POST /api/data/bortz-age",
+    "POST /api/data/hypothetical-rank"
+  ],
+  "tags": [
+    "longevity",
+    "biomarkers",
+    "biological age",
+    "leaderboards"
+  ]
+}

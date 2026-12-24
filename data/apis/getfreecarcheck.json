@@ -1,0 +1,35 @@
+{
+  "slug": "getfreecarcheck",
+  "name": "GetFreeCarCheck",
+  "provider": "GetFreeCarCheck",
+  "category": "transport",
+  "description": "Query UK car and van reliability, MOT failure rates, common defects, mileage norms, safety recalls, CO2 emissions, and Euro standards derived from over 89 million DVSA MOT tests.",
+  "summary": "UK car MOT reliability, defects and recall data",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Unlimited model data; 500 reg/mo w/ free key",
+  "terms": "Ten model-data endpoints require no API key, enable CORS, and are free and unlimited under fair use. Optional registration-lookup, road-tax, and clean-air-zone endpoints require a free email-issued X-Api-Key (no credit card): 500 lookups/month at 5 requests per 10 seconds, pausing at the limit with no overage bills (MOT records may not be resold as a standalone lookup service). Derived figures are CC BY 4.0 requiring 'Data: GetFreeCarCheck' attribution linking to getfreecarcheck.co.uk; underlying public sector data is OGL v3.0.",
+  "docs": "https://getfreecarcheck.co.uk/developers/docs",
+  "source": "https://getfreecarcheck.co.uk/developers",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/models",
+    "GET /v1/models/{make}",
+    "GET /v1/models/{make}/{model}",
+    "GET /v1/reliability/{make}/{model}",
+    "GET /v1/defects/{make}/{model}",
+    "GET /v1/mileage/{make}/{model}",
+    "GET /v1/recalls/{make}/{model}",
+    "GET /v1/emissions/{make}/{model}",
+    "GET /v1/rankings",
+    "GET /v1/national"
+  ],
+  "tags": [
+    "vehicles",
+    "uk mot",
+    "reliability",
+    "recalls",
+    "emissions"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "brasilapi",
+  "name": "BrasilAPI",
+  "provider": "BrasilAPI",
+  "category": "government",
+  "description": "Query Brazilian public reference data including postal codes, IBGE states and municipalities, banks, holidays, FIPE vehicles, PIX participants, and CNPJ records.",
+  "summary": "Brazilian postal, IBGE, banks, holidays & CNPJ",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free keyless beta API",
+  "terms": "Free keyless community beta API with no fixed numeric request quota. Terms of use prohibit automated crawling, full-dataset scans, and looping over identifier ranges; traffic must match normal user-driven lookups. The source code is MIT-licensed, while hosted API commercial terms remain draft beta.",
+  "docs": "https://brasilapi.com.br/docs",
+  "source": "https://brasilapi.com.br/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/ibge/uf/v1",
+    "GET /api/banks/v1",
+    "GET /api/feriados/v1/{ano}",
+    "GET /api/cep/v2/{cep}",
+    "GET /api/cnpj/v1/{cnpj}",
+    "GET /api/status/v1"
+  ],
+  "tags": [
+    "brazil",
+    "cep",
+    "ibge",
+    "banks",
+    "holidays",
+    "cnpj"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "not-human-search",
+  "name": "Not Human Search API",
+  "provider": "Not Human Search",
+  "category": "ai",
+  "description": "Search agent-ready websites, APIs, and MCP servers ranked by machine-readable readiness signals without an API key.",
+  "summary": "Keyless search API for agent-ready sites and MCPs",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 240,
+    "period": "hour"
+  },
+  "terms": "Ongoing free keyless discovery with no account or credit card: 240 search requests/hour per client, 20 live MCP verifications/hour per client, and 10 on-demand site checks/hour per IP (HTTP 429 resets after the window). Optional paid priority API keys ($9.99/month for 50,000 priority calls) only raise hourly ceilings and fall back to free limits without a payment wall. Organic rank is never paid, raw queries and agent identities are not sold, and no separate general commercial-license terms page is published beyond /privacy.",
+  "docs": "https://nothumansearch.ai/openapi.yaml",
+  "source": "https://nothumansearch.ai/llms.txt",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/site/{domain}",
+    "GET /api/v1/top",
+    "GET /api/v1/categories",
+    "GET /api/v1/stats",
+    "GET /api/v1/verify-mcp",
+    "POST /api/v1/check"
+  ],
+  "tags": [
+    "ai-agents",
+    "search",
+    "mcp",
+    "openapi",
+    "llms-txt"
+  ]
+}

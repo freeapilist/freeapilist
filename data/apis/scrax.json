@@ -1,0 +1,30 @@
+{
+  "slug": "scrax",
+  "name": "Scrax",
+  "provider": "mtaah operators",
+  "category": "development",
+  "description": "Fetch static or JavaScript-rendered HTML from authorized public web pages with credit metering only on successful scrapes.",
+  "summary": "Static and JS web page HTML scraping API",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The public RapidAPI BASIC plan is $0 per month with a hard limit of 100 requests per month and $0 overages across all endpoints, at up to 20 requests per second. A RapidAPI account and subscription are required; review RapidAPI marketplace billing and terms before subscribing.",
+  "docs": "https://rapidapi.com/mtaahoperators/api/scrax",
+  "source": "https://rapidapi.com/mtaahoperators/api/scrax/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /scrape",
+    "GET /balance",
+    "GET /usage",
+    "GET /health"
+  ],
+  "tags": [
+    "web scraping",
+    "html extraction",
+    "headless browser",
+    "javascript rendering"
+  ]
+}

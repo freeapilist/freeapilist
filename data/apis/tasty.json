@@ -1,0 +1,33 @@
+{
+  "slug": "tasty",
+  "name": "Tasty",
+  "provider": "Api Dojo",
+  "category": "food",
+  "description": "Search Tasty recipes, tags, feeds, autocomplete suggestions, tips, and similar dishes.",
+  "summary": "Recipe search, tips, tags and feed lookups",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The free RapidAPI Basic plan provides 500 requests per month across all endpoints as a hard limit at $0 with no overage fees, capped at 5 requests per second. A RapidAPI key is required, and RapidAPI docs note freemium listings require a credit card on file even for Basic plans.",
+  "docs": "https://rapidapi.com/apidojo/api/tasty",
+  "source": "https://rapidapi.com/apidojo/api/tasty/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /recipes/auto-complete",
+    "GET /recipes/list",
+    "GET /recipes/list-similarities",
+    "GET /recipes/get-more-info",
+    "GET /tips/list",
+    "GET /tags/list",
+    "GET /feeds/list"
+  ],
+  "tags": [
+    "recipes",
+    "cooking",
+    "ingredients",
+    "food"
+  ]
+}

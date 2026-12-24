@@ -1,0 +1,32 @@
+{
+  "slug": "pinnfeed",
+  "name": "PinnFeed",
+  "provider": "PinnFeed",
+  "category": "sports",
+  "description": "Query Pinnacle pre-match and live main-line odds, event listings and no-vig fair prices over REST.",
+  "summary": "Delayed Pinnacle odds, lines and no-vig prices",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Permanent $0 Free plan requires email signup with no credit card (distinct from 3-day paid trials requiring a card). Includes 1,000 REST requests/day (resets 00:00 UTC), 1 req/s, 1 GB/day REST bandwidth, 30-second data delay, 2 sports of choice, main lines only, no-vig fair odds and delayed MCP access; over-limit calls return HTTP 429 with no overage billing. WebSocket, SSE drops, alternate lines and closing-line history require paid plans. Per Terms section 6.1, Free is for evaluation only: no commercial/production use, bulk archiving, AI/ML training or third-party redistribution. Independent service not affiliated with Pinnacle; 18+ only.",
+  "docs": "https://pinnfeed.io/docs",
+  "source": "https://pinnfeed.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/sports",
+    "GET /v1/events",
+    "GET /v1/events/{id}",
+    "GET /v1/odds",
+    "GET /v1/account"
+  ],
+  "tags": [
+    "pinnacle",
+    "sports odds",
+    "no-vig",
+    "live odds",
+    "mcp"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "football98",
+  "name": "Football98",
+  "provider": "GiulianoCrescimbeni",
+  "category": "sports",
+  "description": "Query football league tables, fixtures, results, team squads, news, and transfers across competitions.",
+  "summary": "Football tables, fixtures, results, and transfers.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Free RapidAPI Basic plan includes 100 requests/day (hard limit) and 1,000 requests/hour, with a 10,240 MB/month platform bandwidth allowance (+$0.001/MB overage). RapidAPI requires a credit card on file for freemium APIs that offer paid tiers with overages. Commercial terms are not specified. RapidAPI overview showed 62% service level and ~28.5s latency during review.",
+  "docs": "https://rapidapi.com/GiulianoCrescimbeni/api/football98",
+  "source": "https://rapidapi.com/GiulianoCrescimbeni/api/football98/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /competitions/",
+    "GET /{championship}/table",
+    "GET /{championship}/results/",
+    "GET /{championship}/fixtures/",
+    "GET /{championship}/news/",
+    "GET /{championship}/transfers/"
+  ],
+  "tags": [
+    "football",
+    "soccer",
+    "standings",
+    "fixtures",
+    "transfers"
+  ]
+}

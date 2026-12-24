@@ -1,0 +1,32 @@
+{
+  "slug": "redlisten",
+  "name": "Redlisten",
+  "provider": "Redlisten",
+  "category": "social",
+  "description": "Search public Reddit posts, read comment threads, and track keyword streams through native and Reddit-compatible REST endpoints.",
+  "summary": "Public Reddit posts, search & keyword streams API",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Free plan includes 1,000 requests and 50,000 results per UTC calendar month (30 requests/minute, 2 concurrent requests, 50 results/page, 7-day search window, and 3 keyword streams with webhooks and email digests) with no card required. Keys pause with HTTP 429 at the monthly quota and never bill overage. Commercial use inside your own product is allowed; bulk raw redistribution and harassing, stalking, or profiling individuals are prohibited. Independent service unaffiliated with Reddit, Inc.",
+  "docs": "https://redlisten.com/docs",
+  "source": "https://redlisten.com/reddit-api-pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/posts",
+    "GET /v1/comments",
+    "GET /v1/streams",
+    "GET /r/{subreddit}/new.json",
+    "GET /search.json"
+  ],
+  "tags": [
+    "reddit",
+    "social listening",
+    "keyword streams",
+    "webhooks",
+    "discussions"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "ibm-text-to-speech",
+  "name": "Watson Text to Speech",
+  "provider": "IBM",
+  "category": "ai",
+  "description": "Synthesize plain text or SSML markup into spoken audio streams across multiple languages and voices.",
+  "summary": "Synthesize text or SSML into spoken audio.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "10,000 characters / month",
+  "terms": "The Lite plan includes 10,000 non-whitespace characters per month for evaluation, counting SSML markup characters and excluding custom voice models. New IBM Cloud accounts require card verification, but Lite service instances enforce a free quota cap with no automatic overage billing and limit accounts to one Lite instance per service.",
+  "docs": "https://cloud.ibm.com/docs/apis/text-to-speech",
+  "source": "https://www.ibm.com/products/text-to-speech",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/synthesize",
+    "GET /v1/synthesize",
+    "GET /v1/voices"
+  ],
+  "tags": [
+    "text to speech",
+    "speech synthesis",
+    "ssml",
+    "ibm watson"
+  ]
+}

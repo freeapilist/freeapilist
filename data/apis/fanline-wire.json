@@ -1,0 +1,32 @@
+{
+  "slug": "fanline-wire",
+  "name": "FanLine Wire",
+  "provider": "FanLine Wire",
+  "category": "sports",
+  "description": "Retrieve live and pre-match FanDuel sportsbook odds, markets, and bet-slip links over REST.",
+  "summary": "Live and pre-match FanDuel sportsbook odds feed.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Permanent free plan requires no credit card and allows 100 REST requests/day (key sent via email; WebSocket stream is Full plan only). Also provides a keyless demo snapshot at fanlinewire.com/odds.json (poll no faster than every 10 seconds). Personal use only, not for commercial use; odds may not be stored, shared, or resold. Not affiliated with FanDuel; 18+.",
+  "docs": "https://fanlinewire.com/docs",
+  "source": "https://fanlinewire.com/fanduel-api-pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/board.json",
+    "GET /v1/markets",
+    "GET /v1/{state}/events",
+    "GET /v1/{state}/markets",
+    "GET /v1/me"
+  ],
+  "tags": [
+    "sportsbook",
+    "odds",
+    "fanduel",
+    "nfl",
+    "nba"
+  ]
+}

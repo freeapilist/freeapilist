@@ -1,0 +1,29 @@
+{
+  "slug": "playerdb",
+  "name": "PlayerDB",
+  "provider": "Nodecraft",
+  "category": "games",
+  "description": "Look up cached public player usernames, IDs, and avatars across Minecraft, Hytale, Steam, and Xbox in a unified JSON schema.",
+  "summary": "Look up Minecraft, Hytale, Steam and Xbox players",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access; generous limits",
+  "terms": "Free keyless public API hosted by Nodecraft on Cloudflare Workers with open-source MIT code. Generous unspecified rate limits apply (returning HTTP 429 with a Retry-After header when exceeded); Xbox lookups also follow upstream hourly quotas and fall back to cached profiles with an X-Playerdb-Stale header. Include an identifying User-Agent header; commercial hosting terms and third-party game trademark rules are not explicitly granted.",
+  "docs": "https://playerdb.co/",
+  "source": "https://github.com/nodecraft/playerdb",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/player/minecraft/{id}",
+    "GET /api/player/hytale/{id}",
+    "GET /api/player/steam/{id}",
+    "GET /api/player/xbox/{id}"
+  ],
+  "tags": [
+    "minecraft",
+    "steam",
+    "xbox",
+    "hytale",
+    "player lookup"
+  ]
+}

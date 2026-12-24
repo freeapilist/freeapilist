@@ -1,0 +1,27 @@
+{
+  "slug": "greynoise",
+  "name": "GreyNoise Community API",
+  "provider": "GreyNoise",
+  "category": "security",
+  "description": "Check whether an IPv4 address is observed scanning the internet or belongs to a known benign service.",
+  "summary": "Check IP scanner noise and benign RIOT status",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "week"
+  },
+  "terms": "Free accounts include 50 searches per week shared between the Community API and Visualizer, resetting weekly at 00:00 UTC with an HTTP 429 cap and no credit card. Generating a free API key requires a business email domain (personal email domains do not receive keys); unauthenticated calls have a smaller daily cap. EULA restricts free use to internal business or non-commercial research and prohibits resale, derived products, or AI training.",
+  "docs": "https://docs.greynoise.io/reference/getcommunityip",
+  "source": "https://docs.greynoise.io/docs/free-greynoise-accounts",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v3/community/{ip}"
+  ],
+  "tags": [
+    "ip reputation",
+    "threat intelligence",
+    "internet scanners",
+    "security triage"
+  ]
+}

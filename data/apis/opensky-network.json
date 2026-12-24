@@ -1,0 +1,31 @@
+{
+  "slug": "opensky-network",
+  "name": "OpenSky Network",
+  "provider": "OpenSky Network",
+  "category": "transport",
+  "description": "Retrieve live ADS-B aircraft state vectors, flight intervals, airport arrivals and departures, and tracks for non-profit research and education.",
+  "summary": "Live ADS-B airspace data for research use.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "400 credits/day anon; 4,000 free account",
+  "terms": "Free credit-based REST API (independent daily buckets for /states/*, /tracks/*, and /flights/*): 400 credits/day anonymous (10s resolution, current state only), 4,000 credits/day with a free OAuth 2.0 account (5s resolution, up to 1h history), and 8,000 credits/day for active feeders; returns HTTP 429 when exhausted (no billing). Strictly for non-profit research and education: commercial/for-profit use and any operational REST API use (even non-profit) require a prior written license.",
+  "docs": "https://openskynetwork.github.io/opensky-api/rest.html",
+  "source": "https://opensky-network.org/about/terms-of-use",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/states/all",
+    "GET /api/states/own",
+    "GET /api/flights/all",
+    "GET /api/flights/aircraft",
+    "GET /api/flights/arrival",
+    "GET /api/flights/departure",
+    "GET /api/tracks"
+  ],
+  "tags": [
+    "aviation",
+    "aircraft tracking",
+    "ads-b",
+    "research"
+  ]
+}

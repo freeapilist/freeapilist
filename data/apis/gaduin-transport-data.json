@@ -1,0 +1,35 @@
+{
+  "slug": "gaduin-transport-data",
+  "name": "GADUIN Transport Data",
+  "provider": "Gaduin Inc.",
+  "category": "transport",
+  "description": "Read flight statuses, airport departure and arrival boards, rail station schedules, and maritime chokepoint traffic data over REST.",
+  "summary": "Flights, airports, rail boards & shipping data",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "Sold as three separate RapidAPI listings (flights & airports, rail station boards, and shipping chokepoints), each with a public $0/month Basic plan hard-capped at 500 requests/month (overage price $0; requests stop at the cap with no overage billing) and no approval step. Requires a RapidAPI account and per-listing subscription (RapidAPI may require account or billing verification on file; authenticate with X-RapidAPI-Key and X-RapidAPI-Host headers). Commercial redistribution rights are not explicitly stated on the listings; gaduin.com terms list prohibited jurisdictions.",
+  "docs": "https://gaduin.com/docs/api",
+  "source": "https://rapidapi.com/gaduindata/api/gaduin-flights-and-airports/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /flights/{number}/status",
+    "GET /airports/{airport}/departures",
+    "GET /airports/{airport}/arrivals",
+    "GET /stations/board",
+    "GET /trains/{number}/status",
+    "GET /chokepoints",
+    "GET /chokepoints/{slug}",
+    "GET /ports/{locode}/board"
+  ],
+  "tags": [
+    "aviation",
+    "rail",
+    "maritime",
+    "shipping",
+    "rapidapi"
+  ]
+}

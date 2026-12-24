@@ -1,0 +1,25 @@
+{
+  "slug": "json2jsonp",
+  "name": "JSON 2 JSONP",
+  "provider": "Nuevvo Webware",
+  "category": "development",
+  "description": "Convert a public JSON URL into a JSONP JavaScript callback response on the fly.",
+  "summary": "Convert public JSON endpoints into JSONP responses",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public utility, 4-hour cache",
+  "terms": "Free public conversion utility with no API key, signup, or published numerical quota. Pass a URL-encoded JSON URL and callback function name as query parameters; responses are served as application/javascript and cached for 4 hours. No formal SLA or commercial license terms are published.",
+  "docs": "https://json2jsonp.com/",
+  "source": "https://json2jsonp.com/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "json",
+    "jsonp",
+    "cross-domain",
+    "converter"
+  ]
+}

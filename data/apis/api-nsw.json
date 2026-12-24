@@ -1,0 +1,32 @@
+{
+  "slug": "api-nsw",
+  "name": "API.NSW",
+  "provider": "NSW Government",
+  "category": "government",
+  "description": "Access New South Wales Government APIs for live fuel prices, trades and security licences, and public registers.",
+  "summary": "NSW fuel prices, licences and public registers",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2500,
+    "period": "month"
+  },
+  "terms": "Free accounts include 2,500 calls per month on standard APIs with no credit card required; higher-volume Premium tiers are custom. Registration and API.NSW admin approval of your app are required for OAuth 2.0 client-credential tokens (12-hour lifetime), alongside a 5 calls/minute sandbox try-out. Reuse terms depend on the administering NSW agency.",
+  "docs": "https://api.nsw.gov.au/ProductCatalogue",
+  "source": "https://api.nsw.gov.au/Product/Index/22",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /oauth/client_credential/accesstoken",
+    "GET /FuelCheckRefData/v2/fuel/lovs",
+    "GET /FuelPriceCheck/v2/fuel/prices",
+    "POST /FuelPriceCheck/v2/fuel/prices/nearby",
+    "GET /tradesregister/v1/browse",
+    "GET /securityregister/v1/browse"
+  ],
+  "tags": [
+    "Australia",
+    "New South Wales",
+    "fuel prices",
+    "licensing"
+  ]
+}

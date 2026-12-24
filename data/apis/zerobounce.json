@@ -1,0 +1,30 @@
+{
+  "slug": "zerobounce",
+  "name": "ZeroBounce",
+  "provider": "ZeroBounce",
+  "category": "email",
+  "description": "Validate single or batch email addresses for deliverability, catch-all domains, disposable providers, and typos, and check remaining API credits and usage.",
+  "summary": "Real-time and batch email validation API",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 credits / month",
+  "terms": "Freemium accounts registered with a qualifying business or premium email domain receive 100 free credits replenished at the start of each month with no credit card and no rollover (maximum one free account per person or business; purchasing paid credits or subscriptions ends Freemium replenishment). Validating an email or AI scoring uses 1 credit, while unknown results and duplicate removals cost 0 credits. Standard rate limits include 80,000 requests per 10 seconds on /v2/validate, 30 requests per minute (up to 100 emails each) on /v2/validatebatch, and 250 requests per minute on api.zerobounce.net. Standard terms restrict usage to internal business purposes and prohibit embedding or reselling the API in third-party products without prior partner approval.",
+  "docs": "https://www.zerobounce.net/docs/email-validation-api-quickstart/v2-validate-emails",
+  "source": "https://www.zerobounce.net/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v2/validate",
+    "POST /v2/validate",
+    "POST /v2/validatebatch",
+    "GET /v2/getcredits",
+    "GET /v2/getapiusage"
+  ],
+  "tags": [
+    "email validation",
+    "deliverability",
+    "disposable email",
+    "catch-all",
+    "email hygiene"
+  ]
+}

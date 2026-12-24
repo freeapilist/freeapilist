@@ -1,0 +1,32 @@
+{
+  "slug": "filterlists",
+  "name": "FilterLists Directory API",
+  "provider": "FilterLists",
+  "category": "security",
+  "description": "Browse metadata, subscription URLs, syntaxes, software compatibility, and tags for filter and host lists targeting ads, trackers, malware, and phishing.",
+  "summary": "Directory of ad, tracker, and malware filter lists.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public access",
+  "terms": "Free, unauthenticated read-only REST API published under the MIT License with no signup and no published numeric request quota (responses are cached server-side for 24 hours). Individual third-party filter lists referenced by the directory remain governed by their respective maintainers' licenses.",
+  "docs": "https://api.filterlists.com/",
+  "source": "https://api.filterlists.com/v1/openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /lists",
+    "GET /lists/{id}",
+    "GET /software",
+    "GET /syntaxes",
+    "GET /tags",
+    "GET /languages",
+    "GET /licenses",
+    "GET /maintainers"
+  ],
+  "tags": [
+    "filter lists",
+    "adblock",
+    "anti-malware",
+    "privacy"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "weir",
+  "name": "Weir",
+  "provider": "Weir",
+  "category": "social",
+  "description": "Search and read public X and Reddit posts, comments, profiles, timelines, lists, and communities over REST or MCP.",
+  "summary": "Read public X and Reddit data via REST or MCP",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "2,000 credits/month (30 req/min)",
+  "terms": "Free tier gives 2,000 credits/month per workspace (accounts created before Dec 18, 2026 keep 5,000/mo), resetting monthly with no rollover, no card required, and hard stop when exhausted; 30 req/min, 1 monitor, 1 webhook. Credits are charged per returned result plus 1-credit base (X post 1, X profile 2, Reddit post 3); failed calls cost 0. Strictly read-only public data; no surveillance, profiling, spam, private content, or resale as a competing API/feed without written agreement. Paid packs start at $10 for 60,000 non-expiring credits.",
+  "docs": "https://docs.weirapp.io/",
+  "source": "https://weirapp.io/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/usage",
+    "GET /v1/limits",
+    "POST /v1/reddit/search",
+    "GET /v1/reddit/posts/{id}",
+    "GET /v1/reddit/subreddits/{name}/posts",
+    "POST /v1/x/search",
+    "GET /v1/x/posts/{id}",
+    "GET /v1/x/users/{user}",
+    "GET /v1/x/users/{user}/posts"
+  ],
+  "tags": [
+    "social media",
+    "reddit",
+    "twitter",
+    "x",
+    "search",
+    "mcp"
+  ]
+}

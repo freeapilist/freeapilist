@@ -1,0 +1,33 @@
+{
+  "slug": "censys",
+  "name": "Censys Platform API",
+  "provider": "Censys",
+  "category": "security",
+  "description": "Look up public internet hosts, TLS certificates, and web properties by IP address, SHA-256 fingerprint, or hostname and port.",
+  "summary": "Look up internet hosts, TLS certs & web assets",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 credits / month + 5 free actions / day",
+  "terms": "Censys Free provides 100 monthly credits (unused credits expire each month) plus 5 free Platform API or UI actions per day at no cost and with no credit card; credit-consuming access stops until the next monthly refresh when depleted (hard cap, no overage billing). Free API access covers host, certificate, and web property lookup endpoints (1 credit per entity returned; credit balance and usage endpoints cost 0 credits). Strictly non-commercial (including internal business use), requires attribution linking to Censys, and permits one free account per person.",
+  "docs": "https://docs.censys.com/reference/get-started",
+  "source": "https://docs.censys.com/docs/platform-credits-free-starter",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v3/global/asset/host/{host_id}",
+    "POST /v3/global/asset/host",
+    "GET /v3/global/asset/certificate/{certificate_id}",
+    "POST /v3/global/asset/certificate",
+    "GET /v3/global/asset/webproperty/{webproperty_id}",
+    "POST /v3/global/asset/webproperty",
+    "GET /v3/accounts/users/credits",
+    "GET /v3/accounts/users/credits/usage"
+  ],
+  "tags": [
+    "internet intelligence",
+    "host lookup",
+    "tls certificates",
+    "attack surface",
+    "threat intelligence"
+  ]
+}

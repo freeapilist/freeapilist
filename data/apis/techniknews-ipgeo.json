@@ -1,0 +1,26 @@
+{
+  "slug": "techniknews-ipgeo",
+  "name": "IPGEO",
+  "provider": "TechnikNews",
+  "category": "geolocation",
+  "description": "Retrieve country, city, coordinates, time zone, currency, ISP and ASN data for an IP address or domain.",
+  "summary": "Keyless JSON IP and domain geolocation lookup",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public endpoint",
+  "terms": "Public HTTPS lookups require no API key or signup and send open CORS headers. TechnikNews publishes only a minimal API index with no stated rate limit, SLA or commercial license terms, and caches responses for 15 minutes; use modestly and confirm reuse rights before production use.",
+  "docs": "https://api.techniknews.net/",
+  "source": "https://api.techniknews.net/ipgeo/8.8.8.8",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /ipgeo/",
+    "GET /ipgeo/{ip}"
+  ],
+  "tags": [
+    "ip geolocation",
+    "geoip",
+    "isp",
+    "timezone"
+  ]
+}

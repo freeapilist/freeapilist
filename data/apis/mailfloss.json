@@ -1,0 +1,33 @@
+{
+  "slug": "mailfloss",
+  "name": "mailfloss",
+  "provider": "mailfloss",
+  "category": "email",
+  "description": "Verify single or batch email addresses for syntax, deliverability, disposable domains, role accounts, and typo suggestions.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 verifications / month",
+  "terms": "Every account includes the Free plan with 500 verification credits per month forever and no credit card required, usable against the v1 REST API. Each verified email consumes 1 credit and requests stop with HTTP 402 insufficient_credits when depleted, with no automatic overage charges on the free plan. The default rate limit is 10,000 requests per minute per key. Paid subscription 7-day trials require a card separately.",
+  "docs": "https://developers.mailfloss.com/",
+  "source": "https://docs.mailfloss.com/pricings-for-subscription-plans-subscription-add-ons-and-prepaid-credits",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/verify",
+    "POST /v1/batch-verify",
+    "GET /v1/batch-verify/{id}/status",
+    "GET /v1/batch-verify/{id}/results",
+    "POST /v1/batch-verify/{id}/cancel",
+    "GET /v1/reports/usage",
+    "GET /v1/account",
+    "GET /v1/check-key"
+  ],
+  "tags": [
+    "email verification",
+    "email validation",
+    "typo detection",
+    "disposable email",
+    "batch verification"
+  ],
+  "summary": "Verify email addresses one by one or in batches"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "ssl-labs",
+  "name": "SSL Labs",
+  "provider": "Qualys",
+  "category": "security",
+  "description": "Run automated TLS and SSL server configuration assessments and inspect cipher, protocol, and certificate grades via Qualys SSL Labs API v4.",
+  "summary": "Free TLS/SSL server configuration assessments",
+  "auth": "account",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free dynamic concurrency limits",
+  "terms": "Provided free of charge with no credit card; API v4 requires free one-time registration via POST /api/v4/register using an organization email (personal webmail services such as Gmail, Yahoo, and Hotmail are not accepted) passed in the email HTTP header. Concurrency is dynamically enforced via X-Max-Assessments and HTTP 429. Commercial use and public web proxying are prohibited without Qualys permission, and assessments are limited to servers whose owners granted permission.",
+  "docs": "https://github.com/ssllabs/ssllabs-scan/blob/master/ssllabs-api-docs-v4.md",
+  "source": "https://www.ssllabs.com/projects/ssllabs-apis/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/v4/register",
+    "GET /api/v4/info",
+    "GET /api/v4/analyze",
+    "GET /api/v4/getEndpointData",
+    "GET /api/v4/getStatusCodes",
+    "GET /api/v4/getRootCertsRaw"
+  ],
+  "tags": [
+    "tls",
+    "ssl certificates",
+    "https security",
+    "server audit",
+    "qualys"
+  ]
+}

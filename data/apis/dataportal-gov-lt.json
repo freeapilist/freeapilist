@@ -1,0 +1,34 @@
+{
+  "slug": "dataportal-gov-lt",
+  "name": "Lithuanian Data Portal",
+  "provider": "State Data Agency of Lithuania",
+  "category": "government",
+  "description": "Search Lithuania's unified open data and official statistics catalog and query or export public dataset tables and files.",
+  "summary": "Lithuanian open data catalog and table query API",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Keyless catalog and table API",
+  "terms": "Public read-only API requiring no account, API key, or payment. Table queries return up to 100,000 rows per request and support exports in JSON, NDJSON, CSV, XLSX, or Parquet. The API does not send CORS headers, so web apps should call it server-side. Check each dataset distribution's license metadata for reuse rights.",
+  "docs": "https://guides.dataportal.gov.lt/docs/api",
+  "source": "https://guides.dataportal.gov.lt/api/openapi",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/collections",
+    "POST /v1/search",
+    "POST /v1/datasets",
+    "GET /v1/datasets/{id}",
+    "GET /v1/data/organizations",
+    "GET /v1/data/organizations/{id}/tables",
+    "GET /v1/data/organizations/{id}/tables/{table}/schema",
+    "POST /v1/data/organizations/{id}/tables/{table}/query",
+    "POST /v1/data/organizations/{id}/tables/{table}/export"
+  ],
+  "tags": [
+    "Lithuania",
+    "open data",
+    "official statistics",
+    "OpenAPI",
+    "table queries"
+  ]
+}

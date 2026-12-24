@@ -1,0 +1,32 @@
+{
+  "slug": "stopmailing",
+  "name": "StopMailing",
+  "provider": "StopMailing",
+  "category": "email",
+  "description": "Create disposable receive-only email inboxes and stream or read messages in automated tests.",
+  "summary": "Keyless disposable inboxes with SSE updates",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free rate-limited access",
+  "terms": "Free with no signup or API key required; optional self-service keys can be created via the API. Numeric rate limits are unpublished and over-limit calls return HTTP 429. Terms restrict use to personal, non-commercial purposes and prohibit commercial bulk operations without written permission; custom local parts require Premium.",
+  "docs": "https://stopmailing.net/developer-guide",
+  "source": "https://stopmailing.net/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/domains",
+    "POST /api/v1/emails",
+    "GET /api/v1/emails/{address}",
+    "PATCH /api/v1/emails/{address}",
+    "DELETE /api/v1/emails/{address}",
+    "GET /api/v1/emails/{address}/messages",
+    "GET /api/v1/emails/{address}/messages/{message_id}",
+    "GET /api/v1/emails/{address}/events"
+  ],
+  "tags": [
+    "disposable email",
+    "temporary email",
+    "email testing",
+    "sse"
+  ]
+}

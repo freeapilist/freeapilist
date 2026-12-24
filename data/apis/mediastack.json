@@ -1,0 +1,29 @@
+{
+  "slug": "mediastack",
+  "name": "Mediastack",
+  "provider": "APILayer",
+  "category": "news",
+  "description": "Retrieve global news headlines, blog articles, and source metadata filtered by keyword, category, country, or language.",
+  "summary": "Global news headlines and source directory",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Free forever for non-commercial use with 100 requests per month, HTTPS encryption, and no credit card required at signup. Live news is delayed by 30 minutes and historical queries require a paid plan. Overages apply only to paid tiers; exceeding the free limit returns a usage_limit_reached error.",
+  "docs": "https://docs.apilayer.com/mediastack/docs/api-documentation",
+  "source": "https://mediastack.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/news",
+    "GET /v1/sources"
+  ],
+  "tags": [
+    "news",
+    "headlines",
+    "articles",
+    "news sources",
+    "global news"
+  ]
+}

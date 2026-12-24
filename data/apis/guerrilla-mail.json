@@ -1,0 +1,26 @@
+{
+  "slug": "guerrilla-mail",
+  "name": "Guerrilla Mail",
+  "provider": "Guerrilla Mail",
+  "category": "email",
+  "description": "Generate disposable email addresses, check for incoming mail, and read or delete temporary messages via a public JSON API.",
+  "summary": "Public keyless disposable email JSON API",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public access, unpublished rate limits",
+  "terms": "Public, free API requiring no registration, API key, or credit card; call /ajax.php with the f function parameter (such as get_email_address, check_email, fetch_email) and maintain the returned sid_token or session cookie. Rate limits are enforced but unpublished, and Terms prohibit excessive polling, spam, fraud, or abuse. Incoming messages expire after one hour; paid custom domains are optional and separate. Commercial use is not explicitly specified.",
+  "docs": "https://www.guerrillamail.com/GuerrillaMailAPI.html",
+  "source": "https://www.guerrillamail.com/tos",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /ajax.php",
+    "POST /ajax.php"
+  ],
+  "tags": [
+    "disposable email",
+    "temporary inbox",
+    "email testing",
+    "json api"
+  ]
+}

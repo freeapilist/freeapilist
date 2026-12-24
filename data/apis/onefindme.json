@@ -1,0 +1,26 @@
+{
+  "slug": "onefindme",
+  "name": "OneFindMe",
+  "provider": "OneFindMe",
+  "category": "shopping",
+  "description": "Search AliExpress and matching eBay product listings in any language with localized pricing, ratings, and delivery estimates.",
+  "summary": "Multilingual AliExpress and eBay product search",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access, up to 20 items/call",
+  "terms": "Public read-only search via REST and remote MCP requires no authentication or payment, returning up to 20 AliExpress listings plus matching eBay listings per query with localized currency. No numeric request cap is published. Returned product URLs are affiliate links (OneFindMe may earn commissions at no buyer cost). Automated site scraping and service disruption are prohibited; check terms for commercial reuse.",
+  "docs": "https://onefindme.com/mcp",
+  "source": "https://onefindme.com/terms",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/search"
+  ],
+  "tags": [
+    "aliexpress",
+    "ebay",
+    "product search",
+    "multilingual",
+    "shopping"
+  ]
+}

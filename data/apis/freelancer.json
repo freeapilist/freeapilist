@@ -1,0 +1,29 @@
+{
+  "slug": "freelancer",
+  "name": "Freelancer API",
+  "provider": "Freelancer",
+  "category": "jobs",
+  "description": "Search active freelance projects, skill categories, bids, contests, and freelancer profiles, or automate project posting and hiring workflows.",
+  "summary": "Freelance project search and marketplace API",
+  "auth": "oauth",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "1,000-5,000 req / hour by endpoint",
+  "terms": "API calls carry no subscription or per-request fee; standard marketplace fees (such as the 3% employer fee) apply only when a job is accepted. Public read endpoints respond directly, while account actions use free 30-day Personal Access Tokens or approved multi-user OAuth 2.0 apps (reviewed in ~5 business days). Per-endpoint limits return HTTP 429. Commercial apps may charge users, but reselling API access, competing marketplaces, automatic bidding bots, and caching past 24 hours are prohibited.",
+  "docs": "https://developers.freelancer.com/",
+  "source": "https://www.freelancer.com/about/apiterms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/projects/0.1/projects/active/",
+    "GET /api/projects/0.1/jobs/",
+    "GET /api/projects/0.1/currencies/",
+    "GET /api/users/0.1/self/"
+  ],
+  "tags": [
+    "freelance",
+    "projects",
+    "job marketplace",
+    "gigs",
+    "hiring"
+  ]
+}

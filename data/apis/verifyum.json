@@ -1,0 +1,29 @@
+{
+  "slug": "verifyum",
+  "name": "Verifyum",
+  "provider": "AI SENSE",
+  "category": "blockchain",
+  "description": "Anchor locally hashed file or decision-record commitments on Solana Mainnet and verify finalized timestamp proofs and witness chains.",
+  "summary": "Solana commitment timestamping and proof checks.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Up to 10 Solana anchors / hour",
+  "terms": "Public access needs no account, API key, wallet, or file upload; AI SENSE AS currently covers Solana network fees as a service policy. New anchor reservations are capped at 10 per rolling hour per IP, subject to lower daily, global, and signer-budget limits. Browser CORS is restricted to Verifyum origins, so third-party apps must call from a server.",
+  "docs": "https://verifyum.com/openapi.json",
+  "source": "https://verifyum.com/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v2/anchor",
+    "GET /v2/proofs/{proofId}",
+    "GET /v2/proofs/{proofId}/witnesses",
+    "GET /v2/proofs/{proofId}/witness-chain",
+    "GET /health"
+  ],
+  "tags": [
+    "timestamping",
+    "solana",
+    "integrity proofs",
+    "merkle witnesses"
+  ]
+}

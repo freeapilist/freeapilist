@@ -1,0 +1,26 @@
+{
+  "slug": "lifestep-domain-info",
+  "name": "LifeStep Domain Info",
+  "provider": "LifeStep",
+  "category": "development",
+  "description": "Inspect public DNS records, SPF and DMARC policies, and verified TLS certificate chains for a domain.",
+  "summary": "DNS records, SPF/DMARC, and TLS chain checks.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public domain lookups require no API key or account. The OpenAPI specification documents no fixed request quota, rate limit, or commercial license terms.",
+  "docs": "https://dns.lifestep.io/docs",
+  "source": "https://dns.lifestep.io/openapi.json",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /domain",
+    "GET /health"
+  ],
+  "tags": [
+    "dns",
+    "tls",
+    "spf",
+    "dmarc",
+    "domains"
+  ]
+}

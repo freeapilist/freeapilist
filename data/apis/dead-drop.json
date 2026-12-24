@@ -1,0 +1,34 @@
+{
+  "slug": "dead-drop",
+  "name": "dead-drop API",
+  "provider": "dead-drop.xyz",
+  "category": "security",
+  "description": "Create, read, version, and delete ephemeral client-side encrypted or public text drops without an account.",
+  "summary": "Ephemeral encrypted text-drop REST API",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 KB drops, 7-day TTL, 5 versions",
+  "terms": "Free public API with no accounts, API keys, or credit card required. Free drops hold up to 10 KB of text, up to 5 versions, and expire automatically after 7 days (active database removal, not cryptographic erasure). Reads and writes require confirming terms acceptance; rate-limit headers default to 100/hour and are not enforced in v1.0. Prohibited for illegal content, malware distribution, or abuse.",
+  "docs": "https://api.dead-drop.xyz/api/v1/docs",
+  "source": "https://dead-drop.xyz/faq",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /api/v1/health",
+    "GET /api/v1/drops/generate-name",
+    "GET /api/v1/drops/check/{id}",
+    "POST /api/v1/drops",
+    "GET /api/v1/drops/{id}",
+    "PUT /api/v1/drops/{id}",
+    "DELETE /api/v1/drops/{id}",
+    "GET /api/v1/drops/{id}/history",
+    "GET /api/v1/drops/{id}/history/{version}"
+  ],
+  "tags": [
+    "ephemeral storage",
+    "encryption",
+    "zero-knowledge",
+    "secret sharing",
+    "pastes"
+  ]
+}

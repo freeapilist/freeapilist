@@ -1,0 +1,34 @@
+{
+  "slug": "ais-trail",
+  "name": "AIS Trail",
+  "provider": "AIS Trail",
+  "category": "transport",
+  "description": "Query normalized historical AIS vessel tracks, identities, port calls, and maritime events from public authorities and volunteer receiver stations as JSON, GeoJSON, CSV, or Excel.",
+  "summary": "Query historical AIS vessel tracks and port calls",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "500 credits/month; 1 req/s",
+  "terms": "Free plan ($0/mo, no credit card) includes 500 credits/month renewing 00:00 UTC on the 1st of each month (no rollover), 1 req/s, last 7 days of history, 24h delay (no live stream), and no area queries. Empty results, errors, and /v1/status, /v1/sources, /v1/usage use 0 credits; credit exhaustion returns HTTP 402 (no auto-billing). Business/professional use only (18+), source attribution required, no bulk/raw resale or redistribution without written agreement, no private-person tracking, and not for navigation.",
+  "docs": "https://aistrail.com/docs/",
+  "source": "https://aistrail.com/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /v1/status",
+    "GET /v1/sources",
+    "GET /v1/usage",
+    "GET /v1/vessels/search",
+    "GET /v1/vessels/{mmsi}",
+    "GET /v1/vessels/{mmsi}/track",
+    "GET /v1/vessels/imo/{imo}/track",
+    "GET /v1/vessels/{mmsi}/port-calls",
+    "GET /v1/ports/{port_id}/calls"
+  ],
+  "tags": [
+    "ais",
+    "maritime",
+    "vessels",
+    "shipping",
+    "tracks"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "ukhsa-data-dashboard",
+  "name": "UKHSA Data Dashboard",
+  "provider": "UK Health Security Agency",
+  "category": "health",
+  "description": "Retrieve official UK public health surveillance metrics, COVID-19 case counts, and infectious disease time series from the UK Health Security Agency.",
+  "summary": "Official UK public health and COVID-19 metrics.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Open public access (up to 365 rows/page)",
+  "terms": "Free unauthenticated public access with no documented request limit. Responses are paginated at 5 records per page by default (up to 365 via page_size) and scoped to one metric and geography per request. Published under the Open Government Licence v3.0, allowing commercial and non-commercial reuse with Crown copyright attribution.",
+  "docs": "https://ukhsa-dashboard.data.gov.uk/access-our-data/getting-started",
+  "source": "https://api.ukhsa-dashboard.data.gov.uk/themes/",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "GET /themes/",
+    "GET /themes/{theme}/sub_themes/",
+    "GET /themes/{theme}/sub_themes/{sub_theme}/topics",
+    "GET /themes/{theme}/sub_themes/{sub_theme}/topics/{topic}/geography_types/{geography_type}/geographies/{geography}/metrics",
+    "GET /themes/{theme}/sub_themes/{sub_theme}/topics/{topic}/geography_types/{geography_type}/geographies/{geography}/metrics/{metric}",
+    "GET /v3/timeseries/themes/{theme}/sub_themes/{sub_theme}/topics/{topic}/geography_types/{geography_type}/geographies/{geography}/metrics/{metric}"
+  ],
+  "tags": [
+    "public health",
+    "uk",
+    "covid-19",
+    "infectious disease",
+    "epidemiology",
+    "open data"
+  ]
+}
