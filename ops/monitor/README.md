@@ -28,16 +28,16 @@ sudo systemd-analyze verify freeapilist-monitor@home.service freeapilist-home.ti
   freeapilist-samples.timer freeapilist-daily.timer freeapilist-weekly.timer
 ```
 
-3. The defaults work without a configuration file. For overrides, create `/etc/freeapilist-monitor.conf` owned by root with mode `0600`. Limit network access to DNS, public HTTPS and any local mail relay. Isolate the monitor from private management networks and metadata services. Do not add credentials or put personal delivery addresses into Git.
+3. Create `/etc/freeapilist-monitor.conf` owned by root with mode `0600`. The live site needs the first two settings below. Without them the checks read the preview address, which now redirects to the live site, and fail. Limit network access to DNS, public HTTPS and any local mail relay. Isolate the monitor from private management networks and metadata services. Do not add credentials or put personal delivery addresses into Git.
 
 ```ini
-MONITOR_SITE=preview
-INDEXED=false
+MONITOR_SITE=production
+INDEXED=true
 STALE_DAYS=90
 ALERT_TO=
 ```
 
-Preview reads `https://freeapilist-production.up.railway.app` and expects `noindex,follow`. Canonical links and sitemaps must always use `https://freeapilist.dev`. Set `MONITOR_SITE=production` after DNS and TLS on that domain work. Change `INDEXED=true` only when indexing is enabled on the production build. Each phase has its own incident counters and baseline.
+`MONITOR_SITE=preview` with `INDEXED=false` reads `https://freeapilist-production.up.railway.app` and expects `noindex,follow`. Canonical links and sitemaps must always use `https://freeapilist.dev`. Use `INDEXED=true` only while indexing is enabled on the production build. Each phase has its own incident counters and baseline.
 
 Leave `ALERT_TO` empty for journal delivery alone. An optional single recipient requires a trusted local `/usr/sbin/sendmail` compatible with the unprivileged, read-only service sandbox. The monitor passes a plain message on standard input. Mail failures leave a journal warning. Verify delivery with the weekly summary before relying on mail. Keep the sandbox in place if a privileged mail submission helper is unavailable.
 

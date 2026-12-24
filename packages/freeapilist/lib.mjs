@@ -1,5 +1,6 @@
+import { createHash } from "node:crypto"
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs"
-import { tmpdir } from "node:os"
+import { homedir } from "node:os"
 import { join } from "node:path"
 
 export const DEFAULT_CATALOG_URL = "https://freeapilist.dev/api/v1/apis.json"
@@ -7,6 +8,23 @@ export const SITE_ORIGIN = "https://freeapilist.dev"
 export const REPO_URL = "https://github.com/freeapilist/freeapilist"
 export const PACKAGE_VERSION = "1.0.0"
 const CACHE_TTL_MS = 60 * 60 * 1000
+
+// The same values as in src/lib/schema.ts. Change both together.
+export const AUTH_VALUES = ["none", "header", "key", "oauth", "account"]
+export const COMMERCIAL_VALUES = ["allowed", "restricted", "unknown"]
+export const PERIODS = [
+  "second",
+  "3 seconds",
+  "5 seconds",
+  "10 seconds",
+  "minute",
+  "5 minutes",
+  "hour",
+  "day",
+  "week",
+  "month",
+  "year",
+]
 
 export function normalize(value) {
   return String(value || "")
@@ -82,6 +100,15 @@ function readLocalCatalogDir(dir) {
   return files.map((file) => JSON.parse(readFileSync(join(dir, file), "utf8")))
 }
 
+// The user's own folder, because everybody on a computer can write to the temporary folder.
+function userCacheDir() {
+  try {
+    return join(process.env.XDG_CACHE_HOME || join(homedir(), ".cache"), "freeapilist")
+  } catch {
+    return "" // Some containers have a user without a home folder.
+  }
+}
+
 export async function loadCatalog(options = {}) {
   if (Array.isArray(options.catalog)) return options.catalog
 
@@ -91,12 +118,15 @@ export async function loadCatalog(options = {}) {
   }
 
   const url = options.catalogUrl || process.env.FREEAPILIST_CATALOG_URL || DEFAULT_CATALOG_URL
-  const cacheDir = options.cacheDir ?? join(tmpdir(), "freeapilist-cli")
-  const cacheFile = join(cacheDir, "apis-v1.json")
+  const cacheDir = options.cacheDir ?? userCacheDir()
+  const useCache = !options.noCache && cacheDir !== ""
+  // Every address has its own file, so a test catalog never replaces the real one.
+  const cacheName = createHash("sha256").update(url).digest("hex").slice(0, 12)
+  const cacheFile = join(cacheDir, `apis-${cacheName}.json`)
   const ttlMs = options.ttlMs ?? CACHE_TTL_MS
   const fetcher = options.fetcher || globalThis.fetch
 
-  if (!options.noCache && existsSync(cacheFile)) {
+  if (useCache && existsSync(cacheFile)) {
     try {
       const age = Date.now() - statSync(cacheFile).mtimeMs
       if (ttlMs > 0 && age >= -5000 && age < ttlMs) {
@@ -119,9 +149,9 @@ export async function loadCatalog(options = {}) {
     if (!response.ok) throw new Error(`HTTP ${response.status}`)
     const data = await response.json()
     if (!Array.isArray(data)) throw new Error("Catalog payload is not an array")
-    if (!options.noCache) {
+    if (useCache) {
       try {
-        mkdirSync(cacheDir, { recursive: true })
+        mkdirSync(cacheDir, { recursive: true, mode: 0o700 })
         writeFileSync(cacheFile, JSON.stringify(data), "utf8")
       } catch {
         /* Cache writes are best-effort in read-only environments. */
@@ -129,7 +159,7 @@ export async function loadCatalog(options = {}) {
     }
     return data
   } catch (error) {
-    if (existsSync(cacheFile)) {
+    if (useCache && existsSync(cacheFile)) {
       try {
         const fallback = JSON.parse(readFileSync(cacheFile, "utf8"))
         if (Array.isArray(fallback) && fallback.length > 0) return fallback
@@ -143,14 +173,25 @@ export async function loadCatalog(options = {}) {
   }
 }
 
+// Without this, a wrong value looks as if no such free API exists.
+function filterValue(name, value, allowed) {
+  const text = String(value ?? "")
+    .trim()
+    .toLowerCase()
+  if (text && !allowed.includes(text))
+    throw new Error(`Unknown ${name} "${value}". Use one of: ${allowed.join(", ")}.`)
+  return text
+}
+
 export function searchCatalog(catalog, filters = {}) {
   const { wanted, required, names } = parseSearch(filters.query)
-  const category = filters.category ? String(filters.category).trim().toLowerCase() : ""
-  const auth = filters.auth ? String(filters.auth).trim().toLowerCase() : ""
+  const categories = [...new Set(catalog.map((api) => api.category))].sort()
+  const category = filterValue("category", filters.category, categories)
+  const auth = filterValue("auth", filters.auth, AUTH_VALUES)
   const noKey = Boolean(filters.noKey)
-  const commercial = filters.commercial ? String(filters.commercial).trim().toLowerCase() : ""
+  const commercial = filterValue("commercial", filters.commercial, COMMERCIAL_VALUES)
   const minLimit = filters.min ? Number(filters.min) : 0
-  const period = filters.period ? String(filters.period).trim().toLowerCase() : "day"
+  const period = filterValue("period", filters.period, PERIODS) || "day"
   const maxResults = Math.max(1, Math.min(Number(filters.limit) || 10, 100))
 
   // Names typed in full, then listings that also have the small words, then the rest.

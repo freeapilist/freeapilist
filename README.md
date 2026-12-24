@@ -150,7 +150,7 @@ Visit `/sponsor/` to compare placements and preview a booking for a reviewed API
 
 The website works without payment credentials. A Cloudflare Worker verifies PayPal payments and tracks paid periods in private R2 storage. A maintainer reviews each new placement before publication. A static build joins the approved copy in `data/sponsors.json` with a read-only payment snapshot. The public `/api/v1/sponsorships.json` reports available counts, published placement keys and checkout status.
 
-`npm run test:sponsor-build` runs three isolated builds against a local test service. It checks approved, pending and expired bookings, disables paid content during outages, and scans public output for leaked credentials and payment references. Two simulated outages produce expected warnings.
+`npm run test:sponsor-build` runs four isolated builds against a local test service. It checks approved, pending and expired bookings, disables paid content during outages, and scans public output for leaked credentials and payment references. Three of the builds produce an expected warning.
 
 See the [PayPal Worker setup](workers/sponsor-webhook/README.md).
 
