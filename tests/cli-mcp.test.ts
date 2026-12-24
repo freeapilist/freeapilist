@@ -138,7 +138,8 @@ test("the website and the command line read a search the same way", () => {
   const typed = [
     "",
     "  Best free APIs for sports? ",
-    "a an and api apis best by for free from in list of on open or public the to with",
+    "a all an and api apis best by for free from in list of on open or public the to top with",
+    "free weather API without a key",
     "GET /api/v1/list",
     "Open-Meteo",
     "free api",

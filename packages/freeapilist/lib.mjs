@@ -38,13 +38,19 @@ export function normalize(value) {
 const words = (value) => normalize(value).split(" ")
 
 // Every listing is a free API, so these words never say what someone is looking for.
-const requestWords = new Set(words("api apis best free"))
+const praise = words("all best free top")
+const requestWords = new Set([...praise, "api", "apis"])
+const fillers = new Set(words("a an and by for from in of on or the to with"))
 // These must not hide a listing either, but they matter in "open data" or "price list".
-const smallWords = new Set(words("a an and by for from in list of on open or public the to with"))
+const smallWords = new Set([...fillers, "list", "open", "public"])
+// This is the same wish as the option --no-key.
+const withoutKey =
+  /(^|\s)(?:keyless|(?:no|without)\s+(?:an?\s+)?(?:api\s+)?(?:keys?|auth|authentication|registration|sign-?up))(?=[\s.,;!?]|$)/gi
 
 // The website has the same rules in src/lib/directory.ts. Change both together.
 export function parseSearch(query) {
-  const text = String(query || "")
+  const input = String(query || "")
+  const text = input.replace(withoutKey, "$1")
   const typed = words(text)
   const parts = text.split(/\s+/)
   // Search paths like "GET /api/v1" and joined names like "Open-Meteo" exactly as typed.
@@ -55,10 +61,38 @@ export function parseSearch(query) {
   let required = words(without(kept, smallWords).join(" "))
   // "free api" shows every listing. "open" on its own is a normal search.
   if (!required[0] && kept.length === parts.length) required = typed
-  const names = [typed, wanted]
+  // "free ip api" can mean the listing "IP-API".
+  const names = [typed, typed.filter((w) => !praise.includes(w)), wanted]
     .filter((list) => list.length > 1 && list.some((w) => requestWords.has(w) || smallWords.has(w)))
     .map((list) => list.join(""))
-  return { typed, wanted, required, names }
+  return { typed, wanted, required, names, noKey: text !== input }
+}
+
+const joined = (name) => name.replaceAll(" ", "")
+
+// Whole words only, or "cat" would be found in "verification". A plural is fine.
+function hasWord(text, word) {
+  const padded = ` ${text} `
+  return padded.includes(` ${word} `) || (word.length > 2 && padded.includes(` ${word}s `))
+}
+
+function points(row, { wanted, names }) {
+  if (names.some((typed) => joined(row.name).includes(typed))) return 1000
+  let total = 0
+  for (const word of wanted) {
+    if (fillers.has(word)) continue
+    const longer = word.length > 3
+    if (
+      hasWord(row.name, word) ||
+      hasWord(row.category, word) ||
+      (longer && ` ${row.category}`.includes(` ${word}`)) ||
+      (longer && joined(row.name).startsWith(word))
+    )
+      total += 3
+    else if (hasWord(row.text, word)) total += 2
+    else if (row.text.includes(word)) total += 1
+  }
+  return total
 }
 
 export function needsNoApiKey(auth) {
@@ -184,18 +218,17 @@ function filterValue(name, value, allowed) {
 }
 
 export function searchCatalog(catalog, filters = {}) {
-  const { wanted, required, names } = parseSearch(filters.query)
+  const search = parseSearch(filters.query)
   const categories = [...new Set(catalog.map((api) => api.category))].sort()
   const category = filterValue("category", filters.category, categories)
   const auth = filterValue("auth", filters.auth, AUTH_VALUES)
-  const noKey = Boolean(filters.noKey)
+  const noKey = Boolean(filters.noKey) || search.noKey
   const commercial = filterValue("commercial", filters.commercial, COMMERCIAL_VALUES)
   const minLimit = filters.min ? Number(filters.min) : 0
   const period = filterValue("period", filters.period, PERIODS) || "day"
   const maxResults = Math.max(1, Math.min(Number(filters.limit) || 10, 100))
 
-  // Names typed in full, then listings that also have the small words, then the rest.
-  const groups = [[], [], []]
+  const found = []
   for (const api of catalog) {
     if (category && api.category !== category) continue
     if (noKey && !needsNoApiKey(api.auth)) continue
@@ -204,13 +237,17 @@ export function searchCatalog(catalog, filters = {}) {
     if (minLimit > 0) {
       if (!api.quota || api.quota.period !== period || api.quota.limit < minLimit) continue
     }
-    const haystack = searchText(api)
-    if (!required.every((w) => haystack.includes(w))) continue
-    const name = words(api.name).join("")
-    const named = names.some((typed) => name.includes(typed))
-    groups[named ? 0 : wanted.every((w) => haystack.includes(w)) ? 1 : 2].push(api)
+    const row = {
+      text: searchText(api),
+      name: normalize(api.name),
+      category: normalize(api.category),
+    }
+    if (!search.required.every((w) => row.text.includes(w) || joined(row.name).startsWith(w)))
+      continue
+    found.push({ api, points: points(row, search) })
   }
-  const matches = groups.flat()
+  // The best matches first. Equally good ones keep the order of the catalog.
+  const matches = found.sort((a, b) => b.points - a.points).map(({ api }) => api)
 
   return {
     total: matches.length,

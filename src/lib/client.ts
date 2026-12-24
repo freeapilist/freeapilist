@@ -54,17 +54,19 @@ function refresh() {
   }
   for (const box of all<HTMLInputElement>("[data-compare]"))
     box.checked = compare.includes(box.dataset.compare!)
-  for (const col of all("[data-column]")) {
-    col.hidden = !compare.includes(col.dataset.column!)
-    col.style.order = String(compare.indexOf(col.dataset.column!))
-  }
-  if ($("#comparisons")) {
+  const comparisons = $("#comparisons")
+  if (comparisons) {
+    for (const col of all("[data-column]")) col.hidden = !compare.includes(col.dataset.column!)
+    // The Tab key follows the order in the page. Move a column only if it is in the wrong place.
+    const columns = compare.map((slug) => $(`[data-column="${slug}"]`))
+    const last = [...comparisons.children].slice(-columns.length)
+    if (columns.some((col, i) => col !== last[i])) comparisons.append(...columns)
     $("#compare-empty").hidden = !!compare.length
     $("#compare-text").textContent =
       compare.length === 1
         ? "Add another API to compare its free plan."
         : "Compare up to four free plans side by side."
-    $("#comparisons").style.setProperty("--total", String(Math.max(1, compare.length)))
+    comparisons.style.setProperty("--total", String(Math.max(1, compare.length)))
   }
   $('[data-count="saved"]').textContent = saved.length ? String(saved.length) : ""
   $('[data-count="compare"]').textContent = compare.length ? String(compare.length) : ""

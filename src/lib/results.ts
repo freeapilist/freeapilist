@@ -1,4 +1,4 @@
-import { bestFirst, matches, parseSearch, type SearchRow } from "./directory"
+import { bestFirst, matches, normalize, parseSearch, type SearchRow } from "./directory"
 export function initDirectory(
   saved: () => string[],
   read: (key: string) => string | null,
@@ -11,13 +11,16 @@ export function initDirectory(
   const list = $("results")
   const rows = [...list.querySelectorAll<HTMLElement>("article")].map((el) => {
     const d = el.dataset
+    const name = el.querySelector("h3")!.textContent!
     const row: SearchRow = {
       text: d.search!,
+      name: normalize(name),
+      category: normalize(el.querySelector(".category")!.textContent!),
       auth: d.auth!,
       commercial: d.use!,
       quota: d.limit ? { limit: Number(d.limit), period: d.period! } : null,
     }
-    return { el, row, slug: d.api!, name: el.querySelector("h3")!.textContent! }
+    return { el, row, slug: d.api!, name }
   })
   const search = $("search"),
     noKey = $("no-key"),
@@ -50,14 +53,17 @@ export function initDirectory(
     for (const promotion of promotions) promotion.hidden = active
     const query = parseSearch(filter.q)
     let visible = selected.filter(
-      (r) => (!known.checked || r.row.quota) && matches(r.row, filter, query.required),
+      (r) => (!known.checked || r.row.quota) && matches(r.row, filter, query),
     )
+    sort.options[0].text = query.wanted[0] ? "Best match" : "Recently reviewed"
     if (sort.value === "reviewed") visible = bestFirst(visible, query)
     else visible.sort((a, b) => (sort.value === "az" ? 1 : -1) * a.name.localeCompare(b.name, "en"))
     const batch = visible.slice(0, size)
     for (const { el } of rows) el.hidden = true
     for (const { el } of batch) el.hidden = false
-    list.prepend(...batch.map(({ el }) => el))
+    // Moving a card takes the focus away and can scroll the page, so do it only for a new order.
+    if (batch.some(({ el }, i) => list.children[i] !== el))
+      list.prepend(...batch.map(({ el }) => el))
     list.hidden = false
     const count = visible.length
     $("result-title").textContent =
