@@ -1,0 +1,27 @@
+{
+  "slug": "tronergy-price",
+  "name": "Tronergy Price API",
+  "provider": "Tronergy",
+  "category": "blockchain",
+  "description": "Read live TRON energy rental rates, all-in gasless USDT transfer costs in TRX and hourly price history.",
+  "summary": "Live TRON energy prices and USDT transfer costs.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "60 to 300 requests / minute per IP",
+  "terms": "Three public read-only JSON endpoints work with open CORS and need no API key, account or billing setup. Per-IP limits are 300 requests per minute on /price-feed and 60 requests per minute on /rate, with 30 to 45 seconds of caching. Prices reflect Tronergy's own rental and relay quotes; renting energy is a separate paid service, and commercial reuse rules for price data are not stated.",
+  "docs": "https://docs.tronergy.io/docs/api/pricing",
+  "source": "https://docs.tronergy.io/docs/api/pricing",
+  "reviewed": "2026-12-25",
+  "endpoints": [
+    "GET /api/relayer_tron/public/price-feed",
+    "GET /api/relayer_tron/public/rate",
+    "GET /api/relayer_tron/public/price-history"
+  ],
+  "tags": [
+    "tron",
+    "trx",
+    "energy price",
+    "usdt"
+  ]
+}
