@@ -8,6 +8,7 @@ export const GET: APIRoute = ({ site }) => {
     "/categories/",
     "/collections/",
     "/whats-new/",
+    "/data/",
     "/submit/",
     "/sponsor/",
     ...categories.map((c) => "/category/" + c.slug + "/"),
