@@ -1,0 +1,26 @@
+{
+  "slug": "deedarc-public-api",
+  "name": "DeedArc Public API",
+  "provider": "DeedArc",
+  "category": "finance",
+  "description": "Request indicative UK bridging finance quotes and scenario calculations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free guest access",
+  "terms": "Free guest access is documented for the public REST routes. The quote, scenario and contact endpoints are available without an account or API key. Check current usage guidance on the documentation page before production use.",
+  "docs": "https://deedarc.com/rest-api/",
+  "source": "https://deedarc.com/rest-api/",
+  "reviewed": "2026-12-25",
+  "endpoints": [
+    "POST /v1/quotes/indicative",
+    "POST /v1/scenarios",
+    "POST /v1/support/contact"
+  ],
+  "tags": [
+    "bridging finance",
+    "UK property finance",
+    "scenario calculations",
+    "quotes"
+  ]
+}
