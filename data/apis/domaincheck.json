@@ -1,0 +1,28 @@
+{
+  "slug": "domaincheck",
+  "name": "DomainCheck",
+  "provider": "DomainCheck",
+  "category": "development",
+  "description": "Check domain availability and compare registration and renewal pricing across registrars.",
+  "summary": "Domain availability and registrar renewal pricing.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 20,
+    "period": "minute"
+  },
+  "terms": "Free keyless access with no signup required, supporting up to 20 domain names per request at roughly 20 requests per minute. Commercial use is permitted without bulk scraping of the entire dataset.",
+  "docs": "https://domaincheck.best/agents",
+  "source": "https://domaincheck.best/agents",
+  "reviewed": "2026-12-25",
+  "endpoints": [
+    "GET /api/check",
+    "GET /api/extensions"
+  ],
+  "tags": [
+    "domains",
+    "availability",
+    "registrars",
+    "pricing"
+  ]
+}
