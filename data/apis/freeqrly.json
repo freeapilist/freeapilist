@@ -1,14 +1,15 @@
 {
   "category": "development",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "auth": "none",
   "commercial": "unknown",
   "quota": null,
   "slug": "freeqrly",
   "name": "FreeQrly",
   "provider": "FreeQrly",
-  "description": "Generate static QR codes as SVG with custom colors, size and margins.",
-  "terms": "Static QR codes need no key or signup and do not expire. Sizes range from 128 to 2,048 pixels. Cache repeated codes because per-IP rate limits apply.",
+  "description": "Generate static SVG QR codes without a key, manage dynamic QR codes with scan stats, or generate QR codes via an MCP server.",
+  "summary": "Static & dynamic QR code API and keyless MCP tool.",
+  "terms": "Static QR codes need no key or signup and do not expire, with sizes from 128 to 2,048 pixels (cache repeated codes because per-IP rate limits apply). Also offers a dynamic QR API with scan stats using a dashboard bearer token (20 free) and an MCP server whose generate_qr tool requires no auth.",
   "docs": "https://freeqrly.com/developers/",
   "source": "https://freeqrly.com/developers/",
   "endpoints": [
@@ -17,6 +18,7 @@
   "tags": [
     "QR code",
     "SVG",
-    "generator"
+    "generator",
+    "mcp"
   ]
 }
