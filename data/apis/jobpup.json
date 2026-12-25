@@ -1,0 +1,30 @@
+{
+  "slug": "jobpup",
+  "name": "Jobpup Jobs API",
+  "provider": "Jobpup",
+  "category": "jobs",
+  "description": "Search open remote job listings by profession, country and pay rate, and read live hourly pay benchmarks.",
+  "summary": "Remote job listings and live hourly pay rates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Public JSON endpoints and MCP server work without an API key, account or billing setup. Requests are limited to 60 calls per minute per caller, and answers are cached for up to 10 minutes. Some job apply links in responses are referral links. Commercial reuse terms are not specified.",
+  "docs": "https://jobpup.com/agents",
+  "source": "https://jobpup.com/agents",
+  "reviewed": "2026-12-25",
+  "endpoints": [
+    "GET /api/v1/jobs",
+    "GET /api/v1/jobs/{slug}",
+    "GET /api/v1/professions",
+    "GET /api/v1/pay/{profession}"
+  ],
+  "tags": [
+    "remote jobs",
+    "salaries",
+    "professions",
+    "mcp"
+  ]
+}
