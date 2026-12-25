@@ -1,14 +1,14 @@
 {
   "category": "development",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
   "slug": "google-fonts",
   "name": "Google Fonts CSS API",
   "provider": "Google",
   "description": "Request web font stylesheets by family, weight and variable font axes.",
-  "terms": "The CSS endpoint serves stylesheets without an account or key. Specify a font family and the styles you need. Redistribution depends on each font’s license.",
+  "terms": "The CSS endpoint serves stylesheets without an account or key. Specify a font family and the styles you need. Redistribution depends on each font’s license. Commercial use and bundling in commercial products are permitted under each font’s open-source license, most commonly the SIL Open Font License.",
   "docs": "https://developers.google.com/fonts/docs/css2",
   "source": "https://developers.google.com/fonts/docs/getting_started",
   "endpoints": [

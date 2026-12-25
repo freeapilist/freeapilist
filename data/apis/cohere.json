@@ -1,0 +1,29 @@
+{
+  "slug": "cohere",
+  "name": "Cohere API",
+  "provider": "Cohere",
+  "category": "ai",
+  "description": "Generate chat responses, compute text embeddings and rerank search results with Cohere language models.",
+  "summary": "Chat generation, text embeddings and reranking.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Every new account includes a free Trial API key with a recurring limit of 1,000 API calls per month and no expiration date. Chat models allow up to 20 requests per minute on a Trial key. Trial keys are prohibited for production or commercial use, which requires a paid Production API key.",
+  "docs": "https://docs.cohere.com/reference/chat",
+  "source": "https://docs.cohere.com/docs/rate-limits",
+  "reviewed": "2026-12-25",
+  "endpoints": [
+    "POST /v2/chat",
+    "POST /v2/embed",
+    "POST /v2/rerank"
+  ],
+  "tags": [
+    "language models",
+    "embeddings",
+    "reranking",
+    "chat"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "square-sandbox",
+  "name": "Square Sandbox",
+  "provider": "Square",
+  "category": "finance",
+  "description": "Simulate card payments, catalog items, orders and customer records in Square's isolated test environment.",
+  "summary": "Simulated payments, orders and catalog sandbox.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Unlimited free Sandbox calls",
+  "terms": "Use a Square developer account's Sandbox access token for unlimited free test calls with simulated payment cards and test accounts. The Sandbox is strictly for testing: it does not accept real payment cards, and you must not store real personal identifiable information (PII) in it. Production payment processing charges per-transaction fees, and some production APIs require a paid Square subscription.",
+  "docs": "https://developer.squareup.com/reference/square",
+  "source": "https://developer.squareup.com/docs/devtools/sandbox/overview",
+  "reviewed": "2026-12-25",
+  "endpoints": [
+    "GET /v2/catalog/list",
+    "POST /v2/payments",
+    "POST /v2/orders"
+  ],
+  "tags": [
+    "payments",
+    "sandbox",
+    "orders",
+    "commerce"
+  ]
+}

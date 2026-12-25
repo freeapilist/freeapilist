@@ -1,0 +1,28 @@
+{
+  "slug": "mapbox",
+  "name": "Mapbox",
+  "provider": "Mapbox",
+  "category": "geolocation",
+  "description": "Convert addresses and place names to coordinates, run reverse geocoding and query map and routing data.",
+  "summary": "Forward and reverse geocoding, maps and routing.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100000,
+    "period": "month"
+  },
+  "terms": "Temporary Geocoding includes 100,000 free requests per month (Permanent Geocoding has no free tier); other Mapbox APIs have their own monthly free allowances. New accounts can start on limited demo access without a card, while standard access and the full free tier require adding a payment method. Mapbox bills the payment method automatically for overages above the free tier and does not offer an automatic spending cap.",
+  "docs": "https://docs.mapbox.com/api/search/geocoding/",
+  "source": "https://www.mapbox.com/pricing",
+  "reviewed": "2026-12-25",
+  "endpoints": [
+    "GET /search/geocode/v6/forward",
+    "GET /search/geocode/v6/reverse"
+  ],
+  "tags": [
+    "maps",
+    "geocoding",
+    "addresses",
+    "coordinates"
+  ]
+}
