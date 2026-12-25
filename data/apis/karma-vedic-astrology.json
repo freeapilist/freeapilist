@@ -1,0 +1,31 @@
+{
+  "slug": "karma-vedic-astrology",
+  "name": "Karma Vedic Astrology API",
+  "provider": "Karma Jyotisha",
+  "category": "vedic-astrology",
+  "description": "Compute Vedic birth charts, divisional vargas, dashas, yogas, shadbala, daily panchang and kundali matching across 32 endpoints.",
+  "summary": "Vedic birth charts, dashas, yogas and panchang.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Each account receives 1,000 free calls per calendar month (India time) across all 32 endpoints with no card required after an email sign-in. Free calls are capped at 30 requests per minute and 2 concurrent requests, and failed calls are not counted. Commercial use in your own website, app or paid service is allowed, provided you do not share the key or resell the API as your own. Call from a server because browser CORS is disabled.",
+  "docs": "https://karmajyotisha.com/mcp-and-api-for-vedic-astrology/docs/",
+  "source": "https://karmajyotisha.com/terms",
+  "reviewed": "2026-12-25",
+  "endpoints": [
+    "POST /api/v1/birth-chart",
+    "POST /api/v1/dasha-periods",
+    "POST /api/v1/yogas",
+    "POST /api/v1/divisional-charts"
+  ],
+  "tags": [
+    "vedic astrology",
+    "kundli",
+    "panchang",
+    "dasha",
+    "mcp"
+  ]
+}
