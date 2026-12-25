@@ -3,23 +3,27 @@
   "name": "TradingAIHub",
   "provider": "TradingAIHub",
   "category": "development",
-  "description": "Search a catalog of finance software and list available tool categories and package names.",
+  "description": "Search a catalog of finance software, fetch individual tool records or the full catalog JSON, and query via a remote MCP server.",
+  "summary": "Finance software directory API and remote MCP.",
   "auth": "none",
   "commercial": "allowed",
   "quota": null,
   "allowance": "About 120 requests / minute per IP",
-  "terms": "Credit TradingAIHub under CC BY 4.0 when reusing directory data. The REST fair-use ceiling is approximate and varies across servers. The software listed in the catalog has its own licenses.",
+  "terms": "Credit TradingAIHub under CC BY 4.0 when reusing directory data. The REST fair-use ceiling is around 120 requests per minute per IP, and the read-only remote MCP server allows around 60 requests per minute per IP; an OpenAPI 3.1 spec is also published. The software listed in the catalog has its own licenses.",
   "docs": "https://tradingaihub.com/developers/",
   "source": "https://tradingaihub.com/developers/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "endpoints": [
     "GET /api/v1/categories",
     "GET /api/v1/tools",
+    "GET /api/v1/tools/{slug}",
+    "GET /api/v1/tools.json",
     "GET /api/v1/search"
   ],
   "tags": [
     "software directory",
     "finance tools",
-    "metadata"
+    "metadata",
+    "mcp"
   ]
 }
