@@ -192,5 +192,10 @@ const unlisted = mode === "category" && items.length === 0
       Show more APIs <ChevronDown size={17} />
     </button>
     <small id="progress"></small>
+    {mode === "home" && (
+      <small>
+        <a href="/data/">JSON catalog</a>
+      </small>
+    )}
   </div>
 </section>

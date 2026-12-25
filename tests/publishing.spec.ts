@@ -147,6 +147,7 @@ test("all primary screens fit a narrow phone without horizontal scrolling", asyn
     "/collections/bike-commute/",
     "/submit/",
     "/whats-new/",
+    "/data/",
   ]) {
     await page.goto(route)
     expect(

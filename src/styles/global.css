@@ -2211,6 +2211,21 @@ dialog .side-link {
     transition: none !important;
   }
 }
+@media (forced-colors: active) {
+  .searchbox:focus-within {
+    border-color: Highlight;
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+  .switch button[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  #header nav a[aria-current]:after {
+    height: 0;
+    border-bottom: 3px solid Highlight;
+  }
+}
 
 /* Category browser, comparison and collections */
 .crumbs {
