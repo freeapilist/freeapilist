@@ -5,15 +5,15 @@
   "category": "weather",
   "description": "Retrieve current weather conditions and short-range forecast data.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": {
     "limit": 1000000,
     "period": "month"
   },
-  "terms": "Choose Free for everyone for the Current Weather API. It also caps calls at 60 per minute and includes five-day forecasts. The separate One Call plan can bill for overages.",
+  "terms": "Choose Free for everyone for the Current Weather API. It also caps calls at 60 per minute and includes five-day forecasts. The separate One Call plan can bill for overages. Commercial use is permitted under the Open Database Licence (ODbL) with visible attribution, a link to openweathermap.org and the OpenWeather logo.",
   "docs": "https://openweathermap.org/api/current",
   "source": "https://openweathermap.org/price#free",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "endpoints": [
     "GET /data/2.5/weather"
   ],

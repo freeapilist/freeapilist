@@ -5,15 +5,15 @@
   "category": "geolocation",
   "description": "Find country names, codes, currencies and flags by country property.",
   "auth": "key",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": {
     "limit": 1000,
     "period": "month"
   },
-  "terms": "All APIs on an account share the free quota. It resets on the monthly signup anniversary. Continued excess use after a grace period freezes access until the reset or an upgrade.",
+  "terms": "All APIs on an account share the free quota. It resets on the monthly signup anniversary. Continued excess use after a grace period freezes access until the reset or an upgrade. The Free plan is restricted to prototyping, evaluation and non-commercial use; any revenue-generating product or workflow requires a paid plan.",
   "docs": "https://restcountries.com/docs/countries",
   "source": "https://restcountries.com/docs",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "endpoints": [
     "GET /countries/v5/codes.alpha_2/{code}",
     "GET /countries/v5/names.common/{name}"

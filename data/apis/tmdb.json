@@ -7,10 +7,11 @@
   "auth": "key",
   "commercial": "restricted",
   "quota": null,
-  "terms": "The developer API is free for noncommercial projects. Include an approved logo and the required disclaimer in your About or Credits section. Commercial use needs a separate license.",
+  "allowance": "About 40 requests per second",
+  "terms": "The developer API is free for noncommercial projects. Include an approved logo and the required disclaimer in your About or Credits section. Commercial use needs a separate license. TMDB enforces an approximate upper ceiling around 40 requests per second that may change at any time, returning HTTP 429 when exceeded.",
   "docs": "https://developer.themoviedb.org/reference/search-movie",
   "source": "https://developer.themoviedb.org/docs/faq",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "endpoints": [
     "GET /3/search/movie"
   ],
