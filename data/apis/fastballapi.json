@@ -8,10 +8,10 @@
   "commercial": "allowed",
   "quota": null,
   "allowance": "500 credits per month",
-  "terms": "A team list costs one credit and standings cost two. The free balance tops up monthly. Commercial display of derived values is permitted without raw feed resale.",
+  "terms": "A team list costs one credit and standings cost two. The free balance tops back up to 500 credits each month without rolling over unused credits. Limit calls to 60 a minute, or ten below 100 credits. Commercial display of derived values is permitted without raw feed resale.",
   "docs": "https://fastballapi.com/docs",
   "source": "https://fastballapi.com/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "endpoints": [
     "POST /v1/list_teams",
     "POST /v1/get_standings"
