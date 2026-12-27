@@ -4,6 +4,7 @@
   "provider": "SafeToCall",
   "category": "blockchain",
   "description": "Check smart contracts across Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Smart Chain and Robinhood Chain for upgrades, queued changes and token risks.",
+  "summary": "Check EVM smart contracts for upgrades and risks.",
   "auth": "key",
   "commercial": "allowed",
   "quota": null,
