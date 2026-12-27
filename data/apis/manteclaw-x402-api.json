@@ -1,0 +1,18 @@
+{
+  "slug": "manteclaw-x402-api",
+  "name": "Manteclaw x402 API",
+  "provider": "Manteclaw",
+  "category": "cryptocurrency",
+  "description": "Pay-per-call crypto and DeFi data for AI agents over x402, with no API key required.",
+  "summary": "x402 crypto/DeFi data, $0.01/call",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free catalog & MCP discovery",
+  "terms": "Catalog and MCP discovery tools are free with no API key; data calls are pay-per-call at $0.01 via x402 (233 Base, 1143 total endpoints, 5 rails).",
+  "docs": "https://manteclaw-x402.fly.dev/catalog",
+  "source": "https://manteclaw-x402.fly.dev/catalog",
+  "reviewed": "2026-12-27",
+  "endpoints": ["GET /catalog"],
+  "tags": ["x402", "crypto", "defi", "mcp", "ai agents", "base"]
+}
