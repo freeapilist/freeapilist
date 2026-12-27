@@ -3,18 +3,21 @@
   "name": "W System EU Business Data",
   "provider": "W System",
   "category": "business",
-  "description": "Check EU VAT service availability and inspect e-invoice sample formats.",
+  "description": "EU VAT number validation (VIES), company registry lookup, sanctions screening and EU e-invoicing (validate and create XRechnung, UBL, ZUGFeRD).",
+  "summary": "EU VAT, company lookup, sanctions and e-invoicing.",
   "auth": "none",
   "commercial": "unknown",
   "quota": {
     "limit": 20,
     "period": "day"
   },
-  "terms": "Each IP gets 20 shared calls a day on covered business checks, resetting at midnight UTC. VIES status and invoice samples are free separately. A free key adds a 500-unit monthly plan. Paid calls require a separate payment.",
+  "terms": "Each IP gets 20 shared keyless calls per day on covered business checks (including VAT validation), resetting at 00:00 UTC. Company registry lookup is free separately at 500 calls per day per IP (0 units on every plan), and VIES status and e-invoice samples are also free separately. A free API key (work email, no card required) adds 500 units per month.",
   "docs": "https://api.wsystem.dev/docs",
   "source": "https://wsystem.dev/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "endpoints": [
+    "GET /verify",
+    "GET /company",
     "GET /vies/status",
     "GET /einvoice/sample"
   ],
@@ -22,6 +25,8 @@
     "European Union",
     "VIES",
     "VAT",
-    "e-invoicing"
+    "e-invoicing",
+    "company registry",
+    "sanctions"
   ]
 }
