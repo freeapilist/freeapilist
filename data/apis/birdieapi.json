@@ -8,10 +8,10 @@
   "commercial": "allowed",
   "quota": null,
   "allowance": "500 credits per month",
-  "terms": "Each tournament list or schedule request costs one credit. The free balance renews monthly. Commercial apps may show derived results but may not resell the feed.",
+  "terms": "Each tournament list or schedule request costs one credit. The free balance tops back up to 500 credits each month without rolling over unused credits. Limit calls to 60 a minute, or ten below 100 credits. Commercial apps may show derived results but may not resell the feed.",
   "docs": "https://birdieapi.com/docs",
   "source": "https://birdieapi.com/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "endpoints": [
     "POST /v1/list_tournaments",
     "POST /v1/get_schedule"
