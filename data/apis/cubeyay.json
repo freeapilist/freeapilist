@@ -4,6 +4,7 @@
   "provider": "Cubeyay",
   "category": "games",
   "description": "Solve a scrambled 3×3 puzzle cube and get the solution as a sequence of moves, via JSON REST API or a remote MCP server for AI agents.",
+  "summary": "Solve 3x3 puzzle cubes via REST API or MCP.",
   "auth": "none",
   "commercial": "unknown",
   "quota": null,
