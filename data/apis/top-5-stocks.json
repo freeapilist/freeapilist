@@ -4,6 +4,7 @@
   "provider": "Top 5 Stocks",
   "category": "finance",
   "description": "Read plain-English financial facts, scorecards, and daily stock lists derived from official SEC filings for about 1,000 US companies.",
+  "summary": "US company financials and lists from SEC filings.",
   "auth": "key",
   "commercial": "restricted",
   "quota": {
