@@ -22,7 +22,7 @@
     "format:check": "prettier --check src tests/*.ts scripts/*.mjs workers/sponsor-webhook/*.ts packages/freeapilist/*.mjs *.ts *.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/inter": "^6.0.0",
     "@lucide/astro": "^1.96.0",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.3",
