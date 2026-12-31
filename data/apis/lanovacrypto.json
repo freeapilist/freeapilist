@@ -1,23 +1,32 @@
 {
   "slug": "lanovacrypto",
   "name": "LanovaCrypto",
-  "description": "Free crypto safety verdicts for AI agents and apps: 400-coin scans graded PASS / VETOED / NO VERDICT YET with per-check evidence, token rug checks, and a remote MCP server with 8 read-only tools. No API key needed.",
+  "provider": "LanovaCrypto",
   "category": "finance",
+  "description": "Check crypto tokens for safety verdicts graded PASS, VETOED, or NO VERDICT YET with per-check evidence, plus a remote MCP server with 8 read-only tools.",
   "auth": "none",
-  "freeTier": {
-    "quota": 60,
-    "quotaUnit": "minute",
-    "requiresCard": false,
-    "commercialUse": "allowed"
+  "commercial": "restricted",
+  "quota": {
+    "limit": 240,
+    "period": "day"
   },
-  "docsUrl": "https://lanovacrypto.com/developers/",
-  "homepageUrl": "https://lanovacrypto.com",
+  "terms": "Free keyless tier: 240 credits per day per IP (scan summary = 1 credit, check/safety = 4 credits), no card. Optional free key raises this to 1,000 credits per day. Free tier requires 'Verdict by LanovaCrypto' attribution with link; commercial licensing is scoped in writing. PASS is not a safety guarantee or buy signal; NO VERDICT YET means data was missing, never a pass.",
+  "docs": "https://lanovacrypto.com/developers/",
+  "source": "https://lanovacrypto.com/api/v1/pricing",
+  "reviewed": "2026-12-31",
   "endpoints": [
-    { "method": "GET", "path": "https://lanovacrypto.com/api/agent/scan-summary" },
-    { "method": "GET", "path": "https://lanovacrypto.com/api/agent/check/{symbol}" },
-    { "method": "GET", "path": "https://lanovacrypto.com/api/agent/token/{chain}/{address}" },
-    { "method": "POST", "path": "https://lanovacrypto.com/mcp" }
+    "GET /api/v1/scan/summary",
+    "GET /api/v1/check/{chain}/{address}",
+    "GET /api/v1/safety/{chain}/{address}",
+    "POST /mcp"
   ],
-  "tags": ["cryptocurrency", "crypto", "token-safety", "rug-check", "mcp", "ai-agents"],
-  "lastReviewed": "2026-12-30"
+  "tags": [
+    "cryptocurrency",
+    "crypto",
+    "token-safety",
+    "rug-check",
+    "mcp",
+    "ai-agents"
+  ],
+  "summary": "Crypto token safety verdicts and MCP tools."
 }
