@@ -1,0 +1,32 @@
+{
+  "slug": "lanovacrypto",
+  "name": "LanovaCrypto",
+  "provider": "LanovaCrypto",
+  "category": "finance",
+  "description": "Check crypto tokens for safety verdicts graded PASS, VETOED, or NO VERDICT YET with per-check evidence, plus a remote MCP server with 8 read-only tools.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 240,
+    "period": "day"
+  },
+  "terms": "Free keyless tier: 240 credits per day per IP (scan summary = 1 credit, check/safety = 4 credits), no card. Optional free key raises this to 1,000 credits per day. Free tier requires 'Verdict by LanovaCrypto' attribution with link; commercial licensing is scoped in writing. PASS is not a safety guarantee or buy signal; NO VERDICT YET means data was missing, never a pass.",
+  "docs": "https://lanovacrypto.com/developers/",
+  "source": "https://lanovacrypto.com/api/v1/pricing",
+  "reviewed": "2026-12-31",
+  "endpoints": [
+    "GET /api/v1/scan/summary",
+    "GET /api/v1/check/{chain}/{address}",
+    "GET /api/v1/safety/{chain}/{address}",
+    "POST /mcp"
+  ],
+  "tags": [
+    "cryptocurrency",
+    "crypto",
+    "token-safety",
+    "rug-check",
+    "mcp",
+    "ai-agents"
+  ],
+  "summary": "Crypto token safety verdicts and MCP tools."
+}
