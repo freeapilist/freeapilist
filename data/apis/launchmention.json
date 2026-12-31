@@ -1,0 +1,26 @@
+{
+  "slug": "launchmention",
+  "name": "LaunchMention",
+  "provider": "LaunchMention",
+  "category": "development",
+  "description": "Search curated software listings, compare products and inspect product details via REST and MCP.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Free without an account or API key. No published daily request quota for searching the software directory; search returns 20 products by default and up to 50 per request with offset pagination. Also offers a keyless remote MCP server at /mcp. Draft submissions via prepare_submission are limited to 12 per hour per IP and require founder approval.",
+  "docs": "https://launchmention.com/agents",
+  "source": "https://launchmention.com/agents",
+  "reviewed": "2026-12-31",
+  "endpoints": [
+    "GET /api/products",
+    "GET /api/products/{slug}",
+    "POST /api/agent/check_listing"
+  ],
+  "tags": [
+    "software",
+    "directory",
+    "products",
+    "mcp"
+  ],
+  "summary": "Search curated software listings via REST and MCP."
+}
