@@ -1,0 +1,22 @@
+{
+  "slug": "nubotrip-travel-dossier",
+  "name": "NuboTrip Travel Dossier API",
+  "provider": "NuboTrip",
+  "category": "transport",
+  "description": "Fetch bilateral visa and official digital arrival card rules across 11 passports and 14 destinations, carrier roaming vs 5G eSIM benchmarks, customs and SOS info, and EU261/UK261 flight compensation data.",
+  "summary": "Visa rules, arrival cards, eSIM math and EU261",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public access, no key or signup",
+  "terms": "Free, read-only public HTTPS GET JSON and Streamable HTTP POST /mcp access with open CORS (*) and no API key, account, or payment card required. No published numeric request quota or uptime SLA. Dataset content is CC-BY-4.0; verify final immigration and airline rules with official portals before travel.",
+  "docs": "https://nubotrip.com/llms.txt",
+  "source": "https://nubotrip.com/llms.txt",
+  "reviewed": "2026-12-31",
+  "endpoints": [
+    "GET /api/public/travel-dossier.json",
+    "GET /api/public/travel-dossier/japan.json",
+    "POST /mcp"
+  ],
+  "tags": ["travel", "visa", "arrival-cards", "esim", "eu261", "mcp"]
+}
