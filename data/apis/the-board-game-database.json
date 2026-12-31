@@ -10,10 +10,10 @@
     "limit": 250,
     "period": "week"
   },
-  "terms": "Anonymous access allows up to 60 requests per minute per address. A free token allows 90 per minute and 1,500 per week. The catalog uses CC BY-NC 4.0.",
+  "terms": "Without an account, access allows 20 requests per minute, 250 per week, and up to 20 individual games per week. A free account with an API key is the best way to start, raising limits to 90 per minute, 1,500 per week, and up to 250 games per week. Non-commercial on free tiers (CC BY-NC 4.0).",
   "docs": "https://theboardgamedb.com/developers",
-  "source": "https://theboardgamedb.com/",
-  "reviewed": "2026-12-11",
+  "source": "https://theboardgamedb.com/developers",
+  "reviewed": "2026-12-31",
   "endpoints": [
     "GET /v1/search",
     "GET /v1/games/{slug}"
