@@ -1,0 +1,23 @@
+{
+  "slug": "lanovacrypto",
+  "name": "LanovaCrypto",
+  "description": "Free crypto safety verdicts for AI agents and apps: 400-coin scans graded PASS / VETOED / NO VERDICT YET with per-check evidence, token rug checks, and a remote MCP server with 8 read-only tools. No API key needed.",
+  "category": "finance",
+  "auth": "none",
+  "freeTier": {
+    "quota": 60,
+    "quotaUnit": "minute",
+    "requiresCard": false,
+    "commercialUse": "allowed"
+  },
+  "docsUrl": "https://lanovacrypto.com/developers/",
+  "homepageUrl": "https://lanovacrypto.com",
+  "endpoints": [
+    { "method": "GET", "path": "https://lanovacrypto.com/api/agent/scan-summary" },
+    { "method": "GET", "path": "https://lanovacrypto.com/api/agent/check/{symbol}" },
+    { "method": "GET", "path": "https://lanovacrypto.com/api/agent/token/{chain}/{address}" },
+    { "method": "POST", "path": "https://lanovacrypto.com/mcp" }
+  ],
+  "tags": ["cryptocurrency", "crypto", "token-safety", "rug-check", "mcp", "ai-agents"],
+  "lastReviewed": "2026-12-30"
+}
