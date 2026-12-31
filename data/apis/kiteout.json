@@ -1,0 +1,30 @@
+{
+  "slug": "kiteout",
+  "name": "KiteOut",
+  "provider": "Qalam Systems LLC",
+  "category": "email",
+  "description": "Send transactional emails and batches over HTTPS or SMTP, manage reusable templates, and track delivery status with signed webhooks.",
+  "summary": "Transactional email API, templates & webhooks.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "3,000 emails / month (100 / day)",
+  "terms": "The ongoing Free plan ($0/month, no paid subscription required) includes 3,000 emails per month, 100 emails per day, 1 send per second, up to 2 projects, 5 verified custom domains, 5 API keys, 10 templates, and 500 contacts. Authenticate with a project API key sent as a Bearer token in the Authorization header, verify your sender domain via DNS (SPF/DKIM/DMARC), and pass a UUID Idempotency-Key header on send requests. Separate transactional and marketing streams apply.",
+  "docs": "https://kiteout.com/guides/email-api",
+  "source": "https://kiteout.com/v1/plans",
+  "reviewed": "2026-12-31",
+  "endpoints": [
+    "GET /v1/auth/check",
+    "POST /v1/emails",
+    "POST /v1/emails/batch",
+    "GET /v1/emails/{id}",
+    "GET /v1/templates"
+  ],
+  "tags": [
+    "email",
+    "transactional email",
+    "smtp",
+    "webhooks",
+    "templates"
+  ]
+}
