@@ -1,0 +1,29 @@
+{
+  "slug": "gribstream",
+  "name": "GribStream",
+  "provider": "GribStream",
+  "category": "weather",
+  "description": "Compare forecasts from successive model runs for the same location and hour, or retrieve the latest forecast as a time series.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "1,200 credits per day",
+  "terms": "Create a free account for an API token. No card or automatic overage charges. Credits reset at 00:00 UTC. Cost depends on the times, fields and locations returned. Forecast limits are 4 requests per second per token, 360 per minute per IP and 3 concurrent requests per token and per IP. Commercial use is subject to each dataset’s license and attribution rules.",
+  "docs": "https://gribstream.com/docs",
+  "source": "https://gribstream.com/pricing.json",
+  "reviewed": "2026-12-29",
+  "endpoints": [
+    "POST /api/v2/{dataset}/timeseries",
+    "POST /api/v2/{dataset}/runs",
+    "GET /api/v2/quota"
+  ],
+  "tags": [
+    "weather forecast",
+    "forecast history",
+    "reanalysis",
+    "GFS",
+    "ECMWF",
+    "ensemble"
+  ],
+  "summary": "Live weather forecasts and archived model runs."
+}
