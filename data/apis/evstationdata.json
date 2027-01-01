@@ -1,0 +1,29 @@
+{
+  "slug": "evstationdata",
+  "name": "EVStationData",
+  "provider": "EVStationData",
+  "category": "transport",
+  "description": "Find public electric vehicle charging stations by location, plug type, power, pricing and live availability.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "Free plan includes 500 requests per month, up to 1 request per second and up to 10 stations per search, with no credit card required. Send your API key as a Bearer token in the Authorization header (/v1/status works without a key). Commercial use and data storage are allowed with source attribution.",
+  "docs": "https://evstationdata.com/docs",
+  "source": "https://evstationdata.com/",
+  "reviewed": "2027-01-01",
+  "endpoints": [
+    "GET /v1/stations",
+    "GET /v1/stations/{id}",
+    "GET /v1/status"
+  ],
+  "tags": [
+    "ev",
+    "charging",
+    "electric vehicles",
+    "stations"
+  ],
+  "summary": "Public EV charging stations, prices and status."
+}
