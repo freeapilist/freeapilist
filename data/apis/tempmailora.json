@@ -1,0 +1,27 @@
+{
+  "slug": "tempmailora",
+  "name": "TempMailOra",
+  "provider": "TempMailOra",
+  "category": "email",
+  "description": "Create temporary receive-only email inboxes and fetch incoming messages, headers and attachments for testing sign-up flows and verification codes.",
+  "summary": "Temporary receive-only email inboxes for testing.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Free plan includes 100 requests per day and 10 requests per minute per API key, up to 3 active receive-only inboxes (60-minute lifetime plus one 10-minute extension), 5 keys per account and attachments up to 5 MB via API. Automated access without an API key, sending email, fraud and evading third-party bans or trial limits are prohibited.",
+  "docs": "https://tempmailora.com/api",
+  "source": "https://tempmailora.com/legal/terms-of-service",
+  "reviewed": "2027-01-01",
+  "endpoints": [
+    "POST /v1/inboxes",
+    "GET /v1/inboxes",
+    "GET /v1/inboxes/{id}/messages",
+    "GET /v1/messages/{id}",
+    "GET /v1/domains",
+    "GET /v1/health"
+  ],
+  "tags": ["temporary email", "disposable email", "inbox", "testing"]
+}
