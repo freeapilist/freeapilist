@@ -1,0 +1,23 @@
+{
+  "slug": "dutch-nt2-state-exam-calendar",
+  "name": "Dutch NT2 State Exam Calendar",
+  "provider": "Inburgering Examen",
+  "category": "open-data",
+  "summary": "Dutch NT2 B1 and B2 exam dates and deadlines.",
+  "description": "Read Dutch NT2 B1 and B2 state exam dates, registration windows, planned result dates and waiting-day calculations by skill in JSON or CSV.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public static JSON & CSV feeds",
+  "terms": "Public read-only GET requests require no account, API key or payment; no numeric request quota or uptime guarantee is published. Derived calculations may be used and shared free of charge with source attribution to Inburgering Examen and clear indication of any changes; underlying CvTE exam schedules carry a CC0 declaration, explicit commercial terms for derived series are not specified, and timetables exclude live seat availability or individual results.",
+  "docs": "https://inburgering-examen.nl/staatsexamen-nt2/rooster/#api",
+  "source": "https://inburgering-examen.nl/staatsexamen-nt2/rooster/#data-terms",
+  "reviewed": "2027-01-01",
+  "endpoints": [
+    "GET /open-data/v1/index.json",
+    "GET /open-data/v1/series/b1-schrijven.json",
+    "GET /open-data/v1/records.json",
+    "GET /open-data/v1/summary.json"
+  ],
+  "tags": ["netherlands", "dutch", "exams", "open-data"]
+}
