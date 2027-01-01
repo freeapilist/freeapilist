@@ -1,0 +1,26 @@
+{
+  "slug": "bellavego",
+  "name": "BellAveGo",
+  "provider": "BellAveGo LLC",
+  "category": "jobs",
+  "description": "Search US finance, law and commercial real estate job listings and student recruiting dates via MCP and XML.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Free without an account or API key and no published request quota. Provides a read-only MCP server at /mcp (search_jobs and recruiting_dates, up to 25 roles per call) and a public XML feed at /feeds/jobs.xml updated daily. Terms prohibit bulk copying, reselling or overloading the site.",
+  "docs": "https://www.bellavego.com/assistants",
+  "source": "https://www.bellavego.com/terms",
+  "reviewed": "2027-01-01",
+  "endpoints": [
+    "GET /feeds/jobs.xml",
+    "POST /mcp"
+  ],
+  "tags": [
+    "jobs",
+    "finance",
+    "legal",
+    "real estate",
+    "mcp"
+  ],
+  "summary": "US finance, law and real estate jobs via MCP/XML."
+}
