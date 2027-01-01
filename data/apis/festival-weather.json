@@ -1,0 +1,29 @@
+{
+  "slug": "festival-weather",
+  "name": "Festival Weather API",
+  "provider": "Festival & Rave Outfits",
+  "category": "weather",
+  "description": "Look up historical 2006-2025 monthly temperature and rain probabilities, daily records and three-day weather windows across 22 global music festival regions.",
+  "summary": "Historical weather stats for festival sites.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Public read-only HTTPS JSON endpoints with open CORS and no API key, registration or published request cap; cache responses locally or use the bulk archive for full downloads. The original compilation is licensed under CC BY 4.0 using NASA POWER (MERRA-2) daily meteorology: credit Festival & Rave Outfits and NASA POWER and indicate any changes. Provided without live forecasts or an uptime commitment.",
+  "docs": "https://festivalraveoutfits.com/data/festival-weather-api/",
+  "source": "https://festivalraveoutfits.com/data/festival-weather-api/",
+  "reviewed": "2027-01-01",
+  "endpoints": [
+    "GET /api/v1/festivals/{festival_id}.json",
+    "GET /api/v1/areas/{area_id}/{month}.json",
+    "GET /api/v1/festivals.json",
+    "GET /api/v1/areas.json",
+    "GET /api/v1/monthly.json"
+  ],
+  "tags": [
+    "weather",
+    "climate",
+    "festivals",
+    "historical weather",
+    "nasa power"
+  ]
+}
