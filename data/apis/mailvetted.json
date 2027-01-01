@@ -1,0 +1,29 @@
+{
+  "slug": "mailvetted",
+  "name": "Mailvetted Email Verification API",
+  "provider": "Mailvetted",
+  "category": "email",
+  "description": "Check whether an email address can receive mail by asking its mail server, and flag disposable, role and catch-all addresses.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "100 verifications / month",
+  "terms": "A free account gets 100 verification credits every month: at the start of each month the balance is topped up to 100 if it is lower, and unused credits do not pile up. No card is needed. Results returned as unknown do not use a credit. Accounts that have never purchased are limited to 10 requests per minute. Test keys (ev_test_) return sample results at no cost. The same credits also cover bulk batches.",
+  "docs": "https://mailvetted.com/docs/api",
+  "source": "https://mailvetted.com/pricing",
+  "reviewed": "2027-01-01",
+  "endpoints": [
+    "GET /api/v1/verify",
+    "POST /api/v1/batch",
+    "GET /api/v1/batch/{id}",
+    "GET /api/v1/account"
+  ],
+  "tags": [
+    "email verification",
+    "email validation",
+    "bounce",
+    "disposable email",
+    "smtp"
+  ],
+  "summary": "Verify email addresses before you send."
+}
