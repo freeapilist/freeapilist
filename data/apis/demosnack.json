@@ -1,0 +1,28 @@
+{
+  "slug": "demosnack",
+  "name": "Demosnack Open Data & MCP API",
+  "provider": "Demosnack",
+  "category": "games",
+  "description": "Read aggregate Steam demo statistics, indie game festival deadlines, RSS feeds and SVG status badges.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Free without an account or API key, with CORS enabled. Edge-cached JSON, RSS, calendar and SVG endpoints have no published daily cap; the read-only POST /api/mcp server is limited to 25 requests per minute per IP. Aggregate datasets and the festival calendar use CC BY 4.0 with attribution to Demosnack.",
+  "docs": "https://demosnack.com/feeds",
+  "source": "https://demosnack.com/openapi.json",
+  "reviewed": "2027-01-01",
+  "endpoints": [
+    "GET /stats.json",
+    "GET /festivals.json",
+    "GET /festivals.ics",
+    "GET /badge/{slug}.svg",
+    "POST /api/mcp"
+  ],
+  "tags": [
+    "steam",
+    "indie games",
+    "festivals",
+    "mcp"
+  ],
+  "summary": "Steam demo stats, indie festivals and MCP tools."
+}
