@@ -1,0 +1,31 @@
+{
+  "slug": "martllm-prices",
+  "name": "MartLLM Price API",
+  "provider": "MartLLM",
+  "category": "ai",
+  "description": "Look up the current price of AI image, video, music, speech and text models next to each model maker's list price, as JSON, a README badge or a keyless MCP server for AI assistants.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "minute"
+  },
+  "terms": "The JSON price address, the SVG price badges and the read-only MCP server at https://api.martllm.com/mcp/public (list_models, get_model, quote) need no account and no card. The JSON address allows 300 requests per minute per IP address and then answers 429 with Retry-After; badges have no request limit. JSON answers may be cached for 60 seconds and badges for 5 minutes. Models made for adult content are left out. Generating images, videos or other output is a separate, prepaid MartLLM service and is not part of this free access.",
+  "docs": "https://martllm.com/docs/price-api",
+  "source": "https://martllm.com/docs/price-api",
+  "reviewed": "2026-12-31",
+  "endpoints": [
+    "GET /api/v1/public/prices",
+    "GET /api/v1/public/badge/{model}.svg",
+    "POST /mcp/public"
+  ],
+  "tags": [
+    "model prices",
+    "ai video",
+    "image generation",
+    "text to speech",
+    "llm",
+    "mcp"
+  ],
+  "summary": "Live prices for AI media and text models."
+}

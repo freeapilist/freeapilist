@@ -1,0 +1,27 @@
+{
+  "slug": "treecreeper",
+  "name": "Treecreeper Lookup API",
+  "provider": "Treecreeper",
+  "category": "security",
+  "description": "Look up when a public AI agent skill or MCP server was first recorded and what has changed since.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 90,
+    "period": "minute"
+  },
+  "terms": "No sign-in or key. Each IP address gets 90 requests per minute, shared with the provider's lookup pages and MCP server. Copying the record in bulk or reselling its answers needs a separate licence. Answers list the latest 20 changes and do not say whether a component is safe.",
+  "docs": "https://treecreeper.dev/api",
+  "source": "https://treecreeper.dev/api",
+  "reviewed": "2026-12-31",
+  "endpoints": [
+    "GET /v1/history"
+  ],
+  "tags": [
+    "mcp",
+    "agent skills",
+    "change history",
+    "supply chain"
+  ],
+  "summary": "Change history for agent skills and MCP servers."
+}
