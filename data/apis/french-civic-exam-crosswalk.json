@@ -1,0 +1,23 @@
+{
+  "slug": "french-civic-exam-crosswalk",
+  "name": "French Civic Exam List Crosswalk",
+  "provider": "Examen Civique Test",
+  "category": "open-data",
+  "description": "Match normalized civic exam question positions across France's official CSP, carte de résident (CR), and naturalisation lists by anonymous stable identifier, without exposing exam wording or answer keys.",
+  "summary": "Crosswalk for French CSP, CR and citizenship lists",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public GET access, no key or signup",
+  "terms": "Free read-only public HTTPS GET access with no API key, account, or billing required and no published numeric request quota or uptime SLA. Reuse and sharing require citing Examen Civique Test and noting any modifications; underlying French Ministry of the Interior question lists remain subject to their own terms, and exam wording and answer keys are excluded.",
+  "docs": "https://examen-civique-test.fr/questions/#api",
+  "source": "https://examen-civique-test.fr/questions/#data-terms",
+  "reviewed": "2027-01-02",
+  "endpoints": [
+    "GET /open-data/v1/index.json",
+    "GET /open-data/v1/summary.json",
+    "GET /open-data/v1/records.json",
+    "GET /open-data/v1/series/common.json"
+  ],
+  "tags": ["france", "civic-exam", "crosswalk", "open-data", "naturalisation"]
+}
