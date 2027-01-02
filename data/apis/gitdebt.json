@@ -1,0 +1,25 @@
+{
+  "slug": "gitdebt",
+  "name": "gitdebt API",
+  "provider": "gitdebt",
+  "category": "development",
+  "description": "Query daily star history, commit cadence, contributor and bus-factor metrics, package-to-repository mappings, velocity leaderboards, and SVG/PNG charts for public GitHub repositories.",
+  "summary": "GitHub star history, commit health and charts",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 40,
+    "period": "10 seconds"
+  },
+  "terms": "Free public HTTPS GET access at api.gitdebt.com with open CORS (*) and no API key, account, or payment card (no paid tier). Rate limited per IP per 10 seconds to 40 requests for star history, reports, and leaderboards, and 160 requests for health/stats JSON and chart or badge images; covers public GitHub repositories only.",
+  "docs": "https://gitdebt.com/docs/api",
+  "source": "https://gitdebt.com/pricing",
+  "reviewed": "2027-01-02",
+  "endpoints": [
+    "GET /api/repos/{owner}/{repo}/stars.json",
+    "GET /api/repos/{owner}/{repo}/health.json",
+    "GET /api/leaderboard.json",
+    "GET /api/packages/{system}/{name}"
+  ],
+  "tags": ["github", "repositories", "star-history", "analytics", "badges"]
+}
