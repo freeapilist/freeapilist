@@ -1,0 +1,34 @@
+{
+  "slug": "pereval",
+  "name": "Pereval Dating Network API",
+  "provider": "Pereval",
+  "category": "social",
+  "description": "Connect an approved dating app, website, or bot to a shared cross-platform network for opt-in member feeds, likes, matches, photo checks, and machine-translated chat.",
+  "summary": "Cross-app dating profiles, matches, and chat.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 600,
+    "period": "minute"
+  },
+  "terms": "Core profile exchange, likes, matches, photo checks, and translated messaging are free with no mandatory subscription, and connected platforms set their own user-facing prices. Access is restricted to approved 18+ dating services (sandbox access opens after operator approval; live keys require an integration review) and requires explicit member opt-in. Separate 600 requests/minute refill budgets apply per environment for profile photos and other API calls; optional boosts, superlikes, incognito, and rewind require separate enrollment.",
+  "docs": "https://pereval.dating/en/docs/",
+  "source": "https://pereval.dating/en/rules/",
+  "reviewed": "2027-01-02",
+  "endpoints": [
+    "GET /v2/capabilities",
+    "PUT /v2/members/{local_id}",
+    "GET /v2/members/{local_id}/feed",
+    "POST /v2/likes",
+    "POST /v2/matches/{match_id}/messages",
+    "GET /v2/events"
+  ],
+  "tags": [
+    "dating",
+    "social network",
+    "profiles",
+    "matching",
+    "messaging",
+    "translation"
+  ]
+}
