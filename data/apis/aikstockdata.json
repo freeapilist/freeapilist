@@ -1,0 +1,30 @@
+{
+  "slug": "aikstockdata",
+  "name": "AI K-Stock Data",
+  "provider": "SB Co., Ltd.",
+  "category": "finance",
+  "description": "Read daily end-of-day Korean stock data — KOSPI, KOSDAQ and KONEX closes, market capitalisation, DART regulatory filings with receipt times, and earnings — as JSON or CSV.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "No fixed quota",
+  "terms": "Free for non-commercial use with attribution under the aiksd-public-1.2 data licence; commercial redistribution is not permitted. No API key or sign-up and no fixed request quota; CORS is open. A hosted MCP server with 12 read-only tools is available at https://mcp.aikstockdata.com/mcp. Source code is MIT.",
+  "docs": "https://aikstockdata.com/en/api",
+  "source": "https://aikstockdata.com/terms",
+  "reviewed": "2027-01-02",
+  "endpoints": [
+    "GET /data/public/today.json",
+    "GET /data/public/s/{code}.json",
+    "GET /data/public/s/{code}_history.json",
+    "GET /data/public/quotes.csv"
+  ],
+  "tags": [
+    "korea",
+    "stocks",
+    "kospi",
+    "kosdaq",
+    "dart",
+    "disclosures"
+  ],
+  "summary": "Korean stock closes and DART filings."
+}
