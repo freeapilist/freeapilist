@@ -3,24 +3,21 @@
   "name": "Auregistre",
   "provider": "Auregistre",
   "category": "open-data",
-  "description": "Read the history of company filings published in the French official gazette.",
+  "description": "Read the history of company filings and insolvency proceedings published in the French official gazette.",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": {
-    "limit": 30,
-    "period": "minute"
+    "limit": 3000,
+    "period": "day"
   },
-  "terms": "Requests share an IP allowance. A changes query consumes one unit for each group of up to five companies. Retain the required source credits.",
+  "terms": "Free without an API key or account up to 3,000 requests per UTC day per IP (cached responses included) and 30 uncached requests per minute per IP. A changes query counts one unit per group of up to five companies. Published under the French Licence Ouverte 2.0; retain the required source and last-updated date attribution.",
   "docs": "https://auregistre.fr/api",
   "source": "https://auregistre.fr/api",
-  "reviewed": "2026-12-11",
+  "reviewed": "2027-01-02",
   "endpoints": [
     "GET /api/company/{siren}/timeline",
-    "GET /api/changes"
+    "GET /api/changes",
+    "GET /api/insolvencies"
   ],
-  "tags": [
-    "france",
-    "companies",
-    "filings"
-  ]
+  "tags": ["france", "companies", "filings", "insolvencies"]
 }
