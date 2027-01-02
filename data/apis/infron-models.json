@@ -1,0 +1,24 @@
+{
+  "slug": "infron-models",
+  "name": "Infron Models API",
+  "provider": "Infron",
+  "category": "ai",
+  "description": "Look up model IDs, context windows, capabilities and public prices across inference providers before choosing a route.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Send GET /v1/models to llm.onerouter.pro without an Authorization header for the public catalog. No account or paid plan is needed for this lookup. The reference gives no numeric request quota for public discovery. Team-specific prices require an API key. Model inference is separate and may incur charges.",
+  "docs": "https://infron.ai/docs/models-and-providers-apis/models-api/list-all-models-and-their-properties",
+  "source": "https://infron.ai/docs/models-and-providers-apis/models-api/list-all-models-and-their-properties",
+  "reviewed": "2027-01-01",
+  "endpoints": [
+    "GET /v1/models"
+  ],
+  "tags": [
+    "model catalog",
+    "inference",
+    "llm",
+    "pricing"
+  ],
+  "summary": "Model IDs, capabilities and public prices."
+}
