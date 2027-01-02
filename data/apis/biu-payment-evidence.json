@@ -1,0 +1,27 @@
+{
+  "slug": "biu-payment-evidence",
+  "name": "BIU Payment Evidence API",
+  "provider": "BIU",
+  "category": "blockchain",
+  "description": "Verify read-only payment settlement and identity evidence for AI agents across x402, Circle USDC on EVM and Solana, Tempo MPP, L402 invoices, ERC-8183 escrow, and ERC-8004 records over JSON REST and Streamable HTTP MCP.",
+  "summary": "Read-only x402, USDC and L402 payment verifier",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "minute"
+  },
+  "terms": "Free read-only server-to-server JSON and Streamable HTTP MCP access at api.usebiu.com with no signup, API key, or wallet access required, capped at 5 requests per minute per client IP (30 per minute per edge PoP) and 4 KB JSON bodies. Browser Origin headers and query strings are rejected with HTTP 403; use is prohibited in sanctioned jurisdictions and verdicts provide technical settlement evidence without warranty.",
+  "docs": "https://api.usebiu.com/openapi.json",
+  "source": "https://api.usebiu.com/llms.txt",
+  "reviewed": "2027-01-02",
+  "endpoints": [
+    "GET /health",
+    "POST /v1/verify",
+    "POST /v1/prepay/check",
+    "POST /v1/x402/verify",
+    "POST /v1/usdc/verify",
+    "POST /v1/solana/verify"
+  ],
+  "tags": ["x402", "usdc", "blockchain", "payments", "mcp"]
+}
