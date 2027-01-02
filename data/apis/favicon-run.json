@@ -1,0 +1,26 @@
+{
+  "slug": "favicon-run",
+  "name": "Favicon.run",
+  "provider": "Favicon.run",
+  "category": "art-design",
+  "description": "Retrieve a website’s favicon as an image for link lists, bookmark tools and web interfaces.",
+  "summary": "Favicon images by website domain.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free no-key image lookups",
+  "terms": "Free without signup or billing. The published documentation does not specify a numeric request limit. Sizes range from 16 to 512 pixels; responses are cached for 24 hours and support CORS. High-volume clients should consider their own caching. Upstream requests may fail; third-party icon rights remain with their owners.",
+  "docs": "https://favicon.run/favicon-embed",
+  "source": "https://favicon.run/favicon-embed",
+  "reviewed": "2027-01-02",
+  "endpoints": [
+    "GET /favicon"
+  ],
+  "tags": [
+    "favicon",
+    "website icons",
+    "images",
+    "embed",
+    "react"
+  ]
+}
