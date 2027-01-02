@@ -1,0 +1,33 @@
+{
+  "slug": "esim-home-price-index",
+  "name": "eSIM-Home Price Index & MCP API",
+  "provider": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited)",
+  "category": "transport",
+  "description": "Query live prepaid travel eSIM pricing, 5G partner carriers, latency, and Daypass Unlimited availability across 103 routes covering 180+ countries.",
+  "summary": "Live travel eSIM pricing, carriers & latency.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "CC-BY-4.0 public read access",
+  "terms": "Public read-only access under Creative Commons Attribution 4.0 (CC-BY-4.0); credit eSIM-Home when republishing benchmark data. No API key, registration, or billing is required for JSON, CSV, or MCP read endpoints. No formal numeric rate limit is published; avoid aggressive scraping.",
+  "docs": "https://esim-home.com/api/openapi.json",
+  "source": "https://esim-home.com/api/esim-price-index.json",
+  "reviewed": "2027-01-02",
+  "endpoints": [
+    "GET /api/esim-price-index.json",
+    "GET /api/esim-price-index.csv",
+    "GET /api/ai-quote",
+    "GET /api/plans",
+    "GET /api/openapi.json",
+    "POST /api/mcp"
+  ],
+  "tags": [
+    "esim",
+    "travel",
+    "roaming",
+    "5g",
+    "pricing",
+    "mcp",
+    "open-data"
+  ]
+}

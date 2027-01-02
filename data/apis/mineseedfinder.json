@@ -3,25 +3,23 @@
   "name": "MineSeedFinder",
   "provider": "MineSeedFinder",
   "category": "games",
-  "description": "Predict the biomes and structures in a Minecraft world from its seed.",
+  "description": "Predict Minecraft Java and Bedrock biomes, structures, and slime chunks from a world seed.",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "restricted",
   "quota": {
-    "limit": 60,
-    "period": "minute"
+    "limit": 10,
+    "period": "10 seconds"
   },
-  "terms": "The hosted service applies per-IP limits and caches results. Link to SeedFinder wherever you display results. Predictions cover Java and Bedrock worlds.",
+  "terms": "Free with no API key or sign-up at 10 requests per 10 seconds per IP; bursts past 10 return HTTP 429. /GetStructures results are edge-cached for 1 hour, and biome routes cache 1 hour in the browser and 1 day at the edge. Predictions cover Java and Bedrock worlds and are not guaranteed to generate. Attribution is appreciated but optional. Reselling API access is not allowed.",
   "docs": "https://www.mineseedfinder.com/documentation",
-  "source": "https://mineseedfinder.vercel.app/seedfinder",
-  "reviewed": "2026-12-11",
+  "source": "https://www.mineseedfinder.com/terms-of-service",
+  "reviewed": "2027-01-02",
   "endpoints": [
     "GET /GetStructures",
     "GET /GetBiomeAt",
-    "GET /GetBiomes"
+    "GET /GetBiomes",
+    "GET /GetSlimeChunks",
+    "GET /status"
   ],
-  "tags": [
-    "minecraft",
-    "seeds",
-    "biomes"
-  ]
+  "tags": ["minecraft", "seeds", "biomes", "structures"]
 }
