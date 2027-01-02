@@ -1,0 +1,24 @@
+{
+  "slug": "comply-wiki",
+  "name": "comply.wiki",
+  "provider": "comply.wiki",
+  "category": "security",
+  "description": "Read structured compliance checklists, clause citations, shared-control crosswalks, and regulatory deadlines across 12 frameworks including SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS, and the EU AI Act.",
+  "summary": "SaaS security and privacy compliance checklists.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free public access, no key required",
+  "terms": "Free, unauthenticated read-only JSON endpoints and remote HTTP MCP server (/mcp) with open CORS and no paid tier or registration. Checklists may be used, copied, and adapted in internal and client work, and pages may be quoted with a link back; republishing whole pages, selling the content, presenting it as your own, or overloading the site is prohibited. Reference material only, not legal advice.",
+  "docs": "https://github.com/loruorg/comply-wiki#data-files",
+  "source": "https://comply.wiki/terms",
+  "reviewed": "2027-01-02",
+  "endpoints": [
+    "GET /api/frameworks.json",
+    "GET /api/{slug}.json",
+    "GET /api/crosswalk.json",
+    "GET /api/deadlines.json",
+    "POST /mcp"
+  ],
+  "tags": ["compliance", "security", "soc 2", "iso 27001", "gdpr", "checklists"]
+}
